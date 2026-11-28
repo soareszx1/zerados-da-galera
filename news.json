@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1795892719759,
+ "atualizadoEm": 1795903027249,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,39 @@
   }
  ],
  "itens": [
+  {
+   "title": "Edição Legacy de 007 First Light com estatueta da Arma Dourada está com R$ 1.000 de desconto na Amazon",
+   "url": "https://br.ign.com/descontos/158052/edicao-legacy-de-007-first-light-com-estatueta-da-arma-dourada-esta-com-r-1000-de-desconto-na-amazon",
+   "summary": "Pacote reúne o jogo para PS5, o conteúdo da edição Deluxe, steelcase com ímã e certificado de autenticidade",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/edicao-legacy-de-007-first-light-com-estatueta-da-arma-doura_qe6r.jpg",
+   "at": 1795901422000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Exoprimal será encerrado em 2027 e jogadores perderão acesso ao game para sempre",
+   "url": "https://www.hardware.com.br/games/exoprimal-sera-encerrado-em-2027/",
+   "summary": "Capcom anuncia fim dos servidores do jogo após quatro anos, reacendendo críticas sobre títulos que dependem de conexão permanente.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/static/wp/2023/03/10/132320-Exoprimal.jpg",
+   "at": 1795898620000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Com pesos ajustáveis e 11 botões programáveis, mouse Logitech G502 HERO sai por menos de R$ 230 na ressaca da Black Friday da Amazon",
+   "url": "https://br.ign.com/descontos/158051/com-pesos-ajustaveis-e-11-botoes-programaveis-mouse-logitech-g502-hero-sai-por-menos-de-r-230-na-res",
+   "summary": "Modelo tem iluminação RGB LIGHTSYNC, roda de rolagem de dois modos e cliques com tensionamento por mola",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/com-pesos-ajustaveis-e-11-botoes-programaveis-mouse-logitech_xbs4.jpg",
+   "at": 1795897824000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "2ª temporada de Black Clover mostra Yuno pronto para acabar com a batalha em nova arte",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/28/anime-black-clover-temporada-2-arte-yuno",
+   "summary": "Yuno mostra seu espírito de luta conforme ele parte para cima de Zenon",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/0b602c212e/yuno-black-clovers2.jpg",
+   "at": 1795895100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
   {
    "title": "Mangás mais Vendidos (Novembro 16 – Novembro 22)",
    "url": "https://www.intoxianime.com/2026/11/mangas-mais-vendidos-novembro-16-novembro-22/",
@@ -168,6 +201,14 @@
    "summary": "Com ajustes extremos e overclock, uma antiga Radeon HD 2350 conseguiu executar GTA 5 até 20 FPS, mas com veículos invisíveis e gráficos que lembram a era do PS2",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Entusiasta-consegue-rodar-GTA-5-em-placa-de-video-de-2007-com-apenas-64-MB-de-VRAM.jpg",
    "at": 1795884159000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "The Witcher 4 promete salto gráfico e tecnológico tão grande quanto o de GTA 5 para GTA 6, diz CD Projekt Red",
+   "url": "https://www.hardware.com.br/games/the-witcher-4-promete-salto-tao-grande-quanto-de-gta-5-para-gta-6/",
+   "summary": "Estúdio afirma que o novo RPG será significativamente melhor em praticamente todos os aspectos após 11 anos de evolução.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2025/06/The-Witcher-2.jpg",
+   "at": 1795884108000,
    "source": "Hardware.com.br"
   },
   {
@@ -661,14 +702,6 @@
    "source": "JBox"
   },
   {
-   "title": "Doutor Destino: quem é o vilão que mudará tudo na Marvel? - IGN Pop",
-   "url": "https://br.ign.com/cinema-tv/157982/doutor-destino-quem-e-o-vilao-que-mudara-tudo-na-marvel-ign-pop",
-   "summary": "Doutor Destino está chegando ao Universo Cinematográfico da Marvel, e ele pode ser uma ameaça ainda maior que Thanos! Mas quem é Victor Von Doom? Conheça a origem trágica do…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/pop-1126-drdestino_yhqd.jpg",
-   "at": 1795813804000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Jogos de RPG para PlayStation em oferta na Black Friday",
    "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-rpg-para-playstation-em-oferta-na-black-friday/",
    "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Black Friday na PS Store, válida até 1 de dezembro",
@@ -683,14 +716,6 @@
    "img": "https://assetsio.gnwcdn.com/ea-motive-new-title-teaser-16x9.jpg.adapt.1456w.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1795811250000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Terrifier chega ao Dead By Daylight e se une ao extenso catálogo de franquia de terror do game",
-   "url": "https://br.ign.com/dead-by-daylight/158043/terrifier-chega-ao-dead-by-daylight-e-se-une-ao-extenso-catalogo-de-franquia-de-terror-do-game",
-   "summary": "As mortes grotescas de Terrifier chegam ao Dead By Daylight",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/dbd-waffle-ch-keyart-16-9-d0b4a5f84c_a6ce.png",
-   "at": 1795811059000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Pokémon: Nova temporada tem estreia marcada para outubro de 2027",
@@ -732,6 +757,15 @@
    "img": "https://assetsio.gnwcdn.com/dorian-dragon-age-inquisition-artwork.png?width=690&quality=85&format=jpg&auto=webp",
    "at": 1795807240000,
    "source": "Eurogamer"
+  },
+  {
+   "title": "Nova temporada de Pokémon Horizontes estreia em outubro de 2027 e ganha novo trailer",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/27/anime-pokemon-horizontes-nova-temporada-outubro-2027-trailer",
+   "summary": "Faltam três episódios para a conclusão do arco atual",
+   "img": "https://a.storyblok.com/f/178900/960x540/d4c88a4486/pokemon-new-season-hero.png",
+   "at": 1795807200000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
   },
   {
    "title": "HarperCollins Brasil vai apresentar novo selo de mangás e quadrinhos na CCXP 2026",
@@ -1090,14 +1124,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Pokémon Champions X Pokémon GO Collab Taking Place Next Month",
-   "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-x-pokemon-go-collab-taking-place-next-month",
-   "summary": "Unlock a special outfit. As you've likely already seen, Pokémon Champions is getting a balance update, more Pokémon and more Mega Evolutions next month on 2nd December 2026 . Read…",
-   "img": "https://images.nintendolife.com/20a05c2e7714c/large.jpg",
-   "at": 1795757700000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Killer Shark in Another World ganhará anime",
    "url": "https://animenew.com.br/killer-shark-in-another-world-anime/",
    "summary": "O mangá Killer Shark in Another World, de kuboken (Isekai Kuimetsu no Same), terá uma adaptação em anime para televisão. O anúncio aconteceu através da Kadokawa nesta…",
@@ -1105,14 +1131,6 @@
    "at": 1795741339000,
    "cat": "geek",
    "source": "AnimeNew"
-  },
-  {
-   "title": "Jogos de PC em oferta na Flash Sale da Black Friday Nuuvem com cupom limitado",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-na-flash-sale-da-black-friday-nuuvem-com-cupom-limitado/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/01/Black-Myth-Wukong-ainda-nao-chegou-ao-Xbox-gracas-as-limitacoes-do-Series-S-640x400.jpg",
-   "at": 1795739558000,
-   "source": "Adrenaline"
   },
   {
    "title": "Kagurabachi: Exibição antecipada na CCXP 2026 contará com dublagem em português",
@@ -1151,15 +1169,6 @@
    "source": "JBox"
   },
   {
-   "title": "Toei Animation anuncia sua 24ª série em anime Precure: “FUNtastic Precure!”",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/26/precure-anime-24-funtasic-precure-toei-animation",
-   "summary": "Foi lançado um site teaser com o logo e o slogan da série",
-   "img": "https://a.storyblok.com/f/178900/960x540/533654b826/funtasic-precure-logo.png",
-   "at": 1795719900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "Animê ‘The Kept Man of the Princess Knight’ ganha nova prévia com música de encerramento e mais",
    "url": "https://www.jbox.com.br/2026/11/26/anime-the-kept-man-of-the-princess-knight-ganha-nova-previa-com-musica-de-encerramento-e-mais/",
    "summary": "Produção que adapta a light novel de Toru Shirogane estreia em janeiro.",
@@ -1167,15 +1176,6 @@
    "at": 1795719494000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "Killer Shark in Another World tem anime anunciado",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/26/killer-shark-in-another-world-anime-anuncio",
-   "summary": "Também foi revelado a equipe principal de produção, trailer e arte promocional da adaptação do mangá de kuboken",
-   "img": "https://a.storyblok.com/f/178900/960x538/4e44f018c0/killer-shark-in-another-world-pv3.jpg",
-   "at": 1795717980000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "As a Reincarnated Aristocrat revela novos dubladores na 3ª temporada",
