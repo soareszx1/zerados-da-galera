@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1795958097725,
+ "atualizadoEm": 1795967817184,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,94 @@
   }
  ],
  "itens": [
+  {
+   "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+   "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+   "summary": "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more",
+   "img": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1795967510000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Gamer encontra relíquia da Valve no sótão dos pais: uma coleção de Half-Life lançada há 26 anos",
+   "url": "https://www.hardware.com.br/noticias/gamer-encontra-half-life-platinum-collection-2000/",
+   "summary": "Jogador encontra Half-Life Platinum Collection no sótão dos pais. Lançada em 2000, a edição reúne quatro clássicos da Valve anteriores ao Steam.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/half-life.jpg",
+   "at": 1795967200000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+   "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+   "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more",
+   "img": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1795966320000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Vai rolar a festa! Caixa de som gigante da JBL para animar as comemorações de fim de ano tem 38% OFF na Amazon",
+   "url": "https://br.ign.com/descontos/158060/vai-rolar-a-festa-caixa-de-som-gigante-da-jbl-para-animar-as-comemoracoes-de-fim-de-ano-tem-38-off-n",
+   "summary": "Potência de 100W RMS, tecnologia AI Sound Boost, show de luzes dinâmico e até 15 horas de bateria para animar as festas!",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_mwbu.png",
+   "at": 1795965819000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Ubisoft argumenta que chamar Skull and Bones de jogo AAAA foi apenas um “exagero publicitário”",
+   "url": "https://www.hardware.com.br/games/skull-and-bones-aaaa-judicial/",
+   "summary": "Empresa defende que as declarações de seu CEO não deveriam ser interpretadas como afirmações factuais sobre a qualidade do jogo",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Ubisoft-argumenta-que-chamar-Skull-and-Bones-de-jogo-AAAA-foi-apenas-um-exagero-publicitario.jpg",
+   "at": 1795964682000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Ace Combat 8 para PS5 despenca de preço no Esquenta Cyber Monday da Amazon",
+   "url": "https://br.ign.com/descontos/158056/ace-combat-8-para-ps5-despenca-de-preco-no-esquenta-cyber-monday-da-amazon",
+   "summary": "Com campanha cinematográfica e mais de 30 aeronaves, ACE COMBAT 8 é uma das principais pedidas para quem gosta de combates aéreos e jogos de ação.",
+   "img": "https://sm.ign.com/ign_br/blogroll/default/ace-combat-8-wings-of-theve-blogroll-01-1790292912992_mba4.jpg",
+   "at": 1795963931000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Headset Logitech G325 sem fio fica mais barato no Esquenta Cyber Monday da Amazon",
+   "url": "https://br.ign.com/descontos/158055/headset-logitech-g325-sem-fio-fica-mais-barato-no-esquenta-cyber-monday-da-amazon",
+   "summary": "Áudio de 24 bits, conexão LIGHTSPEED e bateria com mais de 24 horas de duração são alguns dos destaques do headset gamer sem fio da Logitech.",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-11-29-113620_77st.png",
+   "at": 1795963084000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Ryzen 7 5700X vale a pena? Processador da AMD aparece com 20% desconto",
+   "url": "https://www.hardware.com.br/hardware-indica/ryzen-7-5700x-ainda-vale-a-pena-processador-da-amd-aparece-com-20-desconto/",
+   "summary": "AMD Ryzen 7 5700X com desconto de 35%: alto desempenho para jogos e criação de conteúdo. Confira a oferta!",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/07/2-1-26-1424x801.jpg",
+   "at": 1795962657000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Criador do PlayStation revela que sua “intenção secreta” era fazer a Microsoft criar o Xbox",
+   "url": "https://www.hardware.com.br/games/playstation-microsoft-criar-o-xbox/",
+   "summary": "Ken Kutaragi afirma ter recusado uma proposta da Microsoft propositalmente para incentivar a empresa a entrar no mercado de consoles",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Criador-do-PlayStation-revela-que-sua-intencao-secreta-era-fazer-a-Microsoft-criar-o-Xbox.jpg",
+   "at": 1795962360000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Base de carregamento Dualsense com 33% OFF: o acessório indispensável para quem tem PS5",
+   "url": "https://www.hardware.com.br/hardware-indica/base-de-carregamento-dualsense-o-acessorio-indispensavel-para-quem-tem-ps5/",
+   "summary": "Descubra por que a base de carregamento DualSense é o acessório indispensável para maximizar sua experiência no PlayStation 5.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2025/10/2-38-1438x809.jpg",
+   "at": 1795959003000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Entusiasta transforma PS5 Pro em “PC gamer” com water cooler após 120 horas de trabalho",
+   "url": "https://www.hardware.com.br/games/ps5-pro-em-pc-gamer/",
+   "summary": "Projeto personalizado substitui o sistema de refrigeração original do PS5 Pro e utiliza componentes de PC e peças impressas em 3D",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Entusiasta-transforma-PS5-Pro-em-PC-gamer-com-water-cooler-apos-120-horas-de-trabalho.jpg",
+   "at": 1795958874000,
+   "source": "Hardware.com.br"
+  },
   {
    "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
    "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
@@ -710,14 +798,6 @@
    "source": "Adrenaline"
   },
   {
-   "title": "Black Friday da Amazon tem controle oficial Xbox Pulse Red com desconto especial",
-   "url": "https://www.hardware.com.br/artigos/black-friday-da-amazon-xbox-pulse-red/",
-   "summary": "Acessório oficial da Microsoft oferece conectividade Bluetooth, autonomia de até 40 horas e compatibilidade com diversas plataformas",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Black-Friday-da-Amazon-tem-controle-oficial-Xbox-Pulse-Red-com-desconto-especial.jpg",
-   "at": 1795870410000,
-   "source": "Hardware.com.br"
-  },
-  {
    "title": "Singer LiSA, Voice Actor Tatsuhisa Suzuki Announce Divorce",
    "url": "https://www.animenewsnetwork.com/interest/2026-11-28/singer-lisa-voice-actor-tatsuhisa-suzuki-announce-divorce/.244275",
    "summary": "2 entertainers made the announcement separately",
@@ -725,30 +805,6 @@
    "at": 1795869911000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "GTA 6: Guias, dicas, lista de códigos e tudo o que você precisa saber sobre o game da Rockstar",
-   "url": "https://br.ign.com/grand-theft-auto-vi/157919/gta-6-guias-dicas-lista-de-codigos-e-tudo-o-que-voce-precisa-saber-sobre-o-game-da-rockstar",
-   "summary": "Tudo que você precisa para ficar por dentro do game GTA 6 chegou e se você está perdido ou quer algumas dicas para compeltar 100% game, preparamos uma lista de todos os guias,…",
-   "img": "https://sm.ign.com/ign_br/news/g/gta-6-caus/gta-6-causes-17-spike-in-time-off-requests-on-games-release_xcwx.jpg",
-   "at": 1795867235000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Final feliz: depois de acusar a Rockstar de roubo de imagem e exigir milhões de dólares, Coringa da Flórida vira dublador em GTA 6",
-   "url": "https://br.ign.com/grand-theft-auto-vi/158008/final-feliz-depois-de-acusar-a-rockstar-de-roubo-de-imagem-e-exigir-milhoes-de-dolares-coringa-da-fl",
-   "summary": "Nome dele aparece nos créditos oficiais do game no site da Rockstar Lawrence Sullivan, que tentou entrar em conflito com a Rockstar em 2023, conseguiu se tornar um dos dubladores…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_w5kh.jpg",
-   "at": 1795867229000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "\"Não, não posso. Não vou. E acho que você não quer que eu faça isso\": uma das melhores séries da Netflix segue em hiato porque o diretor se recusou a fazer uma ",
-   "url": "https://br.ign.com/netflix/157994/nao-nao-posso-nao-vou-e-acho-que-voce-nao-quer-que-eu-faca-isso-uma-das-melhores-series-da-netflix-s",
-   "summary": "Custo de US$ 100 milhões para fazer cada temporada exigia uma audiência maior A Netflix pediu a David Fincher que incluísse cenas de perseguição com armas de fogo ao estilo de CSI…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_fqaa.jpg",
-   "at": 1795863629000,
-   "source": "IGN Brasil"
   },
   {
    "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
@@ -911,14 +967,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Black Friday: Volante Logitech G923 entra em oferta na Amazon com mais de R$ 1.250 em desconto",
-   "url": "https://www.hardware.com.br/hardware-indica/black-friday-volante-logitech-g923-oferta-amazon/",
-   "summary": "Volante compatível com PS5, PS4 e PC vem acompanhado de pedais com embreagem e tecnologias para aumentar a imersão.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-27-165342-1376x774.jpg",
-   "at": 1795809257000,
-   "source": "Hardware.com.br"
-  },
-  {
    "title": "Cofundador da RARE revela imagens inéditas de Conker 64",
    "url": "https://www.adrenaline.com.br/games/cofundador-da-rare-revela-imagens-ineditas-de-conker-64/",
    "summary": "Antes de virar Bad Fur Day, Twelve Tales: Conker 64 foi criado para ser um jogo de plataforma infantil",
@@ -1034,14 +1082,6 @@
    "source": "GameSpot"
   },
   {
-   "title": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\"",
-   "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-   "summary": "Would Rockstar really set a future Grand Theft Auto game outside of the United States? The concept's been mooted recently, particularly in reporting on a recent Rockstar interview…",
-   "img": "https://assetsio.gnwcdn.com/GTA-6-review-5.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795797960000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Próxima Semana em XBOX: novos jogos de 30 de novembro a 4 de dezembro",
    "url": "https://news.xbox.com/pt-br/2026/11/27/proxima-semana-em-xbox-novos-jogos-de-30-de-novembro-a-4-de-dezembro/",
    "summary": "The post Próxima Semana em XBOX: novos jogos de 30 de novembro a 4 de dezembro appeared first on Xbox Wire em Português .",
@@ -1058,44 +1098,12 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "DualSense de Gran Turismo: garanta a edição limitada com desconto na Amazon",
-   "url": "https://www.hardware.com.br/artigos/dualsense-de-gran-turismo-amazon/",
-   "summary": "Controle comemorativo dos 30 anos da franquia de corrida da PlayStation tem lançamento previsto para dezembro",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/DualSense-de-Gran-Turismo-garanta-a-edicao-limitada-com-desconto-na-Amazon.jpg",
-   "at": 1795795931000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Adeus ao drift? Controle GameSir Nova Lite recebe desconto na Black Friday da Amazon",
-   "url": "https://www.hardware.com.br/artigos/controle-gamesir-black-friday/",
-   "summary": "Controle sem fio oferece analógicos magnéticos resistentes ao drift, três opções de conectividade e compatibilidade com PC, Nintendo Switch e celulares",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Adeus-ao-drift-Controle-GameSir-Nova-Lite-recebe-desconto-na-Black-Friday-da-Amazon.jpg",
-   "at": 1795794693000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame",
-   "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
-   "summary": "Hollow Knight: Silksong developer Team Cherry debuted a special 'Cherry Time Special Presentation' today (27th November), with the aim of bringing more information to light about…",
-   "img": "https://assetsio.gnwcdn.com/sea-of-sorrows-silksong.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795792570000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Hollow Knight: Silksong’s First Major Expansion Arrives December 11, And It’s Free",
    "url": "https://www.gamespot.com/articles/hollow-knight-silksongs-first-major-expansion-is-a-free-trip-under-the-sea/",
    "summary": "Hollow Knight: Silksong developer Team Cherry has shown a first look at the upcoming Sea of Sorrow expansion. The first major--and free--expansion for Silksong takes players to a…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/11/Sea-of-Sorrow.jpg?w=300",
    "at": 1795792399000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Finally Has A Release Date",
-   "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date",
-   "summary": "The game's first free expansion. We had our fingers crossed that Team Cherry might reveal the release date for Hollow Knight: Silksong 's first DLC in its special presentation…",
-   "img": "https://images.nintendolife.com/b71d6588f7076/large.jpg",
-   "at": 1795792380000,
-   "source": "Nintendo Life"
   },
   {
    "title": "Anime de The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me ganha trailer e data de lançamento",
@@ -1105,14 +1113,6 @@
    "at": 1795788300000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Bundle Nintendo Switch 2 + EA Sports FC 27 por menos de R$ 3.534: console e jogo prontos para começar a partida",
-   "url": "https://www.hardware.com.br/hardware-indica/bundle-nintendo-switch-2-ea-sports-fc-27-por-menos-de-r-3-534-console-e-jogo-prontos-para-comecar-a-partida/",
-   "summary": "Bundle Nintendo Switch 2 + EA Sports FC 27 por menos de R$ 3.710: console, tela de 7,9″, Joy-Con 2 e o jogo completo para baixar.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/switch-2.jpg",
-   "at": 1795788017000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Anime Welcome to Demon School! Iruma-kun: IruMafia Edition revela artista responsável por seu tema de abertura",
