@@ -1,10 +1,10 @@
 {
- "atualizadoEm": 1796066392359,
+ "atualizadoEm": 1796076843805,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
-   "ok": true,
-   "itens": 10
+   "ok": false,
+   "itens": 0
   },
   {
    "nome": "Xbox Wire Brasil",
@@ -29,7 +29,7 @@
   {
    "nome": "Hardware.com.br",
    "ok": true,
-   "itens": 15
+   "itens": 12
   },
   {
    "nome": "Eurogamer",
@@ -78,6 +78,258 @@
   }
  ],
  "itens": [
+  {
+   "title": "Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers",
+   "url": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
+   "summary": "Hideo Kojima 's OD might scare the crap out of you, so the acclaimed game director once considered adding diapers to special editions of the upcoming horror game. Read more",
+   "img": "https://assetsio.gnwcdn.com/An-image-from-Hideo-Kojima's-upcoming-game-OD-showing-a-female-with-her-mouth-open-in-a-scream-as-two-large-hand-looking-shapes-clasp-her-face.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796076470000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Finalzinho de Cyber Monday: carregador portátil turbo por menos de R$ 100 no Mercado Livre",
+   "url": "https://br.ign.com/descontos/158104/finalzinho-de-cyber-monday-carregador-portatil-turbo-por-menos-de-r-100-no-mercado-livre",
+   "summary": "Power bank da i2GO tem 10.000 mAh, visor digital e três portas",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/i2go-probat017-capa_vcea.jpg",
+   "at": 1796076185000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Remedy Says A Quantum Break Sequel Is Up To Microsoft, And We Totally Deserve It",
+   "url": "https://www.gamespot.com/articles/remedy-says-a-quantum-break-sequel-is-up-to-microsoft-and-we-totally-deserve-it/",
+   "summary": "Developer Remedy Entertainment may be locked in on the Control universe , but don't forget that the narrative-shooter studio also developed the media-blending cover shooter…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/qb-image.jpg?w=300",
+   "at": 1796075527000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Cyber Monday: membros Prime ganham desconto de 25% em monitor gamer 24\" da Philips",
+   "url": "https://br.ign.com/descontos/158102/cyber-monday-membros-prime-ganham-desconto-de-25-em-monitor-gamer-24-da-philips",
+   "summary": "O Philips 241V8LAB tem tela de 100 Hz, som integrado e está saindo por menos de R$ 360",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/philips-241v8lab-produto_vtb1.jpg",
+   "at": 1796074477000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+   "url": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+   "summary": "The recent Steam Next Fest was, to put it mildly, a bit of a disaster , with AI slop flooding the store and making it remarkably difficult to find games worth playing. Now, Valve…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/Next-Fest-main.webp?w=300",
+   "at": 1796074417000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Blue Box Season 2 ‒ Episode 8",
+   "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-8/.244309",
+   "summary": "At its best, this show has always been able to evoke the rosy, magic-hour glow of unbridled and youthful romance. This episode is nothing if not Blue Box at its absolute best.",
+   "img": "",
+   "at": 1796074200000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Hideo Kojima quer incluir fraldas na edição especial de OD por jogo ser muito assustador",
+   "url": "https://br.ign.com/od-knock/158103/hideo-kojima-quer-incluir-fraldas-na-edicao-especial-de-od-por-jogo-ser-muito-assustador",
+   "summary": "Tão aterroizante que você vai se cagar de medo Ao longo dos anos, vimos edições de colecionador de jogos eletrônicos bastante bizarras, mas Hideo Kojima talvez tenha superado…",
+   "img": "https://sm.ign.com/ign_br/photo/default/kojima-productions-10th-anniversary-livestream-beyond-the-st_3ahg.jpg",
+   "at": 1796074080000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "GTA 6 Might Be The Best Bird-Watching Game Ever Made",
+   "url": "https://www.gamespot.com/articles/gta-6-might-be-the-best-bird-watching-game-ever-made/",
+   "summary": "There's a lot to do in Grand Theft Auto 6 , Rockstar Games' hottest open-world crime sim. You can shoot gang members in the knees to lower your criminal profile. You can smuggle…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/gta6-image-1.jpg?w=300",
+   "at": 1796073117000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Lançamentos de jogos em dezembro de 2026 – veja lista!",
+   "url": "https://www.adrenaline.com.br/games/lancamentos-de-jogos-em-dezembro-de-2026-veja-lista/",
+   "summary": "Confira a lista de jogos lançamentos de dezembro de 2026, que conta com Stage Tour, Rayman Legends Retold e mais",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/stage-tour-640x400.webp",
+   "at": 1796073060000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Heavy Rain Dev Hit With Layoffs During Troubled Production On Star Wars Game",
+   "url": "https://www.gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game/",
+   "summary": "Developers for the in-production narrative game Star Wars Eclipse have been laid off by studio Quantic Dream, according to a report. It's another unfortunate update regarding this…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/star_wars_eclipse_still_9.jpg?w=300",
+   "at": 1796072844000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Sistema de moralidade muda o que GTA pode ser, afirma Rockstar Games",
+   "url": "https://www.adrenaline.com.br/games/sistema-de-moralidade-muda-o-que-gta-pode-ser-afirma-rockstar-games/",
+   "summary": "Segundo a empresa, a mecânica de GTA 6 torna os jogadores mais conscientes de suas ações",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/GTA-6-Censurado-Japao-640x400.jpeg",
+   "at": 1796072814000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+   "url": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+   "summary": "GTA 6 's record-breaking success has extended well beyond the game itself. GTA 6: The Album just became the first-ever video game project to hit number one on the Billboard 200…",
+   "img": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796072560000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "O filme de maior sucesso do ano no Prime Video é um suspense policial que fracassou nos cinemas",
+   "url": "https://br.ign.com/prime-video/158099/o-filme-de-maior-sucesso-do-ano-no-prime-video-e-um-suspense-policial-que-fracassou-nos-cinemas",
+   "summary": "Chris Hemsworth estrela a produção que conta também com Mark Ruffalo e Halle Berry Apesar de ter fracassado nos cinemas, o filme decolou completamente na plataformas de streaming…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_syr4.jpg",
+   "at": 1796072425000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Últimas horas da Black da Amazon! Fire TV Stick HD por apenas R$ 220",
+   "url": "https://br.ign.com/descontos/158101/ultimas-horas-da-black-da-amazon-fire-tv-stick-hd-por-apenas-r-220",
+   "summary": "Modelo mais recente tem Wi-Fi 6 e streaming em Full HD",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/fire-tv-stick-hd-capa-1280x720_sb83.jpg",
+   "at": 1796072100000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Fortnite’s Next Chapter Is… Fortnite Infinite?",
+   "url": "https://www.gamespot.com/articles/fortnites-next-chapter-is-fortnite-infinite/",
+   "summary": "Fortnite Chapter 7 is wrapping up, allowing us to finally move on from one of the game's most contentious chapters yet. But it's looking like the next chapter might be something…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/fortnite-infinite.jpg?w=300",
+   "at": 1796071790000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Bethesda’s Parent Company Is Renamed To What It Should Have Always Been Called",
+   "url": "https://www.gamespot.com/articles/zenimax-is-now-bethesda-softworks/",
+   "summary": "ZeniMax, the parent company of publisher Bethesda Softworks and its numerous developers, is officially changing its name. That new name? Bethesda Softworks. The name change was…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/Bethesda-Softworks.jpg?w=300",
+   "at": 1796071175000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "World of Warcraft: Talebound is the MMO's take on a roguelike \"action RPG mode,\" coming tomorrow",
+   "url": "https://www.eurogamer.net/world-of-warcraft-talebound-mmo-roguelite",
+   "summary": "World of Warcraft: Talebound is a new standalone game mode coming to the evergreen MMO that's inspired by roguelikes and all things witchy. There's three unique classes, four…",
+   "img": "https://assetsio.gnwcdn.com/warcraft-talebound.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796070690000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Ranma ½ Season 3 ‒ Episode 9",
+   "url": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-9/.244308",
+   "summary": "Any normal girl would likely be killed by Ryoga’s rough-housing.",
+   "img": "",
+   "at": 1796070600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame",
+   "url": "https://www.gamespot.com/articles/gta-6s-perfect-first-heist-is-burdened-by-one-imperfect-minigame/",
+   "summary": "Chapter 3 of Grand Theft Auto 6 ends with a banger of a mission, one that has Jason and Lucia participate in an elaborately planned bank robbery. It's memorable and action-packed,…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_02_66b42e.jpg?w=300",
+   "at": 1796070031000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Spec Ops: The Line Dev Files For Bankruptcy After 27 Years",
+   "url": "https://www.gamespot.com/articles/spec-ops-the-line-dev-files-for-bankruptcy-after-27-years/",
+   "summary": "It's a sad day in the games industry as Yager Development, one of Germany's largest game developers, has filed a preliminary notice of insolvency with the country's authorities.…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/sotl-image.jpg?w=300",
+   "at": 1796069523000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
+   "url": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
+   "summary": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promising \"new gameplay…",
+   "img": "https://assetsio.gnwcdn.com/2-(1)-(1).png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796069520000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "\"Dá para ver o quanto ele treina\": Arnold Schwarzenegger se orgulha do filho que seguiu seus passos como fisiculturista",
+   "url": "https://br.ign.com/arnold-schwarzenegger/158094/da-para-ver-o-quanto-ele-treina-arnold-schwarzenegger-se-orgulha-do-filho-que-seguiu-seus-passos-com",
+   "summary": "O ex-governador da Califórnia também elogiou Joseph Baena na carreira fora da modalidade Aos 29 anos, o jovem começou a praticar fisiculturismo, deixando Arnold Schwarzenegger…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_9jdz.jpg",
+   "at": 1796068827000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "November Had Great Games Outside Of GTA 6 And Ocarina Of Time",
+   "url": "https://www.gamespot.com/articles/november-had-great-games-outside-of-gta-6-and-ocarina-of-time/",
+   "summary": "Grand Theft Auto 6 has been taking up most of the oxygen in the gaming world (and beyond) in November, as was to be expected for such a monumental release 13 years in the making.…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Staff-Picks-November-2026.jpg?w=300",
+   "at": 1796068800000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Attack on Titan 3 libera demo gratuita amanhã, dia 1 de dezembro",
+   "url": "https://www.adrenaline.com.br/games/attack-on-titan-3-libera-demo-gratuita-amanha-dia-1-de-dezembro/",
+   "summary": "Demo de Attack on Titan 3 traz criador de personagem e vai oferecer item cosmético no jogo final",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/attack-on-titan-3-demo-640x400.jpg",
+   "at": 1796068743000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Esposa pede a cabeça do marido em World of Warcraft porque ele estava ficando acordado até tarde",
+   "url": "https://br.ign.com/world-of-warcraft-forever/158100/esposa-pede-a-cabeca-do-marido-em-world-of-warcraft-porque-ele-estava-ficando-acordado-ate-tarde",
+   "summary": "Respeite a hora de dormir WoW Forever continua firme e forte; embora, certamente, alguns jogadores estejam começando a se afastar, o jogo ainda mantém muita gente fisgada. Um…",
+   "img": "https://sm.ign.com/ign_br/news/w/wife-sends/wife-sends-players-to-kill-husbands-character-in-wow-because_47fs.png",
+   "at": 1796068630000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
+   "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
+   "summary": "Gears of War: E-Day 's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversary, developer The Coalition is…",
+   "img": "https://assetsio.gnwcdn.com/Gears-of-War-E-Day-(3).jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796067910000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Nova patente da Nintendo sugere que jogos de DS e 3DS podem estar cada vez mais próximos para o Switch Online",
+   "url": "https://br.ign.com/nintendo/158086/nova-patente-da-nintendo-sugere-que-jogos-de-ds-e-3ds-podem-estar-cada-vez-mais-proximos-para-o-swit",
+   "summary": "Vazamento passado indicava que um jogo de 3DS de Zelda poderia entrar no catálogo do Nintendo Switch Online A Nintendo registrou uma patente que sugere, segundo fãs, que jogos de…",
+   "img": "https://sm.ign.com/ign_br/news/a/an-updated/an-updated-nintendo-switch-2-screen-has-reportedly-surfaced_tdjn.png",
+   "at": 1796067404000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Firefly Wedding ‒ Episode 8",
+   "url": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-8/.244304",
+   "summary": "Shinpei has no intention of letting the two get off the island.",
+   "img": "",
+   "at": 1796067000000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Disney divulga segundo teaser de Star Wars: Starfighter (o primeiro com cenas)",
+   "url": "https://br.ign.com/star-wars-shawn-levy-project/158096/disney-divulga-segundo-teaser-de-star-wars-starfighter-o-primeiro-com-cenas",
+   "summary": "Filme estreia em 28 de maio de 2027 Star Wars: Starfighter chega em 28 de maio de 2027, e a Disney acaba de divulgar o segundo teaser — o primeiro a trazer cenas reais do próximo…",
+   "img": "https://sm.ign.com/ign_br/news/d/disney-deb/disney-debuts-first-actual-star-wars-starfighter-trailer-sho_c756.jpg",
+   "at": 1796066817000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Dekaranger: Lançamento de livro inédito continua a história do esquadrão",
+   "url": "https://www.jbox.com.br/2026/11/30/dekaranger-lancamento-de-livro-inedito-continua-a-historia-do-esquadrao/",
+   "summary": "Escrita Hideaki Tsukada, a obra chegou às livrarias japonesas nesta segunda-feira e contará com evento especial reunindo o elenco em Tóquio.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/11/dekaprincipal.jpg?ssl=1",
+   "at": 1796066494000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Poucas horas para garantir o seu! Headset gamer JBL Quantum 120 por apenas R$ 150 na Black da Amazon",
+   "url": "https://br.ign.com/descontos/158095/poucas-horas-para-garantir-o-seu-headset-gamer-jbl-quantum-120-por-apenas-r-150-na-black-da-amazon",
+   "summary": "Oferta por tempo limitado é exclusiva para membros Prime",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/jbl-quantum-120-ice-capa-1280x720_fk4k.jpg",
+   "at": 1796066149000,
+   "source": "IGN Brasil"
+  },
   {
    "title": "Carreira de 64 anos, Oscar honorário e dois dos melhores filmes da história: diretor polarizante faz 89 anos",
    "url": "https://br.ign.com/ridley-scott/158091/carreira-de-64-anos-oscar-honorario-e-dois-dos-melhores-filmes-da-historia-diretor-polarizante-faz-8",
@@ -202,14 +454,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Depois de roubar a cena em GTA 6, fãs relembram atuação da atriz de Lucia no cassino de GTA Online",
-   "url": "https://br.ign.com/grand-theft-auto-online/158087/depois-de-roubar-a-cena-em-gta-6-fas-relembram-atuacao-da-atriz-de-lucia-no-cassino-de-gta-online",
-   "summary": "O papel de croupier de blackjack pode parecer secundário, mas provavelmente exigiu muito trabalho",
-   "img": "https://sm.ign.com/ign_br/news/a/after-stea/after-stealing-the-show-in-gta-6-fans-revisit-lucia-actors-o_1khe.jpg",
-   "at": 1796058369000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
    "url": "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
    "summary": "Beloved indie sci-fi series Citizen Sleeper may become a comic and even, potentially, an animated series, creator Gareth Damian Martin has said. Speaking during an interview with…",
@@ -241,14 +485,6 @@
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/codigos-pokemon-go-veja-lista-de-setembro-de-2026-e-como-resgatar-cover-640x400.jpg",
    "at": 1796057508000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "Cyber Monday: Monitores Gamer AOC da linha AGON ficam até 33% mais baratos na Amazon",
-   "url": "https://br.ign.com/descontos/158085/cyber-monday-monitores-gamer-aoc-da-linha-agon-ficam-ate-33-mais-baratos-na-amazon",
-   "summary": "Modelos de 23,8\" a 24,5\" e 27\", com até 310Hz e G-SYNC Compatible, estão em oferta na Amazon. Compare os três monitores e garanta o seu hoje! Monitores Gamer na Cyber Monday!",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/thumb-ignpsd_8mec.png",
-   "at": 1796056968000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Quer montar um PC gamer barato? Placa-mãe MSI AM4 está em oferta na Amazon",
@@ -317,30 +553,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Cara-De-Barro chega ao streaming e leva o terror do DCU para sua casa",
-   "url": "https://br.ign.com/clayface/158082/cara-de-barro-chega-ao-catalogo-ao-streaming-e-leva-o-terror-do-dcu-para-sua-casa",
-   "summary": "História de origem de um dos vilões do Batman chega para compra e aluguel",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/maxresdefault-1_b37m.png",
-   "at": 1796053568000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Sebastian Stan afirma que Thunderbolts “pareceu um sucesso” porque “tinha mais nuances” do que filmes recentes do MCU",
-   "url": "https://br.ign.com/thunderbolts-1/158084/sebastian-stan-afirma-que-thunderbolts-pareceu-um-sucesso-porque-tinha-mais-nuances-do-que-filmes-re",
-   "summary": "“Sei que foi feito com muito cuidado”",
-   "img": "https://sm.ign.com/ign_br/news/s/sebastian-/sebastian-stan-says-thunderbolts-felt-like-a-success-because_tsmy.png",
-   "at": 1796053308000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "QLED, 4K e 120 Hz: Smart TV Philips de 50 polegadas fica mais barata na Cyber Monday da Amazon",
-   "url": "https://br.ign.com/descontos/158083/qled-4k-e-120-hz-smart-tv-philips-de-50-polegadas-fica-mais-barata-na-cyber-monday-da-amazon",
-   "summary": "Smart TV Philips de 50 polegadas combina painel QLED 4K, HDR10+, Dolby Atmos e recursos para jogos, como VRR e ALLM, além do sistema Titan OS com comando de voz e Bluetooth.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_5rb8.png",
-   "at": 1796052788000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 11",
    "url": "https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-11/.244284",
    "summary": "The Scary Monsters arc is arguably the highlight of the Steel Ball Run manga’s early storylines, and I’m so happy that the anime got it right!",
@@ -357,14 +569,6 @@
    "at": 1796051700000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "Red Dead Redemption 2 atinge novo pico de jogadores no Steam enquanto fãs da Rockstar aguardam versão para PC de GTA 6",
-   "url": "https://br.ign.com/red-dead-redemption-2/158079/red-dead-redemption-2-atinge-novo-pico-de-jogadores-no-steam-enquanto-fas-da-rockstar-aguardam-versa",
-   "summary": "A Black Friday certamente contribuiu para esse aumento, mas está claro que GTA 6 causou impacto no mercado de jogos de várias maneiras",
-   "img": "https://sm.ign.com/ign_br/news/r/red-dead-r/red-dead-redemption-2-reaches-new-steam-player-peak-as-rocks_exhm.jpg",
-   "at": 1796051059000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Review: Dragon Quest Monsters: The Withered World (Switch 2) - A Cute, Cosy Catch-'Em-All, But A Little Bare",
@@ -392,44 +596,12 @@
    "source": "GameSpot"
   },
   {
-   "title": "53% OFF! Mouse gamer Redragon K1ng sai por apenas R$ 71 na Cyber Monday da Amazon",
-   "url": "https://br.ign.com/descontos/158078/53-off-mouse-gamer-redragon-k1ng-sai-por-apenas-r-71-na-cyber-monday-da-amazon",
-   "summary": "Mouse gamer ultraleve de apenas 42 gramas tem sensor de até 12.400 DPI, cinco botões programáveis e cabo USB-C removível.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/73c848e3-5e5d-4043-8233-d8b865956e24-cr0-0-1464-905-pt0-sx97_twuu.jpg",
-   "at": 1796050706000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "\"Foi preciso muita conversa\": Enfeitiçadas: Bem-vindos a Hexe quebra longa tradição da Disney",
-   "url": "https://br.ign.com/hexed/158081/foi-preciso-muita-conversa-enfeiticadas-bem-vindos-a-hexe-quebra-longa-tradicao-da-disney",
-   "summary": "O feitiço se volta contra o feiticeiro Atenção: este texto contém spoilers importantes sobre o desfecho de Enfeitiçadas: Bem-vindos a Hexe. ​Durante décadas, a jornada do herói no…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/h-20261130-114642-0000_61gv.jpg",
-   "at": 1796050548000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
    "url": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
    "summary": "Stranger Than Heaven, the next game from Yakuza and Like a Dragon developer RGG Studio, has a particularly unusual control set-up for its brawling - here, individual limbs are…",
    "img": "https://assetsio.gnwcdn.com/Stranger-Than-Heaven-Preview-3.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1796050400000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Após encerramento do estúdio e cancelamento de Mass Effect 5, EA tira site da BioWare do ar, mas comunidade resgata publicações antigas",
-   "url": "https://br.ign.com/mass-effect/158080/apos-encerramento-do-estudio-e-cancelamento-de-mass-effect-5-ea-tira-site-da-bioware-do-ar-mas-comun",
-   "summary": "Ao longo dos anos, a BioWare utilizava o blog para revelar detalhes sobre os próximos jogos do estúdio e manter fãs atualizados sobre o andamento de projetos",
-   "img": "https://sm.ign.com/ign_br/news/a/after-stud/after-studio-closure-and-the-death-of-mass-effect-5-ea-nukes_fxs3.jpg",
-   "at": 1796050216000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Fortnite anuncia conclusão épica de todos os capítulos do game no próximo final de semana",
-   "url": "https://br.ign.com/fortnite/158075/fortnite-anuncia-conclusao-epica-de-todos-os-capitulos-do-game-no-proximo-final-de-semana",
-   "summary": "Encerramento da temporada em 5 de dezembro promete marcar o fim de uma era",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/image002_3ju5.jpg",
-   "at": 1796050065000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Magic Knight Rayearth ‒ Episode 8",
@@ -579,55 +751,12 @@
    "source": "JBox"
   },
   {
-   "title": "Romelia War Chronicle ‒ Episode 9",
-   "url": "https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-9/.244280",
-   "summary": "Here we have an episode with absolutely no action or high-flying adventure whatsoever, and yet it is still the most powerful and tragic story that Romelia War Chronicle has yet…",
-   "img": "",
-   "at": 1796045400000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Kono Light Novel ga Sugoi! Book Reveals 2027 Series Rankings",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-30/kono-light-novel-ga-sugoi-book-reveals-2027-series-rankings/.244279",
-   "summary": "Too Many Losing Heroines! illustrator Imigimuru ranks #1 illustrator from #2 last year",
-   "img": "",
-   "at": 1796044500000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
    "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
    "summary": "Bethesda boss Todd Howard has confirmed The Elder Scrolls 6: Sentinel definitely takes place in the region of Hammerfell - a setting heavily suggested but never, seemingly,…",
    "img": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1796043200000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "5th Gegege no Kitarō TV Anime Gets New Sequel Short Next Fall",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-30/5th-gegege-no-kitaro-tv-anime-gets-new-sequel-short-next-fall/.244334",
-   "summary": "\"101st tale\" marks TV anime's 20th anniversary with returning lead voice, lead staff",
-   "img": "",
-   "at": 1796042389000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Everything New In Aniimo Season 2: Echoes of the Singing Sea",
-   "url": "https://www.gamespot.com/articles/everything-new-in-aniimo-season-2-echoes-of-the-singing-sea/",
-   "summary": "Aniimo 's Season 2 update \"Echoes of the Singing Sea\" arrives on December 10, bringing plenty of additional content to the free-to-play creature catcher. This major update will…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/Aniimo-Season-2.jpg?w=300",
-   "at": 1796041700000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
-   "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
-   "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=300",
-   "at": 1796040467000,
-   "source": "GameSpot"
   },
   {
    "title": "Random: Did You Spot This Heartbreaking Enemy Detail In Ocarina Of Time Remake?",
@@ -662,36 +791,12 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
-   "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
-   "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=300",
-   "at": 1796037089000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "One Of GTA 6’s Coolest Motorcycles Is Free And Just Hanging Around",
-   "url": "https://www.gamespot.com/articles/one-of-gta-6-coolest-motorcycles-is-free-and-just-hanging-around/",
-   "summary": "Motorcycles in GTA 6 are awesome , and there's no shortage of options. You can hop on a scooter, grab a chopper, or tempt fate with something that belongs on a MotoGP circuit, but…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/1a22bd8a9ab77-screenshotUrl.jpg?w=300",
-   "at": 1796036098000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
    "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
    "summary": "Updated throughout the day. It's Black Friday once more, and retailers the world over are looking to flush their inventory ahead of the holidays. There are, however, still a few…",
    "img": "https://images.nintendolife.com/567b62b9ed387/large.jpg",
    "at": 1796033400000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "How To Get A Perfect Run In The Cartel Heist In GTA 6",
-   "url": "https://www.gamespot.com/articles/gta-6-cartel-heist-perfect-run/",
-   "summary": "From robbing storeowners to escaping the police with an ATM in tow, all the crimes you’ve committed thus far in Grand Theft Auto 6 culminate in one of the most tense sequences in…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-cartel-heist-perfect-run-.jpg?w=300",
-   "at": 1796033320000,
-   "source": "GameSpot"
   },
   {
    "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
@@ -835,14 +940,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
-   "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-   "summary": "RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is…",
-   "img": "https://assetsio.gnwcdn.com/Old_School_RuneScape_Sailing_6.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795969030000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Fãs fazem o que a Naughty Dog não fez e lançam multiplayer de The Last of Us Part II",
    "url": "https://www.hardware.com.br/games/fa-multiplayer-the-last-of-us-part-ii/",
    "summary": "Desenvolvido com auxílio de inteligência artificial, Twelve Weeks é gratuito, possui código aberto e resgata elementos do multiplayer do primeiro jogo da franquia",
@@ -859,28 +956,12 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
-   "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
-   "summary": "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more",
-   "img": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795967510000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Gamer encontra relíquia da Valve no sótão dos pais: uma coleção de Half-Life lançada há 26 anos",
    "url": "https://www.hardware.com.br/noticias/gamer-encontra-half-life-platinum-collection-2000/",
    "summary": "Jogador encontra Half-Life Platinum Collection no sótão dos pais. Lançada em 2000, a edição reúne quatro clássicos da Valve anteriores ao Steam.",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/half-life.jpg",
    "at": 1795967200000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-   "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-   "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more",
-   "img": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795966320000,
-   "source": "Eurogamer"
   },
   {
    "title": "Ubisoft argumenta que chamar Skull and Bones de jogo AAAA foi apenas um “exagero publicitário”",
@@ -897,54 +978,6 @@
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/07/2-1-26-1424x801.jpg",
    "at": 1795962657000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Criador do PlayStation revela que sua “intenção secreta” era fazer a Microsoft criar o Xbox",
-   "url": "https://www.hardware.com.br/games/playstation-microsoft-criar-o-xbox/",
-   "summary": "Ken Kutaragi afirma ter recusado uma proposta da Microsoft propositalmente para incentivar a empresa a entrar no mercado de consoles",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Criador-do-PlayStation-revela-que-sua-intencao-secreta-era-fazer-a-Microsoft-criar-o-Xbox.jpg",
-   "at": 1795962360000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Base de carregamento Dualsense com 33% OFF: o acessório indispensável para quem tem PS5",
-   "url": "https://www.hardware.com.br/hardware-indica/base-de-carregamento-dualsense-o-acessorio-indispensavel-para-quem-tem-ps5/",
-   "summary": "Descubra por que a base de carregamento DualSense é o acessório indispensável para maximizar sua experiência no PlayStation 5.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2025/10/2-38-1438x809.jpg",
-   "at": 1795959003000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Entusiasta transforma PS5 Pro em “PC gamer” com water cooler após 120 horas de trabalho",
-   "url": "https://www.hardware.com.br/games/ps5-pro-em-pc-gamer/",
-   "summary": "Projeto personalizado substitui o sistema de refrigeração original do PS5 Pro e utiliza componentes de PC e peças impressas em 3D",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Entusiasta-transforma-PS5-Pro-em-PC-gamer-com-water-cooler-apos-120-horas-de-trabalho.jpg",
-   "at": 1795958874000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-   "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-   "summary": "I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word \"beautiful\" had been…",
-   "img": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795957550000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
-   "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-   "summary": "\"Great games get buried all the time\". From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a no-brainer. This is a Mouse Mode-focused…",
-   "img": "https://images.nintendolife.com/7254962a586a0/large.jpg",
-   "at": 1795957200000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Zelda: Ocarina Of Time Vets Love The Remake, But What About A First Timer?",
-   "url": "https://www.gamespot.com/articles/zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-first-timer/",
-   "summary": "Take almost any top 10 Games of All Time list, and there's a good chance I've played at least nine out of the 10 games on there. Half-Life 2, Super Mario 64, Resident Evil 4,…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/ocarina-Large-2.jpeg?w=300",
-   "at": 1795957200000,
-   "source": "GameSpot"
   },
   {
    "title": "Oblivion Battery – 2º temporada ganha trailer e previsão de estreia",
@@ -981,30 +1014,6 @@
    "at": 1795956349000,
    "cat": "geek",
    "source": "IntoxiAnime"
-  },
-  {
-   "title": "DualSense Edge com analógicos substituíveis entra em oferta na Black Friday da Amazon",
-   "url": "https://www.hardware.com.br/artigos/dualsense-edge-na-black-friday/",
-   "summary": "Versão premium do controle oficial do PS5 conta com botões personalizáveis, analógicos substituíveis e ajustes avançados de sensibilidade",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/DualSense-Edge-com-analogicos-substituiveis-entra-em-oferta-na-Black-Friday-da-Amazon.jpg",
-   "at": 1795955090000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Criador do PlayStation acredita que o “fim da era dos consoles” pode estar próximo",
-   "url": "https://www.hardware.com.br/games/playstation-fim-consoles/",
-   "summary": "Ken Kutaragi critica os preços elevados do hardware e acredita que o avanço da inteligência artificial poderá tornar os consoles tradicionais desnecessários",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Criador-do-PlayStation-acredita-que-o-fim-da-era-dos-consoles-pode-estar-proximo.jpg",
-   "at": 1795953677000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
-   "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-   "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more",
-   "img": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795952590000,
-   "source": "Eurogamer"
   },
   {
    "title": "Anime original LONA, do WIT Studio, estreia em abril de 2027",
@@ -1167,15 +1176,6 @@
    "at": 1795741339000,
    "cat": "geek",
    "source": "AnimeNew"
-  },
-  {
-   "title": "Kagurabachi: Exibição antecipada na CCXP 2026 contará com dublagem em português",
-   "url": "https://www.jbox.com.br/2026/11/26/kagurabachi-exibicao-antecipada-na-ccxp-2026-contara-com-dublagem-em-portugues/",
-   "summary": "Painel no evento tem presença confirmada de Erick Bougleux e Leonardo Santhos, codiretores da dublagem, além de nomes ainda não divulgados.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/06/Kagurabachi-destacada.jpg?ssl=1",
-   "at": 1795730783000,
-   "cat": "geek",
-   "source": "JBox"
   },
   {
    "title": "As a Reincarnated Aristocrat revela novos dubladores na 3ª temporada",
