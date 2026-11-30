@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796025021204,
+ "atualizadoEm": 1796035038607,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,72 @@
   }
  ],
  "itens": [
+  {
+   "title": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+   "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+   "summary": "Updated throughout the day. It's Black Friday once more, and retailers the world over are looking to flush their inventory ahead of the holidays. There are, however, still a few…",
+   "img": "https://images.nintendolife.com/66e38e402d7cc/large.jpg",
+   "at": 1796033400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "How To Get A Perfect Run In The Cartel Heist In GTA 6",
+   "url": "https://www.gamespot.com/articles/gta-6-cartel-heist-perfect-run/",
+   "summary": "From robbing storeowners to escaping the police with an ATM in tow, all the crimes you’ve committed thus far in Grand Theft Auto 6 culminate in one of the most tense sequences in…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-cartel-heist-perfect-run-.jpg?w=300",
+   "at": 1796033320000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "\"É ótimo e eles podem se orgulhar\": chefe da Take Two elogia o maior concorrente de GTA 6",
+   "url": "https://br.ign.com/the-legend-of-zelda-ocarina-of-time-2026/158041/e-otimo-e-eles-podem-se-orgulhar-chefe-da-take-two-elogia-o-maior-concorrente-de-gta-6",
+   "summary": "Strauss Zelnick demonstrou grande entusiasmo com Ocarina of Time O CEO da Take-Two teceu grandes elogios ao novo remake de Zelda. Mas quanta concorrência ele prevê para GTA 6?",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_64qe.jpg",
+   "at": 1796032944000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Reinado Delta em oferta! Loja oficial de Pokémon TCG faz liquidação da nova coleção na Cyber Monday",
+   "url": "https://br.ign.com/descontos/158063/reinado-delta-em-oferta-loja-oficial-de-pokemon-tcg-faz-liquidacao-da-nova-colecao-na-cyber-monday",
+   "summary": "Mega Rayquaza ex comanda a tempestade lendária da expansão ME06, com sleeved booster, booster bundle e box display em português. Aproveite a Cyber Monday na Amazon e monte sua…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/pokemon-tcg-reinado-delta-booster-box-5qn3_366608_4nkm.png",
+   "at": 1796031676000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
+   "img": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796030750000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Vencedor de Nobel e 'pai' da IA alerta: \"Se a história da humanidade fosse um único dia, estaríamos no último segundo\"",
+   "url": "https://br.ign.com/tech/158038/vencedor-de-nobel-e-pai-da-ia-alerta-se-a-historia-da-humanidade-fosse-um-unico-dia-estariamos-no-ul",
+   "summary": "Pesquisa de Geoffrey Hinton lançou as bases para ferramentas como ChatGPT, Gemini e Claude Ele não está anunciando uma data para a nossa extinção, mas sim alertando sobre a…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_bs7j.jpg",
+   "at": 1796029339000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "KLab Announces Entry to AI-Generated Vertical Short-Form Animation Production With 1st Title Magic thief RAN",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/klab-announces-entry-to-ai-generated-vertical-short-form-animation-production-with-1st-title-magic-/.244320",
+   "summary": "Magic thief RAN short scheduled for release between 2026, 2027 in over 100 countries worldwide",
+   "img": "",
+   "at": 1796026846000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Gakuen Bungo Stray Dogs Game Ends Service on January 25",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/gakuen-bungo-stray-dogs-game-ends-service-on-january-25/.244295",
+   "summary": "Smartphone game launched in November 2025",
+   "img": "",
+   "at": 1796026257000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
   {
    "title": "Star Detective Precure! Partners With VTuber Suisei Hoshimachi in Concert",
    "url": "https://www.animenewsnetwork.com/interest/2026-11-29/star-detective-precure-partners-with-vtuber-suisei-hoshimachi-in-concert/.244298",
@@ -682,28 +748,11 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "The Eminence in Shadow: Phantom Echoes Game to Launch on May 13",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274",
-   "summary": "Game to run on PS5, Switch 2, PC",
-   "img": "",
-   "at": 1795913145000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "LEGO Star Wars Firespray de Jango Fett ganha 36% de desconto na Amazon na reta final da Black Friday",
    "url": "https://br.ign.com/descontos/158053/lego-star-wars-firespray-de-jango-fett-ganha-36-de-desconto-na-amazon-na-reta-final-da-black-friday",
    "summary": "Modelo UCS traz Jango Fett, o jovem Boba Fett e suporte para exibir a nave em voo",
    "img": "https://sm.ign.com/ign_br/screenshot/default/black-friday-nave-de-jango-fett-em-lego-com-2970-pecas-esta_pey4.jpg",
    "at": 1795904660000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Edição Legacy de 007 First Light com estatueta da Arma Dourada está com R$ 1.000 de desconto na Amazon",
-   "url": "https://br.ign.com/descontos/158052/edicao-legacy-de-007-first-light-com-estatueta-da-arma-dourada-esta-com-r-1000-de-desconto-na-amazon",
-   "summary": "Pacote reúne o jogo para PS5, o conteúdo da edição Deluxe, steelcase com ímã e certificado de autenticidade",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/edicao-legacy-de-007-first-light-com-estatueta-da-arma-doura_qe6r.jpg",
-   "at": 1795901422000,
    "source": "IGN Brasil"
   },
   {
@@ -713,14 +762,6 @@
    "img": "https://www.hardware.com.br/wp-content/uploads/static/wp/2023/03/10/132320-Exoprimal.jpg",
    "at": 1795898620000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Com pesos ajustáveis e 11 botões programáveis, mouse Logitech G502 HERO sai por menos de R$ 230 na ressaca da Black Friday da Amazon",
-   "url": "https://br.ign.com/descontos/158051/com-pesos-ajustaveis-e-11-botoes-programaveis-mouse-logitech-g502-hero-sai-por-menos-de-r-230-na-res",
-   "summary": "Modelo tem iluminação RGB LIGHTSYNC, roda de rolagem de dois modos e cliques com tensionamento por mola",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/com-pesos-ajustaveis-e-11-botoes-programaveis-mouse-logitech_xbs4.jpg",
-   "at": 1795897824000,
-   "source": "IGN Brasil"
   },
   {
    "title": "2ª temporada de Black Clover mostra Yuno pronto para acabar com a batalha em nova arte",
@@ -781,15 +822,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920",
-   "summary": "Series from Sakura's Dedication manga creator debuts on December 24",
-   "img": "",
-   "at": 1795887000000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Dead Age 2 para PC de graça hoje – resgate agora!",
    "url": "https://www.adrenaline.com.br/games/pc-games/dead-age-2-para-pc-de-graca-hoje-resgate-agora/",
    "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na GOG e resgate-o para a sua conta até o dia 30 de novembro",
@@ -845,14 +877,6 @@
    "img": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-style-magazines-jason-lucia-_3c122b.jpg?w=300",
    "at": 1795880427000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Controle Xbox de Gears of War: E-Day atinge menor preço histórico na Ressaca Black Friday Amazon",
-   "url": "https://br.ign.com/descontos/158050/controle-xbox-de-gears-of-war-e-day-atinge-menor-preco-historico-na-ressaca-black-friday-amazon",
-   "summary": "A Ressaca da Black Friday da Amazon colocou o Controle Xbox de Gears of War: E-Day em seu menor preço histórico na loja. O modelo é uma edição limitada e pode ser uma boa…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/3f3d5f92-78d3-4152-ab3d-9970477ff66f_4mhp.jpg",
-   "at": 1795879572000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Controle Xbox de Gears of War: E-Day recebe oferta especial de Black Friday",
@@ -1083,14 +1107,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too",
-   "url": "https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise",
-   "summary": "Seemingly unperturbed by the criticism it faced after selling new Mass Effect merchandise following the shock closure of developer BioWare, EA is now flogging new merchandise for…",
-   "img": "https://assetsio.gnwcdn.com/dorian-dragon-age-inquisition-artwork.png?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795807240000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "HarperCollins Brasil vai apresentar novo selo de mangás e quadrinhos na CCXP 2026",
    "url": "https://www.jbox.com.br/2026/11/27/harpercollins-brasil-vai-apresentar-novo-selo-de-mangas-e-quadrinhos-na-ccxp-2026/",
    "summary": "Painel está marcado para a sexta-feira, dia 4.",
@@ -1108,14 +1124,6 @@
    "source": "GameSpot"
   },
   {
-   "title": "Site News: Nintendo Life's Black Friday Sale",
-   "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
-   "summary": "Support us with 10% off. Tis the season for Black Friday deals and we've got a couple of our own to offer to you. We hope that you are already aware that Nintendo Life relies on…",
-   "img": "https://images.nintendolife.com/eecbc5fa0f938/large.jpg",
-   "at": 1795802400000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Ultraman Teo: Novo filme ganha título, sinopse e data de estreia no Japão",
    "url": "https://www.jbox.com.br/2026/11/27/ultraman-teo-novo-filme-ganha-titulo-sinopse-e-data-de-estreia-no-japao/",
    "summary": "Longa marca o último trabalho da atriz Noa Nakada, falecida recentemente.",
@@ -1123,14 +1131,6 @@
    "at": 1795801399000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "All Meditation Spots In GTA 6",
-   "url": "https://www.gamespot.com/articles/gta-6-meditation-spot-locations-guide/",
-   "summary": "Sometimes, you just want to step away and relax from all the hustle and bustle in Grand Theft Auto 6 . By “hustle,” we mean ransacking the vaults of banks, and by “bustle,” we…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-meditation-spots-guide-.jpg?w=300",
-   "at": 1795799868000,
-   "source": "GameSpot"
   },
   {
    "title": "Killer Shark in Another World ganhará anime",
