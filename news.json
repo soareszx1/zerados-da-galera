@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796090533544,
+ "atualizadoEm": 1796102187800,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -79,17 +79,67 @@
  ],
  "itens": [
   {
+   "title": "Octopath Traveler 0 Free Update Launches This Week, Adds New Residents And Secret Boss",
+   "url": "https://www.nintendolife.com/news/2026/12/octopath-traveler-0-free-update-launches-this-week-adds-new-residents-and-secret-boss",
+   "summary": "Including Elliot from The Adventures of Elliot! As part of Octopath Traveler 's 8th anniversary celebrations, Square Enix has announced the latest entry Octopath Traveler 0 will…",
+   "img": "https://images.nintendolife.com/b302e7e48eed1/large.jpg",
+   "at": 1796101200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
+   "url": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
+   "summary": "\"The beginning of something new\". Epic's battle royale Fortnite is continually expanding, and the next major update on the way is \"something big\" known as Fortnite Infinite . It's…",
+   "img": "https://images.nintendolife.com/afe713cf0fa32/large.jpg",
+   "at": 1796099400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Crunchyroll's Anime Nights Screens The Guy She Was Interested In Wasn't a Guy at All, More on December 14",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/crunchyroll-anime-nights-screens-the-guy-she-was-interested-in-wasnt-a-guy-at-all-more-on-december-/.244341",
+   "summary": "MASHLE: MAGIC AND MUSCLES , Sekiro: No Defeat , The World's Finest Assassin , more to also screen at event",
+   "img": "",
+   "at": 1796093815000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Bethesda's New Retro-Style Logo Will Appear In Its Future Game Releases",
+   "url": "https://www.nintendolife.com/news/2026/12/bethesdas-new-retro-style-logo-will-appear-in-its-future-game-releases",
+   "summary": "See it in motion here. Back in July, Bethesda Softworks announced it was celebrating its 40th anniversary with a logo inspired by the company's roots, and it's now shared an…",
+   "img": "https://images.nintendolife.com/317d5b61d1c67/large.jpg",
+   "at": 1796093700000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Supernatural Comedy Boys-Love Manga My Noisy Roommate Gets Live-Action Series",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/supernatural-comedy-boys-love-manga-my-noisy-roommate-gets-live-action-series/.244346",
+   "summary": "Series based on Kaho Ozaki's manga debuts in January 2027",
+   "img": "",
+   "at": 1796092409000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "GTA VI por menos de R$400! Jogo do momento para PS5 surge com desconto na Cyber Monday da Amazon",
+   "url": "https://br.ign.com/descontos/158105/gta-vi-por-menos-de-r400-jogo-do-momento-para-ps5-surge-com-desconto-na-cyber-monday-da-amazon",
+   "summary": "Lançado em 19 de novembro, GTA VI aparece com preço reduzido para PS5 na Cyber Monday da Amazon. Confira os detalhes do jogo e garanta sua cópia pelo link da oferta! GTA VI na…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/ign-21_ueys.jpg",
+   "at": 1796091899000,
+   "source": "IGN Brasil"
+  },
+  {
    "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Choice",
    "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-choice",
-   "summary": "Who will win? The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice award, which takes place across three rounds and gives the fans…",
-   "img": "https://images.nintendolife.com/30d68243b14bf/large.jpg",
+   "summary": "Round one votes are now open. The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice award, which takes place across three rounds and…",
+   "img": "https://images.nintendolife.com/420c259f28222/large.jpg",
    "at": 1796090100000,
    "source": "Nintendo Life"
   },
   {
    "title": "The Zelda Movie Had A Hard Time Finding Link, Even After A \"Massive Search\" Worldwide",
    "url": "https://www.nintendolife.com/news/2026/12/the-zelda-movie-had-a-hard-time-finding-link-even-after-a-massive-search-worldwide",
-   "summary": "The casting directors had to dig deep. Details about the Zelda live-action movie have been mostly kept a secret, but the film's casting directors have now shed some light on how…",
+   "summary": "It required the casting directors to dig deep. Details about the Zelda live-action movie have been mostly kept a secret, but the film's casting directors have now shed some light…",
    "img": "https://images.nintendolife.com/849b9b12de7c0/large.jpg",
    "at": 1796085900000,
    "source": "Nintendo Life"
@@ -513,14 +563,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Em 1972, um britânico regou uma planta dentro de uma garrafa pela última vez; 40 anos depois, ele havia criado uma versão em miniatura da Terra",
-   "url": "https://br.ign.com/tech/158089/em-1972-um-britanico-regou-uma-planta-dentro-de-uma-garrafa-pela-ultima-vez-40-anos-depois-ele-havia",
-   "summary": "O experimento tem demonstrado há décadas que, quando as condições são adequadas, a natureza precisa pouco de nós",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/blob_8d93.png",
-   "at": 1796059377000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Ubisoft Has Hidden $500,000’s Worth Of Treasure Somewhere In The Caribbean",
    "url": "https://www.gamespot.com/articles/ubisoft-has-hidden-500000s-worth-of-treasure-somewhere-in-the-caribbean/",
    "summary": "Ubisoft is challenging every pirate out there to solve puzzles and locate a chest buried in the Caribbean that's worth $500,000 in a treasure hunt inspired by Assassin's Creed:…",
@@ -671,15 +713,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Dragon Quest Monsters: The Withered World Game Review",
-   "url": "https://www.animenewsnetwork.com/review/game/nintendo-switch-nintendo-switch-2-playstation-5-microsoft-windows-xbox-series-x-and-series-s/dragon-/.244324",
-   "summary": "The monsters are terrific, the leads likable, and the world charming.",
-   "img": "",
-   "at": 1796050800000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Pokemon Dev’s New Action-RPG Is Cheaper Than Ever, And Now’s The Time To Try It",
    "url": "https://www.gamespot.com/articles/pokemon-devs-new-action-rpg-is-cheaper-than-ever-and-nows-the-time-to-try-it/",
    "summary": "As a gamer for over 23 years and counting, I’m used to seeing Game Freak as the Pokemon developer—I’m sure you probably feel the same. So when Beast of Reincarnation was revealed,…",
@@ -694,15 +727,6 @@
    "img": "https://assetsio.gnwcdn.com/Stranger-Than-Heaven-Preview-3.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1796050400000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Magic Knight Rayearth ‒ Episode 8",
-   "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-8/.244282",
-   "summary": "Congrats to Rafaga and CLAMP for predicting Black Clover and Mashle .",
-   "img": "",
-   "at": 1796049000000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Morre Minoru Nonaka, mangaká de ‘Gavan’ e designer de ‘Cybercop’",
@@ -881,14 +905,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Fatal Fury: City Of The Wolves Announces Tekken Collab",
-   "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
-   "summary": "Update: Reina arrives 17th December, Season Pass 4 announced. : SNK has already expanded the roster in Fatal Fury: City of the Wolves with characters like Ken and Chun-Li from…",
-   "img": "https://images.nintendolife.com/31016a7435005/large.jpg",
-   "at": 1795996500000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Oito anos após anúncio, The Elder Scrolls 6 avança em ritmo acelerado, diz Bethesda",
    "url": "https://www.adrenaline.com.br/games/oito-anos-apos-anuncio-the-elder-scrolls-6-avanca-em-ritmo-acelerado-diz-bethesda/",
    "summary": "The Elder Scrolls 6: Sentinel avança em Hammerfell, diz Todd Howard. Saiba o que o diretor revelou sobre o desenvolvimento do RPG!",
@@ -980,22 +996,6 @@
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/gta-6-bandeira.jpg",
    "at": 1795970402000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Fãs fazem o que a Naughty Dog não fez e lançam multiplayer de The Last of Us Part II",
-   "url": "https://www.hardware.com.br/games/fa-multiplayer-the-last-of-us-part-ii/",
-   "summary": "Desenvolvido com auxílio de inteligência artificial, Twelve Weeks é gratuito, possui código aberto e resgata elementos do multiplayer do primeiro jogo da franquia",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Fas-fazem-o-que-a-Naughty-Dog-nao-fez-e-lancam-multiplayer-de-The-Last-of-Us-Part-II.jpg",
-   "at": 1795968413000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026",
-   "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
-   "summary": "Nintendo Life eShop Selects. With both the remake of The Best Video Game of All Time™ and a new contender for The Best Video Game of All Time™ releasing within a couple of weeks…",
-   "img": "https://images.nintendolife.com/73a536848030a/large.jpg",
-   "at": 1795968000000,
-   "source": "Nintendo Life"
   },
   {
    "title": "Oblivion Battery – 2º temporada ganha trailer e previsão de estreia",
