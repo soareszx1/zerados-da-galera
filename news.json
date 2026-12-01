@@ -1,10 +1,10 @@
 {
- "atualizadoEm": 1796076843805,
+ "atualizadoEm": 1796090533544,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
-   "ok": false,
-   "itens": 0
+   "ok": true,
+   "itens": 10
   },
   {
    "nome": "Xbox Wire Brasil",
@@ -79,6 +79,90 @@
  ],
  "itens": [
   {
+   "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Choice",
+   "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-choice",
+   "summary": "Who will win? The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice award, which takes place across three rounds and gives the fans…",
+   "img": "https://images.nintendolife.com/30d68243b14bf/large.jpg",
+   "at": 1796090100000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "The Zelda Movie Had A Hard Time Finding Link, Even After A \"Massive Search\" Worldwide",
+   "url": "https://www.nintendolife.com/news/2026/12/the-zelda-movie-had-a-hard-time-finding-link-even-after-a-massive-search-worldwide",
+   "summary": "The casting directors had to dig deep. Details about the Zelda live-action movie have been mostly kept a secret, but the film's casting directors have now shed some light on how…",
+   "img": "https://images.nintendolife.com/849b9b12de7c0/large.jpg",
+   "at": 1796085900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Live-Action Mashle: Magic and Muscles Film's Teaser Unveils More Cast",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/live-action-mashle-magic-and-muscles-film-teaser-unveils-more-cast/.244342",
+   "summary": "Mamoru Miyano, 16 others join cast of March 19 film",
+   "img": "",
+   "at": 1796085094000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Jogos em oferta na Steam com até 90% de desconto nesta semana",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-em-oferta-na-steam-com-ate-90-de-desconto-nesta-semana-39/",
+   "summary": "A Steam renovou as ofertas da semana em sua plataforma com diversos jogos para PC com desconto por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/10/hot-wheels-unleashed-2-turbocharged-640x400.jpg",
+   "at": 1796080980000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "GTA 6 tem furacões? Entenda como funciona e como liberar o fenômeno climático no jogo",
+   "url": "https://www.adrenaline.com.br/games/gta-6-tem-furacoes-entenda-como-funciona-e-como-liberar-o-fenomeno-climatico-no-jogo/",
+   "summary": "Furacões em GTA 6 exigem missão secreta em North Leonard County. Saiba como invadir o bunker e desbloquear o clima de Leonida!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/gta-6-tem-furacoes-entenda-como-funciona-e-como-liberar-o-fenomeno-climatico-no-jogo-cover-640x400.jpg",
+   "at": 1796080623000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Anime Free Fire: Daybreak tem estreia anunciada para abril de 2027 em novo trailer",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/30/free-fire-daybreak-anime-estreia-abril-2027-novo-trailer",
+   "summary": "A estreia mundial será realizada durante a Comic Con Experience 2026",
+   "img": "https://a.storyblok.com/f/178900/960x540/5d2261b2fb/free-fire-daybreak-trailer-2.png",
+   "at": 1796080500000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Anime Magical Sisters Lulutto Lilly se prepara para o episódio final com nova ilustração promocional",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/30/magical-sisters-lulutto-lilly-episodio-final-nova-ilustracao-promocional",
+   "summary": "Além disso, uma nova loja temporária apresenta ilustrações inéditas das idols da série",
+   "img": "https://a.storyblok.com/f/178900/1460x1033/fada6da7b3/magical-sisters-lulutto-lilly-climax-visual.png",
+   "at": 1796079900000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
+   "url": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
+   "summary": "Some behind-the-scenes reshuffling will affect World of Warcraft's internal leadership. Long-time game director Ion Hazzikostas is WoW's new executive producer, taking over for…",
+   "img": "https://assetsio.gnwcdn.com/starcraft-2030-blizzard-dan-hay.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796078230000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episodes 8-9",
+   "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episodes-8-9/.244337",
+   "summary": "I'm not sure if there's anything sadder this season than Billaura riding off to be married with the bottle of love potion in her hand.",
+   "img": "",
+   "at": 1796077800000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far. A report from Fox 5 DC…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_07.jpg?w=300",
+   "at": 1796077021000,
+   "source": "GameSpot"
+  },
+  {
    "title": "Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers",
    "url": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
    "summary": "Hideo Kojima 's OD might scare the crap out of you, so the acclaimed game director once considered adding diapers to special editions of the upcoming horror game. Read more",
@@ -93,6 +177,14 @@
    "img": "https://sm.ign.com/ign_br/screenshot/default/i2go-probat017-capa_vcea.jpg",
    "at": 1796076185000,
    "source": "IGN Brasil"
+  },
+  {
+   "title": "Jogos de PC por menos de R$ 5 em oferta de Black Friday",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-5-em-oferta-de-black-friday/",
+   "summary": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/03/bioshock-2-remastered-640x400.webp",
+   "at": 1796076023000,
+   "source": "Adrenaline"
   },
   {
    "title": "Remedy Says A Quantum Break Sequel Is Up To Microsoft, And We Totally Deserve It",
@@ -630,23 +722,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
-   "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
-   "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new GTA 6 01.003.000 update takes aim at…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=300",
-   "at": 1796048213000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Wandance Manga Goes on Hiatus",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-30/wandance-manga-goes-on-hiatus/.244296",
-   "summary": "Manga's live-action film adaptation opened in Japan on Friday",
-   "img": "",
-   "at": 1796048100000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
    "url": "https://www.eurogamer.net/milki-delivery-now-playing",
    "summary": "A sound has repeated for the past decade. A series of clicks, smooth enough to be a continuous beat; the pleasing rhythm that accompanies coasting on a good bicycle. In reality,…",
@@ -661,15 +736,6 @@
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/Vazamento-Elite-Controller-3-Xbox-640x400.jpeg",
    "at": 1796047350000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "This Week in Mobile Games - I Can't Provide A Translation For That, Dave",
-   "url": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-11-30/.244112",
-   "summary": "Players of the new Muv-Luv game Girls Garden got an unpleasant surprise on certain platforms this week, plus the return of LADS' catboys!",
-   "img": "",
-   "at": 1796047200000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Star Wars Orca, jogo cancelado pela EA, aparece em vazamento de vídeo",
@@ -908,30 +974,6 @@
    "source": "Adrenaline"
   },
   {
-   "title": "Jogos de PC em seus menores preços na Black Friday Nuuvem",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-seus-menores-precos-na-black-friday-nuuvem/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-   "at": 1795972450000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Showa American Story chega em outubro de 2027, para PS5 e PC",
-   "url": "https://www.adrenaline.com.br/games/showa-american-story-chega-em-outubro-de-2027-para-ps5-e-pc/",
-   "summary": "NEKCOM confirma lançamento de Showa American Story para o ano que vem",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/showa-american-story-data-estreia-640x400.jpg",
-   "at": 1795971556000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
-   "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
-   "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more",
-   "img": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1795970680000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Brasil é o 4º país que mais comprou GTA 6, aponta levantamento",
    "url": "https://www.hardware.com.br/noticias/gta-6-vendas-brasil-ranking-mundial/",
    "summary": "GTA 6 teria vendido 2,6 milhões de cópias no Brasil em quatro dias. Confira o ranking mundial de vendas do jogo da Rockstar Games.",
@@ -954,30 +996,6 @@
    "img": "https://images.nintendolife.com/73a536848030a/large.jpg",
    "at": 1795968000000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Gamer encontra relíquia da Valve no sótão dos pais: uma coleção de Half-Life lançada há 26 anos",
-   "url": "https://www.hardware.com.br/noticias/gamer-encontra-half-life-platinum-collection-2000/",
-   "summary": "Jogador encontra Half-Life Platinum Collection no sótão dos pais. Lançada em 2000, a edição reúne quatro clássicos da Valve anteriores ao Steam.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/half-life.jpg",
-   "at": 1795967200000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Ubisoft argumenta que chamar Skull and Bones de jogo AAAA foi apenas um “exagero publicitário”",
-   "url": "https://www.hardware.com.br/games/skull-and-bones-aaaa-judicial/",
-   "summary": "Empresa defende que as declarações de seu CEO não deveriam ser interpretadas como afirmações factuais sobre a qualidade do jogo",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Ubisoft-argumenta-que-chamar-Skull-and-Bones-de-jogo-AAAA-foi-apenas-um-exagero-publicitario.jpg",
-   "at": 1795964682000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Ryzen 7 5700X vale a pena? Processador da AMD aparece com 20% desconto",
-   "url": "https://www.hardware.com.br/hardware-indica/ryzen-7-5700x-ainda-vale-a-pena-processador-da-amd-aparece-com-20-desconto/",
-   "summary": "AMD Ryzen 7 5700X com desconto de 35%: alto desempenho para jogos e criação de conteúdo. Confira a oferta!",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/07/2-1-26-1424x801.jpg",
-   "at": 1795962657000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Oblivion Battery – 2º temporada ganha trailer e previsão de estreia",
@@ -1106,15 +1124,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Anime Inherit the Winds confirma estreia para 10 de janeiro de 2027 em novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/28/inherit-the-winds-anime-estreia-10-janeiro-2027-novo-trailer",
-   "summary": "A série acompanha um soldado fictício do Shinsengumi em um Japão que passa por rápidas transformações",
-   "img": "https://a.storyblok.com/f/178900/1460x821/4d1a319b4a/inherit-the-winds.jpg",
-   "at": 1795824900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório (AT)",
    "url": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/",
    "summary": "Sábado Animado transmitiu capítulos da 3ª fase de 'Jornadas', enquanto streaming da emissora exibe a 1ª.",
@@ -1122,15 +1131,6 @@
    "at": 1795824070000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "2ª temporada de The Cat and the Dragon confirma estreia em janeiro de 2027 em novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/27/the-cat-and-the-dragon-2-temporada-estreia-janeiro-2027-novo-trailer",
-   "summary": "A Crunchyroll transmitirá a nova temporada assim que ela estrear",
-   "img": "https://a.storyblok.com/f/178900/1460x821/1e9d3e7927/the-cat-and-the-dragon-season-2.png",
-   "at": 1795823700000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "Monogatari: Novo episódio de ‘Off & Monster Season’ estreia em dezembro",
