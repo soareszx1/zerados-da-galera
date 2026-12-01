@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796114399335,
+ "atualizadoEm": 1796124371040,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,63 @@
   }
  ],
  "itens": [
+  {
+   "title": "GTA 6 pode receber novos conteúdos single-player além do GTA Online",
+   "url": "https://www.hardware.com.br/games/gta-6-novos-conteudos-single-player/",
+   "summary": "Rockstar Games pretende aproveitar a tecnologia desenvolvida para GTA 6 e acelerar a produção de novos conteúdos",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA-6-pode-receber-novos-conteudos-single-player-alem-do-GTA-Online.jpg",
+   "at": 1796124138000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Attack On Titan 3 Demo Is Now Available, Complete With Free In-Game Item",
+   "url": "https://www.nintendolife.com/news/2026/12/attack-on-titan-3-demo-is-now-available-complete-with-free-in-game-item",
+   "summary": "Live, Laugh, Levi. We are a mere 10 days away from Attack on Titan 3 launching on Switch 2, and today, Koei Tecmo and Omega Force are giving us an idea of what we can expect. A…",
+   "img": "https://images.nintendolife.com/2220da1ed59fd/large.jpg",
+   "at": 1796122800000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Phantom Blade Zero’s Next Chapter Is Already In The Works",
+   "url": "https://www.gamespot.com/articles/phantom-blade-zero-next-chapter-is-already-in-the-works/",
+   "summary": "Phantom Blade Zero had its work cut out for it when it launched in a packed October, but S-Game's action-heavy title proved a big commercial and critical hit . Unsurprisingly, the…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/08/Phantom-Blade-Zero.jpg?w=300",
+   "at": 1796121772000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Pokémon Teams Up With Casetify On A New Line Of Phone Cases And Accessories",
+   "url": "https://www.nintendolife.com/news/2026/12/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories",
+   "summary": "Update: Out now! The Pokémon Company really is going all out with the collaborations for its 30th anniversary. Phone case brand Casetify is next in line for a crossover, as it has…",
+   "img": "https://images.nintendolife.com/5a0fc32cd88ad/large.jpg",
+   "at": 1796120100000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "A girl who can't speak thinks 'she is too kind' Manga Gets TV Anime",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-01/a-girl-who-cant-speak-thinks-she-is-too-kind-manga-gets-tv-anime/.244361",
+   "summary": "Ichi Yamura's 2019-24 comedy of mute girl, classmate who can read minds",
+   "img": "",
+   "at": 1796120080000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "ICYMI: Sonic Racing: CrossWorlds Switch 2 Upgrade Pack Is Now Dirt Cheap",
+   "url": "https://www.nintendolife.com/news/2026/12/icymi-sonic-racing-crossworlds-switch-2-upgrade-pack-is-now-dirt-cheap",
+   "summary": "Almost free, but not quite. Sonic Racing: CrossWorlds is a damn good racing game. There are even some on Team NL who reckon it might be better than Mario Kart World . It's a…",
+   "img": "https://images.nintendolife.com/833b61d274de2/large.jpg",
+   "at": 1796118300000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+   "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+   "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming…",
+   "img": "https://assetsio.gnwcdn.com/steam-next-fest-october-2023-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796115860000,
+   "source": "Eurogamer"
+  },
   {
    "title": "Historie Manga Gets 2 New Chapters",
    "url": "https://www.animenewsnetwork.com/news/2026-12-01/historie-manga-gets-2-new-chapters/.244303",
@@ -664,15 +721,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Black Clover Season 2 ‒ Episode 179",
-   "url": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-179/.244285",
-   "summary": "The fights are good; the plot flows naturally. And it gets pretty ridiculous in parts too. And I want it that way.",
-   "img": "",
-   "at": 1796056200000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Iluminação RGB de GPUs da Gigabyte causa quedas de desempenho em jogos",
    "url": "https://www.hardware.com.br/tecnologia/iluminacao-rgb-gigabyte-quedas/",
    "summary": "Investigação identificou um conflito entre o Gigabyte Control Center e os drivers da NVIDIA, provocando engasgos durante a jogatina",
@@ -873,38 +921,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Random: Someone Made An Actual Figure Of 'Lank' From Zelda: Ocarina Of Time",
-   "url": "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
-   "summary": "Why not! By now, you've probably seen the hilarious glitches in Zelda: Ocarina of Time on Switch 2 that result in two wonky character models for Link, affectionately named 'Lank'…",
-   "img": "https://images.nintendolife.com/3e3c6314f76ff/large.jpg",
-   "at": 1796037300000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
-   "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
-   "summary": "Updated throughout the day. It's Black Friday once more, and retailers the world over are looking to flush their inventory ahead of the holidays. There are, however, still a few…",
-   "img": "https://images.nintendolife.com/567b62b9ed387/large.jpg",
-   "at": 1796033400000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
-   "img": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796030750000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
-   "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
-   "summary": "Don't Geoff up the timing. It's that time again, folks. Yes, it feels like only yesterday that we were all sweltering in the Summer drought, but December is here, which means it's…",
-   "img": "https://images.nintendolife.com/d3c0a82311abc/large.jpg",
-   "at": 1796029200000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Oito anos após anúncio, The Elder Scrolls 6 avança em ritmo acelerado, diz Bethesda",
    "url": "https://www.adrenaline.com.br/games/oito-anos-apos-anuncio-the-elder-scrolls-6-avanca-em-ritmo-acelerado-diz-bethesda/",
    "summary": "The Elder Scrolls 6: Sentinel avança em Hammerfell, diz Todd Howard. Saiba o que o diretor revelou sobre o desenvolvimento do RPG!",
@@ -980,22 +996,6 @@
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Surpresa-Tomb-Raider-2013-Nintendo-Switch-640x400.jpg",
    "at": 1795977360000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "LANÇAMENTOS DA SEMANA | Rayman, Monster Hunter Wilds e mais",
-   "url": "https://www.adrenaline.com.br/games/lancamentos-da-semana-rayman-monster-hunter-wilds-e-mais/",
-   "summary": "Confira a lista de jogos lançamentos desta semana, que também conta com Rayman Legends Retold, Monster Hunter Wilds e mais",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Rayman-Legends-Retold-RTX-4080-640x400.jpeg",
-   "at": 1795973580000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Brasil é o 4º país que mais comprou GTA 6, aponta levantamento",
-   "url": "https://www.hardware.com.br/noticias/gta-6-vendas-brasil-ranking-mundial/",
-   "summary": "GTA 6 teria vendido 2,6 milhões de cópias no Brasil em quatro dias. Confira o ranking mundial de vendas do jogo da Rockstar Games.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/gta-6-bandeira.jpg",
-   "at": 1795970402000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Oblivion Battery – 2º temporada ganha trailer e previsão de estreia",
