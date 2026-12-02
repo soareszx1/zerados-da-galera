@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796231602065,
+ "atualizadoEm": 1796242083921,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -79,12 +79,191 @@
  ],
  "itens": [
   {
+   "title": "PlayStation PULSE Explore entra em oferta na Amazon com 28% de desconto",
+   "url": "https://www.hardware.com.br/hardware-indica/playstation-pulse-explore-entra-em-oferta-na-amazon-com-28-de-desconto/",
+   "summary": "Earbuds premium da Sony para PS5 e PC ficam mais acessíveis em promoção, com áudio planar magnético, PlayStation Link e Bluetooth simultâneo.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/06/Pulse-Explore-headset-features-v.jpg",
+   "at": 1796242008000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Jogos com IA cresceram em 500% no catálogo do Steam desde 2024",
+   "url": "https://www.adrenaline.com.br/games/jogos-com-ia-cresceram-em-500-no-catalogo-do-steam-desde-2024/",
+   "summary": "Mais de 12.573 games que usam IA de alguma forma chegaram ao Steam em 2026",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Steam-Jogos-IA-Catalogo-01-640x400.jpeg",
+   "at": 1796239755000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
+   "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
+   "summary": "Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage…",
+   "img": "https://assetsio.gnwcdn.com/EA-Marvel-Motive-Iron-Man-teaser-image.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796238560000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Anime THE ONE PIECE revela data de lançamento da sua 1ª temporada com um novo trailer",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/2/anime-the-one-piece-temporada-1-trailer-data-elenco",
+   "summary": "Foram confirmadas ainda mais adições ao elenco de voz japonês que retornam a seus respectivos papéis",
+   "img": "https://a.storyblok.com/f/178900/1460x821/bc90d70745/theonepiece_honyokoku_00011.jpeg",
+   "at": 1796238300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "\"Acho que ele gosta de estar em casa\": filha de Clint Eastwood diz que pai de 96 anos está curtindo o descanso",
+   "url": "https://br.ign.com/clint-eastwood/158153/acho-que-ele-gosta-de-estar-em-casa-filha-de-clint-eastwood-diz-que-pai-de-96-anos-esta-curtindo-o-d",
+   "summary": "Ela e os irmãos querem que o pai continue passando tempo com a família Será que Clint Eastwood está prestes a virar definitivamente a página do cinema? A filha dá uma atualização…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_1m1g.jpg",
+   "at": 1796238038000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "The One Piece: Reboot ganha data de estreia em novo trailer",
+   "url": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer/",
+   "summary": "Produção estreia em fevereiro de 2027 na Netflix, com a 1ª temporada contando com um total de 7 episódios.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-destacada.jpg?ssl=1",
+   "at": 1796237754000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "You Can Pet The New Dog In Modern Warfare 4’s DMZ But There’s A Catch",
+   "url": "https://www.gamespot.com/articles/you-can-pet-the-new-dog-in-modern-warfare-4s-dmz-but-theres-a-catch/",
+   "summary": "Call of Duty's Season 1 Reloaded update is live in Modern Warfare 4, and the latest update brings major changes to DMZ. The season adds a new PvE mode , and dogs are starting to…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/DMZ-JIN.jpg?w=300",
+   "at": 1796237597000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "PS5 por assinatura? Entenda como funciona e quais são as vantagens",
+   "url": "https://br.ign.com/ps5/158155/ps5-por-assinatura-entenda-como-funciona-e-quais-sao-as-vantagens",
+   "summary": "Aluguel de videogame funciona para quem quer o console por pouco tempo ou não deseja se comprometer com o preço cheio do produto",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/ign-ps5-slim-por-assinatura_sf74.jpg",
+   "at": 1796237559000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Criador de GTA está desenvolvendo novo jogo AAA de mundo aberto com humor satírico",
+   "url": "https://www.hardware.com.br/games/criador-de-gta-novo-jogo-aaa/",
+   "summary": "Dan Houser aposta novamente no humor satírico e reúne veteranos de grandes estúdios para seu novo projeto",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Criador-de-GTA-esta-desenvolvendo-novo-jogo-AAA-de-mundo-aberto-com-humor-satirico.jpg",
+   "at": 1796236621000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Elf On A Shelf Is About To Make Fortnite A Little Jollier",
+   "url": "https://www.gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier/",
+   "summary": "Elf on a Shelf, the beloved children's Christmas-book-and-toy-turned-meme-fodder, is coming to Fortnite as a sidekick soon. It'll be the first of likely many new holiday-themed…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/elf-on-a-shelf.jpg?w=300",
+   "at": 1796235504000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Marvel’s Iron Man é anunciado para PS5, Xbox Series e PC; trailer de revelação sai nesta quinta (3)",
+   "url": "https://www.adrenaline.com.br/games/marvels-iron-man-anunciado-ps5-xbox-series-pc-teaser-trailer-revelacao/",
+   "summary": "Teaser com a nova armadura mostra Tony Stark na oficina; EA marca a estreia do vídeo completo às 13h, no horário brasileiro.",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/marvels-iron-man-anunciado-ps5-xbox-series-pc-teaser-trailer-revelacao-640x400.jpg",
+   "at": 1796235401000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Nintendo Provides Statement On Why Kirby And The World Beyond Is A Game-Key Card",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card",
+   "summary": "You won't like it, though. Nintendo ruffled more than a few feathers this week when it confirmed that Kirby and the World Beyond , the next mainline Kirby title, would be a…",
+   "img": "https://images.nintendolife.com/70568ed5aa042/large.jpg",
+   "at": 1796235300000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Conheça os dubladores brasileiros da 2ª temporada de A Returner's Magic Should Be Special",
+   "url": "https://crunchyroll.com/pt-br/news/announcements/2026/12/2/dubladores-a-returner-s-magic-should-be-special-temporada-2",
+   "summary": "A temporada atual do anime começa a receber sua dublagem hoje aqui na Crunchyroll!",
+   "img": "https://a.storyblok.com/f/178900/960x540/97ea34291f/a-returners-magic.png",
+   "at": 1796235300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Qualidade de imagem de outro nível: monitor OLED da Samsung cai de preço na Amazon",
+   "url": "https://www.hardware.com.br/artigos/monitor-oled-samsung-cai-preco-amazon/",
+   "summary": "Monitor gamer combina painel QD-OLED, resolução QHD, taxa de atualização de 180 Hz e tempo de resposta de apenas 0,03 ms",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Qualidade-de-imagem-de-outro-nivel-monitor-OLED-da-Samsung-cai-de-preco-na-Amazon.jpg",
+   "at": 1796234945000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "State Of Decay 3 Launches In Early Access This March, But PS5 Players Will Have To Wait",
+   "url": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/",
+   "summary": "State of Decay 3 will officially enter Steam Early Access and the Xbox PC Game Preview program on March 2, 2027, developer Undead Labs and publisher Secret Mode has announced. The…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/State-of-Decay-3.jpg?w=300",
+   "at": 1796233982000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+   "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+   "summary": "For the first time in series history, State of Decay 3 is entering early access next year. Developer Undead Labs has also found a new publisher after splitting from former owner…",
+   "img": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796233950000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Twitch CEO Dan Clancy Announces Shock Departure",
+   "url": "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/",
+   "summary": "Twitch CEO Dan Clancy is stepping down after almost four years leading the streaming platform, bringing an end to his seven-year tenure at the company. This follows a turbulent…",
+   "img": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4153918-twitch.jpg?w=300",
+   "at": 1796233944000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Metro 2039 recebe vídeo de jogabilidade com 18 minutos",
+   "url": "https://www.adrenaline.com.br/games/metro-2039-recebe-video-de-jogabilidade-com-18-minutos/",
+   "summary": "Lançamento do título está previsto para fevereiro e pré-venda já está disponível.",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/08-metro-2039-640x400.jpg",
+   "at": 1796233470000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "State of Decay 3 – Early Access Release Date Reveal Trailer",
+   "url": "https://www.gamespot.com/videos/state-of-decay-3-early-access-release-date-reveal-trailer/",
+   "summary": "Community is Survival. The key to survival in State of Decay has always been community, both in and outside of the game. Our community of Survivors has formed the backbone of the…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/11_6b7b5c.jpg?w=300",
+   "at": 1796233306000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+   "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+   "summary": "Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption series - has announced a second…",
+   "img": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796232740000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Rayman Legends Retold vale a pena? Veja notas do jogo pela imprensa mundial",
+   "url": "https://www.adrenaline.com.br/games/rayman-legends-retold-vale-a-pena-veja-notas-do-jogo-pela-imprensa-mundial/",
+   "summary": "As análises do jogo Rayman Legends Retold pela imprensa estão a cima de 83 nos agregadores como Metacritic e OpenCritic",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Rayman-Legends-Retold-Adiado-640x400.jpeg",
+   "at": 1796232173000,
+   "source": "Adrenaline"
+  },
+  {
    "title": "61% dos jogadores consideram o Steam um monopólio, mas maioria aprova a plataforma da Valve",
    "url": "https://www.hardware.com.br/games/61-jogadores-steam-um-monopolio/",
    "summary": "Pesquisa com 1.500 jogadores revela que promoções, conveniência e confiança ajudam a sustentar o domínio do Steam, apesar das críticas às taxas cobradas dos desenvolvedores",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/61-dos-jogadores-consideram-o-Steam-um-monopolio-mas-maioria-aprova-a-plataforma-da-Valve.jpeg",
    "at": 1796231351000,
    "source": "Hardware.com.br"
+  },
+  {
+   "title": "Jogos de PC em oferta de Black Friday por menos de R$ 20; veja lista!",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-black-friday-por-menos-de-r-20-veja-lista/",
+   "summary": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition-640x400.webp",
+   "at": 1796231348000,
+   "source": "Adrenaline"
   },
   {
    "title": "Estação Liberdade anuncia continuação de Entregas Expressas da Kiki",
@@ -741,14 +920,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "GTA 6 tem óculos lindos que não dá pra comprar, mas existe um jeito de conseguir eles",
-   "url": "https://br.ign.com/grand-theft-auto-vi/158135/gta-6-tem-oculos-lindos-que-nao-da-pra-comprar-mas-existe-um-jeito-de-conseguir-eles",
-   "summary": "Muitas opções",
-   "img": "https://sm.ign.com/ign_br/news/g/gta-6-has-/gta-6-has-gorgeous-glasses-you-cant-buy-so-everyone-is-robbi_cv7e.jpg",
-   "at": 1796205451000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "GTA 6 Outfits For Jason And Lucia Let You Cosplay As Other Characters",
    "url": "https://www.gamespot.com/articles/gta-6-outfits-jason-lucia-other-characters/",
    "summary": "There’s a good chance that you’ll spend a hundred hours (maybe more) playing Grand Theft Auto 6 . Its massive open world is full of missions to complete, activities to tackle, and…",
@@ -765,30 +936,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "All GTA 6 Collectible Cards In Mariana County",
-   "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/",
-   "summary": "So, you’ve decided to search for goodies in Grand Theft Auto 6 , eh? Collectible cards are the game’s most plentiful type of item. There are 18 different sets and a total of 480…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-collectible-cards-mariana-county-.jpg?w=300",
-   "at": 1796203891000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Where To Find The Bravado Banshee Or Dodge Viper In GTA 6",
-   "url": "https://www.gamespot.com/articles/gta-6-dodge-viper-bravado-banshee/",
-   "summary": "There’s only one speed in Grand Theft Auto 6 : fast. And when it comes to leaving everyone in the dust, few can match the Bravado Banshee, the in-universe version of the Dodge…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-dodge-viper-bravado-banshee-.jpg?w=300",
-   "at": 1796203621000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "All Peewees Billboard Locations In GTA 6",
-   "url": "https://www.gamespot.com/articles/all-peewees-billboard-locations-in-gta-6/",
-   "summary": "You’ll spend a lot of time driving in Grand Theft Auto 6 , so much so that you’ll probably ignore most of the stuff on the side of the road. But if you keep your eyes peeled, you…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-peewees-billboards-guide-.jpg?w=300",
-   "at": 1796203575000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Yurayura Q TV Anime's Teaser Reveals Cast, Staff, April 2027 Debut",
    "url": "https://www.animenewsnetwork.com/news/2026-12-02/yurayura-q-tv-anime-teaser-reveals-cast-staff-april-2027-debut/.244398",
    "summary": "Riko Akechi, Katsumi Fukuhara star in Studio Elle anime",
@@ -796,30 +943,6 @@
    "at": 1796203092000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "You Can Get Bonnie And Clyde’s Weapons And Car In GTA 6",
-   "url": "https://www.gamespot.com/articles/gta-6-bonnie-clyde-martha-lyle/",
-   "summary": "The phrase “ride or die” was inspired by real-life outlaw couple Bonnie Parker and Clyde Barrow. The two, along with their posse, robbed and murdered their way across the southern…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-bonnie-clyde-martha-lyle-.jpg?w=300",
-   "at": 1796203068000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "How To Solve The Waning Sands Serial Killer Mystery In GTA 6 – Killer Karen Guide",
-   "url": "https://www.gamespot.com/articles/gta-6-killer-karen-waning-sands-serial-killer-mystery/",
-   "summary": "There are wicked people in the world of Grand Theft Auto 6 . Don’t worry, we're not talking about Jason and Lucia, even though it’s quite possible for them to run over a hundred…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-killer-karen-waning-sands-serial-killer-.jpg?w=300",
-   "at": 1796203023000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "\"Não é para mim, amigo\": há 33 anos, Harrison Ford recusou um dos maiores sucessos de todos os tempos",
-   "url": "https://br.ign.com/jurassic-park-2/158133/nao-e-para-mim-amigo-ha-33-anos-harrison-ford-recusou-um-dos-maiores-sucessos-de-todos-os-tempos",
-   "summary": "Após Indiana Jones, ator disse não a Steven Spielberg Após \"Indiana Jones\", Harrison Ford quase estrelou uma das maiores sagas de aventura da história do cinema.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_m9ph.jpg",
-   "at": 1796202026000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Pokémon Pokopia Teases \"Mysterious Pokémon\" In Surprise Livestream",
@@ -848,62 +971,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Arrival",
-   "url": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
-   "summary": "Encore. The Super Mario Galaxy Movie arrived earlier this year in movie theatres around the globe, but if you haven't already seen it and happen to be located in the US, there's…",
-   "img": "https://images.nintendolife.com/490e0455c6ec0/large.jpg",
-   "at": 1796185800000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Pokémon Champions Version 1.3.0 Update Now Live, Here's Every Pokémon Included",
-   "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included",
-   "summary": "Plus more Mega Evolutions. Following the official announcement in November, Pokémon Champions has today been updated to Version 1.3.0 on Switch systems. As previously revealed ,…",
-   "img": "https://images.nintendolife.com/a660d7f8d3d9c/large.jpg",
-   "at": 1796180100000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Jogos de PC em oferta por menos de R$ 10 na Black Friday Nuuvem (+cupom)",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-10-na-black-friday-nuuvem-cupom/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/just-cause-3-640x400.webp",
-   "at": 1796179122000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Red Dead Redemption 2 lidera vendas da semana na Steam; veja lista",
-   "url": "https://www.adrenaline.com.br/games/pc-games/red-dead-redemption-2-lidera-vendas-da-semana-na-steam-veja-lista/",
-   "summary": "EA Sports FC 27, Silent Hill f e Grand Theft Auto V Enhanced são alguns jogos entre os mais vendidos da semana na Steam",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/08/PlayStation-5-destravado-consegue-rodar-Red-Dead-Redemption-2-a-60-FPS-640x400.jpg",
-   "at": 1796177735000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Poll: So, Will You Be Getting Kirby And The World Beyond For Switch 2?",
-   "url": "https://www.nintendolife.com/news/2026/12/poll-so-will-you-be-getting-kirby-and-the-world-beyond-for-switch-2",
-   "summary": "Go on, tell us. Nintendo has this week announced Kirby and the World Beyond will be launching for the Switch 2 on 4th March 2027 . Of course, the release date is one thing, but…",
-   "img": "https://images.nintendolife.com/3df3b44606687/large.jpg",
-   "at": 1796175000000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Jogos da Warner Bros. em oferta no Nintendo Switch 1 & 2; até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/nintendo/jogos-da-warner-bros-em-oferta-no-nintendo-switch-1-2-ate-90-de-desconto-3/",
-   "summary": "Confira a lista de jogos em oferta no Nintendo Switch e não perca a oportunidade de comprar estes jogos com desconto por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/05/mortal-kombat-1-edicao-definitiva-1-640x400.webp",
-   "at": 1796173007000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Solasta 2 terá grande atualização em fevereiro de 2027 com novo capítulo, classe e ancestralidades",
-   "url": "https://www.adrenaline.com.br/games/solasta-2-atualizacao-fevereiro-2027/",
-   "summary": "RPG da Tactical Adventures receberá parte do segundo ato da campanha, duas novas ancestralidades jogáveis e a classe Bárbaro, ampliando as possibilidades de exploração e…",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unnamed-60-640x360.jpg",
-   "at": 1796170698000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "The Sorcery Emperor’s Aide ganhará mangá",
    "url": "https://animenew.com.br/the-sorcery-emperors-aide-manga/",
    "summary": "A light novel The Sorcery Emperor’s Aide Breaks the Second Catastrophe (Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku), escrita por Sty, receberá uma adaptação em mangá…",
@@ -911,30 +978,6 @@
    "at": 1796169515000,
    "cat": "geek",
    "source": "AnimeNew"
-  },
-  {
-   "title": "Dune: Awakening recebe expansão gratuita Blood and Ice com novo mapa e desafios de sobrevivência",
-   "url": "https://www.adrenaline.com.br/games/dune-awakening-expansao-blood-and-ice/",
-   "summary": "Maior atualização do jogo desde seu lançamento, expansão leva os jogadores ao norte congelado de Arrakis e adiciona novos biomas, contratos, tecnologias, eventos e uma loja de…",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/unnamed-59-640x360.jpg",
-   "at": 1796163897000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "GTA 6 dominou 40% de todo o tempo de jogo do PS5 e Xbox em sua estreia",
-   "url": "https://www.adrenaline.com.br/games/gta-6-dominou-40-de-todo-o-tempo-de-jogo-do-ps5-e-xbox-em-sua-estreia/",
-   "summary": "GTA 6 conquistou a atenção do público de forma que quase nenhum jogo consegue",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/Cyberleek-Vaza-Build-GTA-6-01-640x400.jpeg",
-   "at": 1796159700000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Jogos de PlayStation em oferta na Promoção de Fim de Ano",
-   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-na-promocao-de-fim-de-ano/",
-   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/12/Primeiro-Ministro-Reino-Unido-Demissoes-Rockstar-GTA-640x400.jpg",
-   "at": 1796158659000,
-   "source": "Adrenaline"
   },
   {
    "title": "Seasons of Books and Keys ganha data de lançamento",
@@ -962,22 +1005,6 @@
    "at": 1796154420000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Feliz festas de fim de ano direto da EA Play!",
-   "url": "https://news.xbox.com/pt-br/2026/12/01/feliz-festas-de-fim-de-ano-direto-da-ea-play/",
-   "summary": "The post Feliz festas de fim de ano direto da EA Play! appeared first on Xbox Wire em Português .",
-   "img": "",
-   "at": 1796153683000,
-   "source": "Xbox Wire Brasil"
-  },
-  {
-   "title": "Headset PlayStation PULSE Elite entra em oferta na Amazon com 20% de desconto",
-   "url": "https://www.hardware.com.br/hardware-indica/headset-playstation-pulse-elite-entra-em-oferta-na-amazon-com-20-de-desconto/",
-   "summary": "Headset premium da Sony oferece drivers magnéticos planares, conexão sem fio de baixa latência, Bluetooth simultâneo e até 30 horas de bateria.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/03/Headset-sem-fio-Pulse-Elite2.webp",
-   "at": 1796151410000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "3ª temporada de MASHLE: MAGIA E MÚSCULOS eletrifica as coisas com o trailer e arte de personagem de Lévis Rosequartz",
@@ -1097,24 +1124,6 @@
    "source": "IntoxiAnime"
   },
   {
-   "title": "Anime Free Fire: Daybreak tem estreia anunciada para abril de 2027 em novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/30/free-fire-daybreak-anime-estreia-abril-2027-novo-trailer",
-   "summary": "A estreia mundial será realizada durante a Comic Con Experience 2026",
-   "img": "https://a.storyblok.com/f/178900/960x540/5d2261b2fb/free-fire-daybreak-trailer-2.png",
-   "at": 1796080500000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Anime Magical Sisters Lulutto Lilly se prepara para o episódio final com nova ilustração promocional",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/30/magical-sisters-lulutto-lilly-episodio-final-nova-ilustracao-promocional",
-   "summary": "Além disso, uma nova loja temporária apresenta ilustrações inéditas das idols da série",
-   "img": "https://a.storyblok.com/f/178900/1460x1033/fada6da7b3/magical-sisters-lulutto-lilly-climax-visual.png",
-   "at": 1796079900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "Dekaranger: Lançamento de livro inédito continua a história do esquadrão",
    "url": "https://www.jbox.com.br/2026/11/30/dekaranger-lancamento-de-livro-inedito-continua-a-historia-do-esquadrao/",
    "summary": "Escrita Hideaki Tsukada, a obra chegou às livrarias japonesas nesta segunda-feira e contará com evento especial reunindo o elenco em Tóquio.",
@@ -1165,15 +1174,6 @@
    "summary": "E se uma autobiografia tematicamente importante também for uma obra artisticamente sem graça? Esse é o dilema de 'Até Encontrar Meu Marido'.",
    "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/10/jbox-critica-destacada-ateencontrarmeumarido.jpg?ssl=1",
    "at": 1795876691000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório (AT)",
-   "url": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/",
-   "summary": "Sábado Animado transmitiu capítulos da 3ª fase de 'Jornadas', enquanto streaming da emissora exibe a 1ª.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/01/POKEMONJORNADAS-DESTACADA.jpg?ssl=1",
-   "at": 1795824070000,
    "cat": "geek",
    "source": "JBox"
   },
