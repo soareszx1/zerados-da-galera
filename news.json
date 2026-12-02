@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796210834438,
+ "atualizadoEm": 1796221616377,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -29,7 +29,7 @@
   {
    "nome": "Hardware.com.br",
    "ok": true,
-   "itens": 14
+   "itens": 15
   },
   {
    "nome": "Eurogamer",
@@ -78,6 +78,257 @@
   }
  ],
  "itens": [
+  {
+   "title": "Pokémon Pokopia 'Dazzling Decoration' DLC Trailer Introduces 'Galcremie'",
+   "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-trailer-introduces-galcremie",
+   "summary": "Another newbie. The Pokémon Company sure knows how to do a countdown these days, huh? After hosting a stream for hours , showing various 'mon dancing to some funky beats, TPC has…",
+   "img": "https://images.nintendolife.com/7ec07b3d6165d/large.jpg",
+   "at": 1796220900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "57% OFF! Stellar Blade para PS5 tem desconto histórico na Amazon",
+   "url": "https://br.ign.com/descontos/158148/57-off-stellar-blade-para-ps5-tem-desconto-historico-na-amazon",
+   "summary": "Aventura de ação com elementos de RPG, Stellar Blade coloca os jogadores no controle de EVE em uma missão para recuperar uma Terra devastada por criaturas misteriosas",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_ceh6.png",
+   "at": 1796220854000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Menor preço do ano: DualSense Remix Green está com 30% de OFF na Amazon",
+   "url": "https://www.hardware.com.br/artigos/dualsense-remix-green-30-off/",
+   "summary": "Controle oficial do PlayStation 5 integra a coleção Hyperpop e combina visual diferenciado com recursos que ampliam a imersão nos jogos",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Menor-preco-do-ano-DualSense-Remix-Green-esta-com-30-de-OFF-na-Amazon.jpg",
+   "at": 1796220640000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Todos os jogos da série BioShock chegarão ao Xbox Game Pass em dezembro",
+   "url": "https://br.ign.com/bioshock-bioshock-2/158138/todos-os-jogos-da-serie-bioshock-chegarao-ao-xbox-game-pass-em-dezembro",
+   "summary": "Jogadores descobriram a informação pela página do Game Pass na Xbox Store",
+   "img": "https://sm.ign.com/ign_br/news/e/every-bios/every-bioshock-game-is-coming-to-xbox-game-pass-this-month_4zku.jpg",
+   "at": 1796220029000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Thief: The Dark Project Remastered review",
+   "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
+   "summary": "Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the…",
+   "img": "https://assetsio.gnwcdn.com/thief-the-dark-project-remastered-header.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796220000000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Review: Thief: The Dark Project Remastered (Switch 2) - Groundbreaking, Silly Stealth Makes A Faithfully Frustrating Return",
+   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/thief-the-dark-project-remastered-nintendo-switch-2-edition",
+   "summary": "Smash 'n' grab. Thief: The Dark Project Remastered is deeply faithful to the era of games it originated in, both to its benefit and detriment. One of the foundational stealth…",
+   "img": "https://images.nintendolife.com/be63debb0dc39/large.jpg",
+   "at": 1796220000000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Lufia I & II: The Sinistrals Saga RPG Collection Launches on April 22",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/lufia-i-and-ii-the-sinistrals-saga-rpg-collection-launches-on-april-22/.244386",
+   "summary": "Collection including 1993 original, 1995 prequel games launches for Switch 2, Switch, PS5, Steam",
+   "img": "",
+   "at": 1796219455000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+   "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/",
+   "summary": "Tetralogia foi removida do Prime Video este ano, onde estava disponível desde 2021.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-destacada.jpg?ssl=1",
+   "at": 1796219448000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+   "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+   "summary": "The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI…",
+   "img": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796219040000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Round Up: The Reviews Are In For Rayman Legends Retold",
+   "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold",
+   "summary": "A worthy Rayturn? After being hit with a little delay earlier this year, Rayman Legends Retold finally launches tomorrow. With just one day to go until we can all get our hands on…",
+   "img": "https://images.nintendolife.com/0de43a38cdc14/large.jpg",
+   "at": 1796218200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Spice & Wolf – 2º temporada do Remake ganha trailer com OP e ED e Data",
+   "url": "https://www.intoxianime.com/2026/12/spice-wolf-2o-temporada-do-remake-ganha-trailer-com-op-e-ed-e-data/",
+   "summary": "... O post Spice & Wolf – 2º temporada do Remake ganha trailer com OP e ED e Data apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1796216993000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "MARRIAGETOXIN – 2º temporada ganha trailer com OP e ED e Data",
+   "url": "https://www.intoxianime.com/2026/12/marriagetoxin-2o-temporada-ganha-trailer-com-op-e-ed-e-data/",
+   "summary": "... O post MARRIAGETOXIN – 2º temporada ganha trailer com OP e ED e Data apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1796216993000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Living It Up – Anime sobre homem OP vivendo despreocupado ganha trailer com OP e ED",
+   "url": "https://www.intoxianime.com/2026/12/living-it-up-anime-sobre-homem-op-vivendo-despreocupado-ganha-trailer-com-op-e-ed/",
+   "summary": "... O post Living It Up – Anime sobre homem OP vivendo despreocupado ganha trailer com OP e ED apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1796216992000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Reincarnation in the Game – Anime sobre jovem em jogo ganha trailer e data",
+   "url": "https://www.intoxianime.com/2026/12/reincarnation-in-the-game-anime-sobre-jovem-em-jogo-ganha-trailer-e-data/",
+   "summary": "... O post Reincarnation in the Game – Anime sobre jovem em jogo ganha trailer e data apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1796216991000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "YuraYura – Comédia Romântica sobre garota-raposa ganha 1º trailer, staff e previsão de estreia",
+   "url": "https://www.intoxianime.com/2026/12/yurayura-comedia-romantica-sobre-garota-raposa-ganha-1o-trailer-staff-e-previsao-de-estreia/",
+   "summary": "... O post YuraYura – Comédia Romântica sobre garota-raposa ganha 1º trailer, staff e previsão de estreia apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1796216984000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Make It an Eternity – Mangá sobre Garota vivendo com Acompanhantes Noturnos tem anuncio de anime",
+   "url": "https://www.intoxianime.com/2026/12/make-it-an-eternity-manga-sobre-garota-vivendo-com-acompanhantes-noturnos-tem-anuncio-de-anime/",
+   "summary": "... O post Make It an Eternity – Mangá sobre Garota vivendo com Acompanhantes Noturnos tem anuncio de anime apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1796216982000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Jogador encontra edição rara de Pokémon do Game Boy Advance SP lacrado em um depósito; console custou $86 e hoje pode valer milhares de dólares",
+   "url": "https://br.ign.com/games/158147/jogador-encontra-edicao-rara-de-pokemon-do-game-boy-advance-sp-lacrado-em-um-deposito-console-custou",
+   "summary": "Quem sabe uma faxina não revela relíquias escondidas? Uma faxina no depósito de casa rendeu uma descoberta rara para um fã de videogames. Os pais de um usuário do Reddit…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/bb-20261202-095453-0000_e3eh.jpg",
+   "at": 1796216791000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Jogador que só queria visitar a loja retrô de um amigo se transformou em colecionador e adquiriu 108 jogos e sete Game Boys em um ano",
+   "url": "https://br.ign.com/game-boy-1/158137/jogador-que-so-queria-visitar-a-loja-retro-de-um-amigo-se-transformou-em-colecionador-e-adquiriu-108",
+   "summary": "Uma visita rápida foi o suficiente",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/blob_eydd.png",
+   "at": 1796216426000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)",
+   "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us",
+   "summary": "Every game we scored 9/10 or higher, plus a personal pick. The day is finally upon us. It has been a hell of a sale season for Nintendo (the damn things have been popping up all…",
+   "img": "https://images.nintendolife.com/5de74a44a4847/large.jpg",
+   "at": 1796216400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Um dos maiores sucessos da Shonen Jump ganhará versão live-action em 2027",
+   "url": "https://br.ign.com/anime/158145/um-dos-maiores-sucessos-da-shonen-jump-ganhara-versao-live-action-em-2027",
+   "summary": "Adaptação estreia no inverno no Japão Após a Shonen Jump se despedir de uma de suas obras mais famosas , Blue Box ganhará mais uma sobrevida em formato de live-action. Foi…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/bb-20261202-094220-0000_j4nx.jpg",
+   "at": 1796215972000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "RTX 5070 destrona RTX 3060 e se torna a placa de vídeo mais popular do Steam",
+   "url": "https://www.hardware.com.br/tecnologia/rtx-5070-mais-popular-steam/",
+   "summary": "Nova pesquisa de hardware da Valve mostra avanço da geração Blackwell, enquanto NVIDIA domina as primeiras posições do ranking",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/RTX-5070-destrona-RTX-3060-e-se-torna-a-placa-de-video-mais-popular-do-Steam.jpg",
+   "at": 1796215600000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
+   "url": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026",
+   "summary": "Confira a lista completa das obras que chegam à plataforma de streaming O serviço de streaming HBO Max revelou quais títulos chegarão à plataforma em novembro de 2026. O catálogo…",
+   "img": "https://sm.ign.com/ign_br/photo/default/dominic-mclaughlin-1774471055441_bkw3.jpg",
+   "at": 1796214834000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Even the Student Council Has Its Holes! ‒ Episode 8",
+   "url": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-8/.244391",
+   "summary": "I like the almost abject juxtaposition of Satomi's painstakingly animated nudity against the squalor of her insect-infested apartment.",
+   "img": "",
+   "at": 1796214600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "De fenômeno dos games a experiência literária e cinematográfica: Genki Kawamura revela os bastidores de Exit 8",
+   "url": "https://br.ign.com/the-exit-8/158113/de-fenomeno-dos-games-a-experiencia-literaria-e-cinematografica-genki-kawamura-revela-os-bastidores",
+   "summary": "Livro chega pela Editora Intrínseca O indie Exit 8 fez muito sucesso em 2023, levando diversos streamers a percorrerem os corredores minimalistas subterrâneos de uma estação de…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/1-20261201-113840-0000_yagt.png",
+   "at": 1796212828000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "GTA 6 diminui mais rápido a bateria do DualSense do PlayStation 5",
+   "url": "https://www.adrenaline.com.br/games/gta-6-diminui-mais-rapido-a-bateria-do-dualsense-do-playstation-5/",
+   "summary": "Os recursos usados por GTA 6 fazem com que o controle não possa passar muitas horas longe de uma fonte de energia",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Dual-Sense-GTA-6-Bateria-640x400.jpeg",
+   "at": 1796212754000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "2ª parte da 3ª temporada de One-Punch Man estreia dia 9 de janeiro",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/2/anime-one-punch-man-temporada-3-parte-2-trailer-elenco-data",
+   "summary": "Um novo trailer e adições ao elenco de voz da atual adaptação em anime do mangá de super-heróis também foram revelados",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/e3517d7c76/one_punch_man_season3_part2_saitama_header.jpg",
+   "at": 1796212560000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
+   "summary": "It's been 84 years... After literal years at this point, Panzer Dragoon Zwei: Remake has finally received a release date, and it'll be taking flight on 21st January 2027 . In…",
+   "img": "https://images.nintendolife.com/55f94be027629/large.jpg",
+   "at": 1796211900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+   "summary": "Something unusual is happening in Grand Theft Auto 6 . Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released patches - or the…",
+   "img": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796211510000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
+   "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
+   "summary": "Microsoft's Xbox division is apparently close to finalising a sell-off deal for Dishonored and Deathloop studio Arkane Lyon, nearly five months after Arkane entered a consultation…",
+   "img": "https://assetsio.gnwcdn.com/blade-arkane-lyon.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796211300000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "New Spice & Wolf Season 2's Latest Video Reveals More Cast, Theme Song Artists, January 13 Debut",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-02/new-spice-and-wolf-season-2-latest-video-reveals-more-cast-theme-song-artists-january-13-debut/.244400",
+   "summary": "Megumi Han joins anime's cast; Saucy Dog, Laura day romance perform opening, ending songs",
+   "img": "",
+   "at": 1796210886000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
   {
    "title": "61% dos usuários acham que o Steam é um monopólio, mas isso não é um problema",
    "url": "https://www.adrenaline.com.br/games/61-dos-usuarios-acham-que-o-steam-e-um-monopolio-mas-isso-nao-e-um-problema/",
@@ -516,14 +767,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Superman está diferente? Primeiro trailer de novo filme de ficção científica revela papel de Henry Cavill",
-   "url": "https://br.ign.com/voltron-theater/158127/superman-esta-diferente-primeiro-trailer-de-novo-filme-de-ficcao-cientifica-revela-papel-de-henry-ca",
-   "summary": "Voltron estreará exclusivamente no Prime Video em 5 de maio de 2027 Os fãs de Henry Cavill em breve poderão ver o ator em um novo espetáculo de ficção científica. As primeiras…",
-   "img": "https://sm.ign.com/ign_br/blogroll/default/voltron-movie-pilots-1280a-1795633783606_bqvn.jpg",
-   "at": 1796155228000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Need for Speed recebe remake em engine moderna para Windows, Linux e MacOS",
    "url": "https://www.adrenaline.com.br/games/need-for-speed-recebe-remake-em-engine-moderna-para-windows-linux-e-macos/",
    "summary": "Spirited Drive adapta o Need for Speed original para sistemas modernos e traz ao jogo diversos recursos inéditos",
@@ -557,14 +800,6 @@
    "source": "Xbox Wire Brasil"
   },
   {
-   "title": "Mouse gamer Logitech G203 LIGHTSYNC por menos de R$ 80 na Amazon",
-   "url": "https://br.ign.com/descontos/158126/mouse-gamer-logitech-g203-lightsync-por-menos-de-r-80-na-amazon",
-   "summary": "Modelo tem 8.000 DPI, seis botões programáveis e iluminação RGB",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/g203-capa_bsbp.jpg",
-   "at": 1796153557000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Headset PlayStation PULSE Elite entra em oferta na Amazon com 20% de desconto",
    "url": "https://www.hardware.com.br/hardware-indica/headset-playstation-pulse-elite-entra-em-oferta-na-amazon-com-20-de-desconto/",
    "summary": "Headset premium da Sony oferece drivers magnéticos planares, conexão sem fio de baixa latência, Bluetooth simultâneo e até 30 horas de bateria.",
@@ -580,14 +815,6 @@
    "at": 1796151000000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Somente hoje: remake de Ocarina of Time por menos de R$ 390 com cupom no Mercado Livre",
-   "url": "https://br.ign.com/descontos/158125/somente-hoje-remake-de-ocarina-of-time-por-menos-de-r-390-com-cupom-no-mercado-livre",
-   "summary": "A edição física do clássico refeito para Nintendo Switch 2 está saindo por R$ 384",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/ign-19_vec8.jpg",
-   "at": 1796149915000,
-   "source": "IGN Brasil"
   },
   {
    "title": "JBC anuncia Fullmetal Alchemist: Sob o Céu Distante e Smoking Behind the Supermarket with You",
@@ -606,14 +833,6 @@
    "at": 1796148799000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "Black Clover, Kagurabachi e Witch Hat Atelier: Crunchyroll apresenta jornada pelo universo do anime em estande na CCXP26",
-   "url": "https://br.ign.com/crunchyroll/158123/black-clover-kagurabachi-e-witch-hat-atelier-crunchyroll-apresenta-jornada-pelo-universo-do-anime-em",
-   "summary": "Para completar a jornada, o público poderá conquistar brindes",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/um-estande-pensado-para-os-fas-imagem-divulgacao-crunchyroll_rhg7.jpg",
-   "at": 1796146736000,
-   "source": "IGN Brasil"
   },
   {
    "title": "DLC de Reina, convidada de Tekken 8, para Fatal Fury: City of the Wolves ganha trailer e data",
@@ -642,22 +861,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Skyblivion Screenshots",
-   "url": "https://br.ign.com/the-elder-scrolls-iv-oblivion/158121/skyblivion-screenshots",
-   "summary": "",
-   "img": "https://sm.ign.com/ign_br/gallery/s/skyblivion/skyblivion-screenshots_e832.jpg",
-   "at": 1796145685000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Após vários atrasos e 14 anos de desenvolvimento, equipe de Skyblivion afirma que remasterização criada por fãs estará pronta em 2027",
-   "url": "https://br.ign.com/the-elder-scrolls-iv-oblivion/158120/apos-varios-atrasos-e-14-anos-de-desenvolvimento-equipe-de-skyblivion-afirma-que-remasterizacao-cria",
-   "summary": "“Estamos muito animados em anunciar que já definimos oficialmente a data de lançamento”",
-   "img": "https://sm.ign.com/ign_br/news/a/after-mult/after-multiple-delays-and-14-years-of-development-skyblivion_rkkv.jpg",
-   "at": 1796145685000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "GTA 6 sofreu downgrade gráfico após atualização? Digital Foundry coloca o jogo à prova",
    "url": "https://www.hardware.com.br/games/gta-6-downgrade-grafico-teste-df/",
    "summary": "Análise técnica realizada no PS5, PS5 Pro e Xbox Series X aponta que mudanças climáticas podem estar por trás das diferenças visuais relatadas pelos jogadores",
@@ -673,14 +876,6 @@
    "at": 1796145420000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Lenda de Hollywood, Michael Caine morre aos 93 anos",
-   "url": "https://br.ign.com/batman-o-cavaleiro-das-trevas/158122/lenda-de-hollywood-michael-caine-morre-aos-93-anos",
-   "summary": "Astro estrelou em mais de 150 filmes A lenda de Hollywood Michael Caine morreu aos 93 anos, anunciou sua família. Sir Michael estrelou mais de 150 filmes, incluindo Get Carter,…",
-   "img": "https://sm.ign.com/ign_br/news/h/hollywood-/hollywood-legend-michael-caine-dies-aged-93_gp6f.jpg",
-   "at": 1796145227000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru tem anime anunciado",
@@ -759,30 +954,12 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Miracle Girls Manga Creator Nami Akimoto Dies at 58",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-01/miracle-girls-manga-creator-nami-akimoto-dies-at-58/.244369",
-   "summary": "Akimoto's numerous other shōjo, josei titles include Ultra Cute , Miyo",
-   "img": "",
-   "at": 1796141155000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Controle Sem Fio Xbox com praticamente R$100 OFF: a aposta certa para quem quer jogar no PC",
    "url": "https://www.hardware.com.br/hardware-indica/controle-sem-fio-xbox-com-r100-off-a-aposta-certa-para-quem-quer-jogar-no-pc/",
    "summary": "Controle Sem Fio Xbox com desconto: wireless, USB-C e compatibilidade nativa com PC. Aproveite agora.",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/05/21-15-1525x858.jpg",
    "at": 1796140816000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Armored Trooper VOTOMS: Die Graue Hexe Anime Film Review",
-   "url": "https://www.animenewsnetwork.com/review/armored-trooper-votoms/die-graue-hexe-anime-film/.244174",
-   "summary": "Mamoru Oshii's touch elevates this film into something special.",
-   "img": "",
-   "at": 1796140800000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "VOTAÇÃO: Qual é o seu Crush dos animes de 2026?",
@@ -808,15 +985,6 @@
    "img": "",
    "at": 1796139283000,
    "source": "PlayStation Blog BR"
-  },
-  {
-   "title": "Marriage Toxin Season 2's Main Video Unveils More Cast, Theme Songs, January 5 Debut",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368",
-   "summary": "Sayumi Suzushiro, Riko Akechi, Katsuyuki Konishi, more join cast",
-   "img": "",
-   "at": 1796139253000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Acessórios do PS5 em promoção: quatro itens que fazem diferença de verdade no seu setup",
@@ -859,14 +1027,6 @@
    "source": "Adrenaline"
   },
   {
-   "title": "Kirby And The World Beyond Will Be A Game-Key Card On Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2",
-   "summary": "Yet it's still more expensive than digital. Kirby and the World Beyond has received a release date in its latest trailer, with the upcoming title launching on 4th March 2027 .…",
-   "img": "https://images.nintendolife.com/ad800d1c296f6/large.jpg",
-   "at": 1796136600000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Gamer transforma visual do PS5 Pro com impressão 3D e cria uma mistura de PS2 com Xbox One",
    "url": "https://www.hardware.com.br/noticias/ps5-pro-ps2-carcaca-impressao-3d/",
    "summary": "Entusiasta utiliza impressão 3D para transformar o visual do PS5 Pro com uma carcaça preta inspirada no PlayStation 2 que também lembra o Xbox One.",
@@ -875,68 +1035,12 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-new-kirby-themed-joy-con-controllers-for-switch-2",
-   "summary": "So colourful! Nintendo has revealed a new set of Joy-Con for the Switch 2, and it's based on Kirby! Read the full article on nintendolife.com",
-   "img": "https://images.nintendolife.com/0e677825da428/large.jpg",
-   "at": 1796134620000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Gamer brasileiro defende que usuários de PC também deveriam pagar para jogar online e gera debate",
    "url": "https://www.hardware.com.br/noticias/jogador-defende-assinatura-jogar-online-pc/",
    "summary": "Jogador brasileiro sugere que a Steam cobre R$ 30 por mês pelo multiplayer online no PC, seguindo o modelo dos consoles, e recebe críticas no Reddit.",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/gamer-defende-assinatura.jpg",
    "at": 1796134598000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Emulador de PS2 para Android recria interface clássica do console da Sony",
-   "url": "https://www.adrenaline.com.br/android/armsx2-3-0-modo-ps2-interface-classica-emulador-android/",
-   "summary": "ARMSX2 3.0 ganha um modo que puxa menus, fontes e sons direto na BIOS e toca músicas e vídeos guardados no celular. Veja como ativar.",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/armsx2-3-0-modo-ps2-interface-classica-emulador-android-640x400.jpg",
-   "at": 1796134543000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Red Dead Redemption 2 e Cyberpunk 2077 brilham no Steam Deck em novembro",
-   "url": "https://www.adrenaline.com.br/games/pc-games/red-dead-redemption-2-e-cyberpunk-2077-brilham-no-steam-deck-em-novembro/",
-   "summary": "Confira a lista completa com os jogos mais jogados no Steam Deck no mês de novembro e saiba o que está bombando no portátil da Valve",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/red-dead-redemption-2-640x400.webp",
-   "at": 1796134080000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Pagar mais por ser cliente antigo? gamer brasileiro critica política de descontos do PS Plus",
-   "url": "https://www.hardware.com.br/noticias/pagar-mais-por-ser-cliente-antigo-gamer-brasileiro-critica-politica-de-descontos-do-ps-plus/",
-   "summary": "Jogador brasileiro critica política de descontos do PlayStation Plus após receber uma oferta de renovação R$ 228 mais cara que o preço promocional.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/psn.jpg",
-   "at": 1796133637000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For December & January 2027",
-   "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-december-and-january-2027",
-   "summary": "Hungry? We may be past the biggest month of the year now both Zelda and GTA are out in the wild, but there are plenty more games coming out before the holidays arrive. We've…",
-   "img": "https://images.nintendolife.com/dae658ceeb5b1/large.jpg",
-   "at": 1796133600000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Ahead Of Demon Tides, The Original Demon Turf Is Getting A Switch 2 Edition",
-   "url": "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition",
-   "summary": "No free upgrade for this one, though. Fabraz and Playtonic Friends have announced that the excellent platformer Demon Turf will be coming to the Switch 2 on 22nd December 2026 .…",
-   "img": "https://images.nintendolife.com/ed83836f61462/large.jpg",
-   "at": 1796133600000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
-   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer",
-   "summary": "Open world goodness. After an initial reveal earlier this year, Nintendo has finally given us another look at Kirby and the World Beyond , accompanied by the news that it'll…",
-   "img": "https://images.nintendolife.com/21d91a9ea7397/large.jpg",
-   "at": 1796133480000,
-   "source": "Nintendo Life"
   },
   {
    "title": "Make It An Eternity tem anime anunciado para 2027",
@@ -973,38 +1077,6 @@
    "at": 1796132902000,
    "cat": "geek",
    "source": "IntoxiAnime"
-  },
-  {
-   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
-   "summary": "Everyone knows Grand Theft Auto 6 sold incredibly well at launch - it shifted over 32.5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a…",
-   "img": "https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796132240000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Fones Havit com descontos diversos: Duas linhas completas para gamers e amantes de música",
-   "url": "https://www.hardware.com.br/hardware-indica/fones-havit-com-ate-45-off-duas-linhas-completas-para-gamers-e-amantes-de-musica/",
-   "summary": "Fones Havit com até 49% OFF! Linha H2002d gamer e Fuxi-H3 quad-mode. Várias cores disponíveis. Qualidade e preço imbatível!",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2025/11/1-3.jpg",
-   "at": 1796132049000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Virtue and a Sledgehammer review",
-   "url": "https://www.eurogamer.net/virtue-and-a-sledgehammer-review",
-   "summary": "There are a lot of robots in my way, and at the end of Virtue and a Sledgehammer, I am told that I merked exactly 586 of them. I definitely missed a few – there were times when I…",
-   "img": "https://assetsio.gnwcdn.com/virtue-and-a-sledgehammer-review-header_OGTd6Ud.png?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796129150000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Controle DualShock 4 recebe desconto de 42% e vira excelente opção para jogadores",
-   "url": "https://www.hardware.com.br/artigos/dualshock-4-recebe-desconto-de-42/",
-   "summary": "Controle oficial do PlayStation 4 fica mais barato e é uma ótima opção para quem deseja substituir seu acessório ou jogar no PC",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/10/DualShock-4-por-menos-de-R-200-Amazon-libera-desconto-com-cupom.jpg",
-   "at": 1796128741000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Anime Free Fire: Daybreak tem estreia anunciada para abril de 2027 em novo trailer",
@@ -1061,42 +1133,6 @@
    "source": "IntoxiAnime"
   },
   {
-   "title": "[Rumor]Akari the Final Boss – Mangá de Ação sobre “Final Boss” no corpo de garota pode ter anime",
-   "url": "https://www.intoxianime.com/2026/11/rumorakari-the-final-boss-manga-de-acao-sobre-final-boss-no-corpo-de-garota-pode-ter-anime/",
-   "summary": "... O post [Rumor]Akari the Final Boss – Mangá de Ação sobre “Final Boss” no corpo de garota pode ter anime apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1796046722000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "[Rumor]Magical Girl Risuka – Novel do Autor de Monogatari Series pode ter anime",
-   "url": "https://www.intoxianime.com/2026/11/rumormagical-girl-risuka-novel-do-autor-de-monogatari-series-pode-ter-anime/",
-   "summary": "... O post [Rumor]Magical Girl Risuka – Novel do Autor de Monogatari Series pode ter anime apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1796046720000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "[Rumor]Ultimate Exorcist – Mangá de Ação sobre Exorcista com medo de Demônios pode ter anime",
-   "url": "https://www.intoxianime.com/2026/11/rumorultimate-exorcist-manga-de-acao-sobre-exorcista-com-medo-de-demonios-pode-ter-anime/",
-   "summary": "... O post [Rumor]Ultimate Exorcist – Mangá de Ação sobre Exorcista com medo de Demônios pode ter anime apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1796046718000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "[Rumor]A Girl Who Can’t Speak – Comédia sobre garota Muda e Amiga Telepata pode ter anime",
-   "url": "https://www.intoxianime.com/2026/11/rumora-girl-who-cant-speak-comedia-sobre-garota-muda-e-amiga-telepata-pode-ter-anime/",
-   "summary": "... O post [Rumor]A Girl Who Can’t Speak – Comédia sobre garota Muda e Amiga Telepata pode ter anime apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1796046713000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
    "title": "Sanrio anuncia ativações de ‘Hello Kitty and Friends’ na CCXP 2026",
    "url": "https://www.jbox.com.br/2026/11/30/sanrio-anuncia-ativacoes-de-hello-kitty-and-friends-na-ccxp-2026/",
    "summary": "Estande terá Meet & Greet com a personagem, distribuição de brindes e mais.",
@@ -1113,33 +1149,6 @@
    "at": 1795992900000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "2ª temporada de Oblivion Battery estreia em abril de 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/11/29/oblivion-battery-2-temporada-estreia-abril-2027",
-   "summary": "Trailer promocional e elenco adicional revelados para a adaptação baseada no mangá de Eko Mikawa",
-   "img": "https://a.storyblok.com/f/178900/1560x878/32c74e2ad1/oblivion_batter_season2_header.jpg",
-   "at": 1795991700000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Oblivion Battery – 2º temporada ganha trailer e previsão de estreia",
-   "url": "https://www.intoxianime.com/2026/11/oblivion-battery-2o-temporada-ganha-trailer-e-previsao-de-estreia/",
-   "summary": "... O post Oblivion Battery – 2º temporada ganha trailer e previsão de estreia apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1795956355000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Dengeki Daisy – Anime de Romance e Drama ganha trailer com OP e ED e Data",
-   "url": "https://www.intoxianime.com/2026/11/dengeki-daisy-anime-de-romance-e-drama-ganha-trailer-com-op-e-ed-e-data/",
-   "summary": "... O post Dengeki Daisy – Anime de Romance e Drama ganha trailer com OP e ED e Data apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1795956354000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
   },
   {
    "title": "Crítica | Até Encontrar Meu Marido | Editora JBC",
@@ -1165,15 +1174,6 @@
    "summary": "Capítulo chamado 'Karen Ogre' adapta uma das histórias da novel 'Wazamonogatari'.",
    "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/11/monogatari-off-monster-season-karen-ogre-destacada.jpg?ssl=1",
    "at": 1795814499000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Pokémon: Nova temporada tem estreia marcada para outubro de 2027",
-   "url": "https://www.jbox.com.br/2026/11/27/pokemon-nova-temporada-tem-estreia-marcada-para-outubro-de-2027/",
-   "summary": "Animê vai continuar acompanhando a jornada de Liko e Rain, protagonistas de 'Horizontes', que termina em dezembro.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2025/07/pokemonhorizontes2-parte3-destacada.jpg?ssl=1",
-   "at": 1795810722000,
    "cat": "geek",
    "source": "JBox"
   },
