@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796242083921,
+ "atualizadoEm": 1796252396343,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -79,12 +79,68 @@
  ],
  "itens": [
   {
+   "title": "Xbox ganha suporte ao AMD FSR 4.1.2 Lite e amplia recursos de devkit",
+   "url": "https://www.adrenaline.com.br/games/xbox/xbox-ganha-suporte-ao-amd-fsr-4-1-2-lite-e-amplia-recursos-de-devkit/",
+   "summary": "Asha Sharma anunciou várias mudanças que devem facilitar o desenvolvimento de jogos para o Xbox",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/07/Xbox-Series-X-Subsidio-Microsoft-640x400.jpeg",
+   "at": 1796246789000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "State of Decay chega ao XBOX Game Preview para PC em 2 de março de 2027",
+   "url": "https://news.xbox.com/pt-br/2026/12/02/state-of-decay-chega-ao-xbox-game-preview-para-pc-em-2-de-marco-de-2027/",
+   "summary": "The post State of Decay chega ao XBOX Game Preview para PC em 2 de março de 2027 appeared first on Xbox Wire em Português .",
+   "img": "",
+   "at": 1796245404000,
+   "source": "Xbox Wire Brasil"
+  },
+  {
+   "title": "Más notícias para os fãs de Red Dead Redemption: ex-desenvolvedor da Rockstar não acredita que RDR 3 será lançado depois de GTA 6",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158156/mas-noticias-para-os-fas-de-red-dead-redemption-ex-desenvolvedor-da-rockstar-nao-acredita-que-rdr-3",
+   "summary": "Além disso, mesmo leaker que acertou diversas coisas em GTA 6 diz que L.A. Noire 2 será o próximo jogo Se você espera que a Rockstar Games desenvolva Red Dead Redemption 3 logo…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_vngk.jpg",
+   "at": 1796245226000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Jogos de PlayStation em oferta por menos de R$ 10 neste Fim de Ano",
+   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-10-neste-fim-de-ano/",
+   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/SAMURAI-SHODOWN-V-SPECIAL-640x400.webp",
+   "at": 1796245200000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+   "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+   "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. Read more",
+   "img": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796243180000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Blizzard anuncia departamento de games antigos com equipe dedicada",
+   "url": "https://www.adrenaline.com.br/games/blizzard-anuncia-departamento-de-games-antigos-com-equipe-dedicada/",
+   "summary": "A Blizzard promete investir mais em jogos clássicos como Diablo, Warcraft e Heroes of the Storm",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Blizzard-Departamento-Jogos-Classicos-640x400.jpg",
+   "at": 1796243110000,
+   "source": "Adrenaline"
+  },
+  {
    "title": "PlayStation PULSE Explore entra em oferta na Amazon com 28% de desconto",
    "url": "https://www.hardware.com.br/hardware-indica/playstation-pulse-explore-entra-em-oferta-na-amazon-com-28-de-desconto/",
    "summary": "Earbuds premium da Sony para PS5 e PC ficam mais acessíveis em promoção, com áudio planar magnético, PlayStation Link e Bluetooth simultâneo.",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/06/Pulse-Explore-headset-features-v.jpg",
    "at": 1796242008000,
    "source": "Hardware.com.br"
+  },
+  {
+   "title": "Quatro filmes de uma das maiores franquias de ficção científica estão de volta ao Prime Video",
+   "url": "https://br.ign.com/prime-video/158154/quatro-filmes-de-uma-das-maiores-franquias-de-ficcao-cientifica-estao-de-volta-ao-prime-video",
+   "summary": "Além dos longas, a Amazon também oferece a aclamada série Depois da remoção meses atrás, esses títulos estão de volta na plataforma.",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_nabx.jpg",
+   "at": 1796241626000,
+   "source": "IGN Brasil"
   },
   {
    "title": "Jogos com IA cresceram em 500% no catálogo do Steam desde 2024",
@@ -847,28 +903,12 @@
    "source": "Anime News Network"
   },
   {
-   "title": "61% dos usuários acham que o Steam é um monopólio, mas isso não é um problema",
-   "url": "https://www.adrenaline.com.br/games/61-dos-usuarios-acham-que-o-steam-e-um-monopolio-mas-isso-nao-e-um-problema/",
-   "summary": "Uma pesquisa da Rokky revelou que o Steam ser um monopólio não incomoda, dado os recursos que a loja oferece",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/Steam-Recorde-Arrecadao-2026-01-640x400.jpeg",
-   "at": 1796209425000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Rayman Legends Retold review",
    "url": "https://www.eurogamer.net/rayman-legends-retold-review",
    "summary": "Have you seen Disney's live-action version of Moana? It's a baffling thing, that film: a beat-for-beat and scene-for-scene recreation of one of the most successful animated films…",
    "img": "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1796209230000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Vingadores: Doutor Destino dará a Steve Rogers um aumento enorme de poder graças à Força Odin de Thor",
-   "url": "https://br.ign.com/avengers-doomsday/158136/vingadores-doutor-destino-dara-a-steve-rogers-um-aumento-enorme-de-poder-gracas-a-forca-odin-de-thor",
-   "summary": "É claro que, independentemente do que acontecer em Doutor Destino, essa não é a conclusão dessa história",
-   "img": "https://sm.ign.com/ign_br/news/a/avengers-d/avengers-doomsday-will-give-steve-rogers-a-massive-power-up_a114.jpg",
-   "at": 1796209225000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
@@ -904,38 +944,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Xbox Game Pass Loses These 13 Games In December 2026",
-   "url": "https://www.gamespot.com/articles/xbox-game-pass-loses-these-13-games-in-december-2026/",
-   "summary": "With the year drawing to a close, Xbox Game Pass is getting a final batch of games for 2026 later this month, while also cleaning up some space for all those new arrivals.…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Visions-of-Mana.jpg?w=300",
-   "at": 1796206199000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Se não fosse GTA 6, este game poderia ser o melhor jogo do ano para PlayStation",
-   "url": "https://br.ign.com/saros/158134/se-nao-fosse-gta-6-este-game-poderia-ser-o-melhor-jogo-do-ano-para-playstation",
-   "summary": "Lançado em abril, jogo se beneficiou do adiamento de GTA para novembro Gameplay frenética é o ponto mais alto de Saros.",
-   "img": "https://sm.ign.com/ign_br/news/p/ps5-exclus/ps5-exclusive-saros-gets-off-to-lukewarm-start-with-around-3_jnas.png",
-   "at": 1796205630000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "GTA 6 Outfits For Jason And Lucia Let You Cosplay As Other Characters",
-   "url": "https://www.gamespot.com/articles/gta-6-outfits-jason-lucia-other-characters/",
-   "summary": "There’s a good chance that you’ll spend a hundred hours (maybe more) playing Grand Theft Auto 6 . Its massive open world is full of missions to complete, activities to tackle, and…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-jason-lucia-outfits-best-turn-into-other-characters-.jpg?w=300",
-   "at": 1796204216000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "A PvE DMZ playlist finally arrives in Call of Duty: Modern Warfare 4, meaning you probably won't have to worry about other players",
-   "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded",
-   "summary": "Call of Duty: Modern Warfare 4 players have been asking for a PvE version of the DMZ extraction mode since it was unveiled, well before the game came out. But for months,…",
-   "img": "https://assetsio.gnwcdn.com/modern-warfare-4-dmz-helicopter-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796204140000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Yurayura Q TV Anime's Teaser Reveals Cast, Staff, April 2027 Debut",
    "url": "https://www.animenewsnetwork.com/news/2026-12-02/yurayura-q-tv-anime-teaser-reveals-cast-staff-april-2027-debut/.244398",
    "summary": "Riko Akechi, Katsumi Fukuhara star in Studio Elle anime",
@@ -943,14 +951,6 @@
    "at": 1796203092000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "Pokémon Pokopia Teases \"Mysterious Pokémon\" In Surprise Livestream",
-   "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream",
-   "summary": "A new video for Dazzling Decorations will air later today. Pump the volume, because The Pokémon Company is currently streaming a Pokémon Pokopia live stream on its official…",
-   "img": "https://images.nintendolife.com/ae53fa996a961/large.jpg",
-   "at": 1796194500000,
-   "source": "Nintendo Life"
   },
   {
    "title": "Living It Up in Another World Until I Get Bored Anime's New Video Unveils Cast & Staff, January 7 Debut",
