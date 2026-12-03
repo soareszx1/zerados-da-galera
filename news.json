@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796252396343,
+ "atualizadoEm": 1796265481411,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,79 @@
   }
  ],
  "itens": [
+  {
+   "title": "Feature: DOOM, Gears, Wolfenstein Vets Behind 'No Law' On Porting Cyberpunk Action RPG 'The Ascent' To Switch 2",
+   "url": "https://www.nintendolife.com/features/doom-gears-wolfenstein-vets-behind-no-law-on-porting-cyberpunk-action-rpg-the-ascent-to-switch-2",
+   "summary": "\"we’re excited for what that means for our future titles\". November was a huge month for games in 2026, but there's no time for rest, as December is sending the year out with a…",
+   "img": "https://images.nintendolife.com/00ab9da7428e6/large.jpg",
+   "at": 1796263500000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "The First Review For Professor Layton And The New World Of Steam Is In",
+   "url": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
+   "summary": "Famitsu delivers its final verdict. Well, after a long wait and some delays, Level-5's new title Professor Layton and The New World of Steam is finally here! The very first review…",
+   "img": "https://images.nintendolife.com/352f7f90ab7b8/large.jpg",
+   "at": 1796262900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Xbox Series X|S pode ganhar desempenho gráfico com novo compilador de shaders",
+   "url": "https://www.adrenaline.com.br/games/xbox-series-xs-pode-ganhar-desempenho-grafico-com-novo-compilador-de-shaders/",
+   "summary": "Xbox atualiza GDK com suporte ao FSR 4 da AMD e novo compilador de shaders xdxc.exe, com ganhos de 2% a 16% nos testes iniciais.",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/xbox-series-xs-pode-ganhar-desempenho-grafico-com-novo-compilador-de-shaders-cover-640x400.jpg",
+   "at": 1796260983000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Frieren: Beyond Journey's End Manga Creators 'Plan' to Resume Serialization in 2027",
+   "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-02/frieren-beyond-journey-end-manga-creators-plan-to-resume-serialization-in-2027/.244420",
+   "summary": "The January issue of Shogakukan's Shonen Sunday magazine reported on Wednesday that Kanehito Yamada and Tsukasa Abe \"are planning to resume serialization\"...",
+   "img": "",
+   "at": 1796260109000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
+   "url": "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox",
+   "summary": "Take a look. Rayman returns this week in Rayman Legends Retold and this includes the game's arrival on Switch 2 as well as exclusive outfits for each platform. If you are…",
+   "img": "https://images.nintendolife.com/e91d8c59527b0/large.jpg",
+   "at": 1796259300000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Deck pronto de Dragapult ex para Pokémon TCG está com descontaço na Amazon",
+   "url": "https://br.ign.com/descontos/158161/deck-pronto-de-dragapult-ex-para-pokemon-tcg-esta-com-descontaco-na-amazon",
+   "summary": "League Battle Deck vem com caixa de baralho, dados de dano, marcadores de condição e guia de estratégia",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/deck-pronto-de-dragapult-ex-para-pokemon-tcg-esta-com-r-53-d_curt.jpg",
+   "at": 1796256200000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Lucia Solves Murders In GTA 6",
+   "url": "https://www.gamespot.com/videos/lucia-solves-murders-in-gta-6/",
+   "summary": "As Lucia tries to make things work in Port Gellhorn, she stumbles across the lair of the killer behind all the missing persons cases in Leonida. The discovery puts her on the path…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Feature_GTA6_TalesOfLeonida_Bodies_20261201V1.jpg?w=300",
+   "at": 1796254200000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "PETA Protests Real-Life GTA 6 Restaurant Using GTA’s In-Game Activist Group",
+   "url": "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/",
+   "summary": "To promote GTA 6, Rockstar Games and Miami's Skinny Louie restaurant have launched an official pop-up burger joint using the same name and imagery as the series' long-time…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Dodos-Rising-Miami-10-e1796253130634.jpg?w=300",
+   "at": 1796253724000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Bateria de até 35 horas: mouse gamer Logitech G703 fica quase R$ 196 mais barato na Amazon",
+   "url": "https://br.ign.com/descontos/158160/bateria-de-ate-35-horas-mouse-gamer-logitech-g703-fica-quase-r-196-mais-barato-na-amazon",
+   "summary": "Modelo G703 LIGHTSPEED tem conexão sem fio de 1 ms, peso extra removível e iluminação LIGHTSYNC RGB",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/mouse-sem-fio-logitech-g703-com-sensor-hero-25k-esta-com-39_61cw.jpg",
+   "at": 1796252626000,
+   "source": "IGN Brasil"
+  },
   {
    "title": "Xbox ganha suporte ao AMD FSR 4.1.2 Lite e amplia recursos de devkit",
    "url": "https://www.adrenaline.com.br/games/xbox/xbox-ganha-suporte-ao-amd-fsr-4-1-2-lite-e-amplia-recursos-de-devkit/",
@@ -828,14 +901,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
-   "url": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026",
-   "summary": "Confira a lista completa das obras que chegam à plataforma de streaming O serviço de streaming HBO Max revelou quais títulos chegarão à plataforma em novembro de 2026. O catálogo…",
-   "img": "https://sm.ign.com/ign_br/photo/default/dominic-mclaughlin-1774471055441_bkw3.jpg",
-   "at": 1796214834000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Even the Student Council Has Its Holes! ‒ Episode 8",
    "url": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-8/.244391",
    "summary": "I like the almost abject juxtaposition of Satomi's painstakingly animated nudity against the squalor of her insect-infested apartment.",
@@ -843,22 +908,6 @@
    "at": 1796214600000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "De fenômeno dos games a experiência literária e cinematográfica: Genki Kawamura revela os bastidores de Exit 8",
-   "url": "https://br.ign.com/the-exit-8/158113/de-fenomeno-dos-games-a-experiencia-literaria-e-cinematografica-genki-kawamura-revela-os-bastidores",
-   "summary": "Livro chega pela Editora Intrínseca O indie Exit 8 fez muito sucesso em 2023, levando diversos streamers a percorrerem os corredores minimalistas subterrâneos de uma estação de…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/1-20261201-113840-0000_yagt.png",
-   "at": 1796212828000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "GTA 6 diminui mais rápido a bateria do DualSense do PlayStation 5",
-   "url": "https://www.adrenaline.com.br/games/gta-6-diminui-mais-rapido-a-bateria-do-dualsense-do-playstation-5/",
-   "summary": "Os recursos usados por GTA 6 fazem com que o controle não possa passar muitas horas longe de uma fonte de energia",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Dual-Sense-GTA-6-Bateria-640x400.jpeg",
-   "at": 1796212754000,
-   "source": "Adrenaline"
   },
   {
    "title": "2ª parte da 3ª temporada de One-Punch Man estreia dia 9 de janeiro",
@@ -886,14 +935,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
-   "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
-   "summary": "Microsoft's Xbox division is apparently close to finalising a sell-off deal for Dishonored and Deathloop studio Arkane Lyon, nearly five months after Arkane entered a consultation…",
-   "img": "https://assetsio.gnwcdn.com/blade-arkane-lyon.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796211300000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "New Spice & Wolf Season 2's Latest Video Reveals More Cast, Theme Song Artists, January 13 Debut",
    "url": "https://www.animenewsnetwork.com/news/2026-12-02/new-spice-and-wolf-season-2-latest-video-reveals-more-cast-theme-song-artists-january-13-debut/.244400",
    "summary": "Megumi Han joins anime's cast; Saucy Dog, Laura day romance perform opening, ending songs",
@@ -901,38 +942,6 @@
    "at": 1796210886000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "Rayman Legends Retold review",
-   "url": "https://www.eurogamer.net/rayman-legends-retold-review",
-   "summary": "Have you seen Disney's live-action version of Moana? It's a baffling thing, that film: a beat-for-beat and scene-for-scene recreation of one of the most successful animated films…",
-   "img": "https://assetsio.gnwcdn.com/Rayman-Legends-Retold-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796209230000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
-   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
-   "summary": "Ray-t good, man. Since its announcement, Rayman Legends Retold has faced an uphill battle. Remakes have to justify their existence, and in the case of something like Zelda:…",
-   "img": "https://images.nintendolife.com/7047c978fa504/large.jpg",
-   "at": 1796209200000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "14 Things We Want To See Added To GTA 6",
-   "url": "https://www.gamespot.com/articles/14-things-we-want-to-see-added-to-gta-6/",
-   "summary": "Grand Theft Auto 6 already has an incomprehensible amount of content, from its sprawling recreation of Florida to the countless activities, mysteries, secrets, and vehicles you…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-23.jpg?w=300",
-   "at": 1796209200000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
-   "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
-   "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics…",
-   "img": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796207390000,
-   "source": "Eurogamer"
   },
   {
    "title": "Reincarnation in the Game World Dan-Katsu Anime's New Video Unveils More Cast & Staff, January 9 Debut",
@@ -958,15 +967,6 @@
    "summary": "Anime's opening song \"G・U・M\" by BRIEMEN also revealed",
    "img": "",
    "at": 1796193427000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Blue Box Manga Gets Live-Action Film in Winter 2027",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-02/blue-box-manga-gets-live-action-film-in-winter-2027/.244389",
-   "summary": "Live-action Cherry Magic! film's Hiroki Kazama directs film",
-   "img": "",
-   "at": 1796190998000,
    "cat": "geek",
    "source": "Anime News Network"
   },
