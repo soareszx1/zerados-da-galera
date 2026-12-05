@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796407150655,
+ "atualizadoEm": 1796432311216,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -53,8 +53,8 @@
   },
   {
    "nome": "AnimeNew",
-   "ok": true,
-   "itens": 10
+   "ok": false,
+   "itens": 0
   },
   {
    "nome": "IntoxiAnime",
@@ -79,12 +79,304 @@
  ],
  "itens": [
   {
+   "title": "All GTA 6 Collectible Cards In Kelly County",
+   "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-kelly-county-port-gellhorn/",
+   "summary": "So, you’re still completing your tally in Grand Theft Auto 6 ? There are hundreds of collectible cards in the game, and so many of them can be found in Kelly County. While you can…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-collectible-cards-kelly-county-port-gellhorn-.jpg?w=300",
+   "at": 1796431823000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Suikoden: The Anime ‒ Episode 7",
+   "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-7/.244457",
+   "summary": "I understand the intent behind these game-style stylizations, but they didn't look good and robbed the battle of any sense of scale.",
+   "img": "",
+   "at": 1796430600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 12",
+   "url": "https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-12/.244481",
+   "summary": "While this finish was far from climactic, this season clearly marked the start of what’s set to be a new high-water mark for battle shonen anime.",
+   "img": "",
+   "at": 1796426810000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "30 Jogos baratos na Steam em oferta por menos de R$ 10; até 95% de desconto",
+   "url": "https://www.adrenaline.com.br/games/pc-games/30-jogos-baratos-na-steam-em-oferta-por-menos-de-r-10-ate-95-de-desconto/",
+   "summary": "A Steam renovou as ofertas baratinhas em sua plataforma com diversos jogos para PC com desconto por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/02/steelrising-640x400.jpg",
+   "at": 1796425200000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Say Hello To My Little GTA 6 Scarface Easter Egg And Rewards",
+   "url": "https://www.gamespot.com/articles/gta-6-scarface-little-friend-easter-egg/",
+   "summary": "Grand Theft Auto 6 is chock-full of pop culture references. One, in particular, will have you cheering if you’re a huge fan of Al Pacino’s movies. We’re talking, of course, about…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-scarface-little-friend-easter-egg-.jpg?w=300",
+   "at": 1796422503000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
+   "summary": "Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts",
+   "img": "",
+   "at": 1796422500000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "How To Solve The Mystery Of The Black Cat And Pet Cemetery In GTA 6",
+   "url": "https://www.gamespot.com/articles/gta-6-pet-cemetery-black-cat-benson-real-estate/",
+   "summary": "You’ll find plenty of things that give you the creeps in Grand Theft Auto 6 . It just so happens that Lummox County has probably the greatest number of spine-chilling moments…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-pet-cemetery-black-cat-grayson-locked-building-.jpg?w=300",
+   "at": 1796421363000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Por que até mesmo a Nintendo vai usar um Game-Key Card em Kirby?",
+   "url": "https://www.adrenaline.com.br/games/por-que-ate-mesmo-a-nintendo-vai-usar-um-game-key-card-em-kirby/",
+   "summary": "A decisão da Nintendo de apostar em um Game-Key deixou muitos de seus fãs revoltados",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/kirby-and-the-world-beyond-640x400.webp",
+   "at": 1796421163000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "If You Want Reading Glasses In GTA 6, You’ll Have To Fight For Them",
+   "url": "https://www.gamespot.com/articles/gta-6-spectacles-reading-glasses-clear-glasses/",
+   "summary": "So, you’ve made some money in Grand Theft Auto 6 and you’ve started splurging a little, eh? Have you been to the shops to buy all sorts of clothes and jewelry? Well, you’ve…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-clear-glasses-reading-glasses-spectacles-.jpg?w=300",
+   "at": 1796421039000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "All Gold Vehicles And Locations In GTA 6",
+   "url": "https://www.gamespot.com/articles/all-gold-vehicles-and-locations-in-gta-6/",
+   "summary": "There is absolutely no shortage of unique vehicles in Grand Theft Auto 6 . From luxury cars that are parked in Ocean Beach to the 280+ standout vehicles that are parked across…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/1a24225bd5f74-screenshotUrl.jpg?w=300",
+   "at": 1796420734000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "The GTA 6 Story Won’t Take You To Lummox County, But Here’s Why You Should Make Time For It Anyway",
+   "url": "https://www.gamespot.com/articles/the-gta-6-story-wont-take-you-to-lummox-county-but-heres-why-you-should-make-time-for-it-anyway/",
+   "summary": "Leonida is a massive map with dozens and dozens of attractions, points of interest, and activities to do in Grand Theft Auto 6 . The map is made up of five regions that are…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Mount_Kalaga_National_Park_06.166ouq5pjd7h0.jpg?w=300",
+   "at": 1796420454000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "‘Super Sentai’ volta à TV aberta pela Cultura em 2027; ‘Changeman’ é o 1º confirmado",
+   "url": "https://www.jbox.com.br/2026/12/04/super-sentai-volta-a-tv-aberta-pela-cultura-em-2027-changeman-e-o-1o-confirmado/",
+   "summary": "Pacote fechado em parceria com a Hasbro e a Mozu Produções reúne 25 séries japonesas, sendo 21 inéditas.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/05/changeman-destacada.jpg?ssl=1",
+   "at": 1796420018000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
+   "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+   "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=300",
+   "at": 1796418500000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "LANÇAMENTOS DA SEMANA | Path of Exile 2, Stage Tour e mais",
+   "url": "https://www.adrenaline.com.br/games/lancamentos-da-semana-path-of-exile-2-stage-tour-e-mais/",
+   "summary": "Confira a lista de jogos lançamentos desta semana, que também conta com Ancestors, Attack on Titan 3, Professor Layton e mais",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/11/Druida-Data-Estreia-Path-of-Exile-2-640x400.jpg",
+   "at": 1796418300000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Jogos de PlayStation em oferta por menos de R$ 20 neste Fim de Ano",
+   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-r-20-neste-fim-de-ano/",
+   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/07/star-wars-battlefront-640x400.webp",
+   "at": 1796418000000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
+   "url": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
+   "summary": "With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher.jpg?w=300",
+   "at": 1796417581000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Professor Layton’s Official Website Outlines Unenforceable “Guidelines” For Posting Content",
+   "url": "https://www.gamespot.com/articles/professor-laytons-official-website-outlines-unenforceable-guidelines-for-posting-content/",
+   "summary": "Professor Layton and the New World of Steam is out next week, and a newly posted page with guidelines for creating content about it is raising eyebrows. The page, posted on the…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/img_03.jpg?w=300",
+   "at": 1796416370000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Ato 3 de ‘Stranger Than Heaven’ tem trailer divulgado",
+   "url": "https://www.jbox.com.br/2026/12/04/ato-3-de-stranger-than-heaven-tem-trailer-divulgado/",
+   "summary": "Novo vídeo destaca a participação da personagem interpretada pela cantora Ado na história do jogo.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/stranger-than-heaven-ato-3-destacada.jpg?ssl=1",
+   "at": 1796416300000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
+   "url": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+   "summary": "Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world. Today, during the Fantasy Flight panel at PAX Unplugged,…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkham-Horror-TCG-DE_Core-Set-Box-Art.png?w=300",
+   "at": 1796416200000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Fire Emblem: Fortune’s Weave’s “Free Time” Has Gone Too Far",
+   "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weaves-free-time-has-gone-too-far/",
+   "summary": "I’ve been playing Fire Emblem: Fortune’s Weave for more than 40 hours, and I love it. It somehow ups the ante from Fire Emblem: Three Houses’ already sprawling saga, telling a…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/sc104ga.jpg?w=300",
+   "at": 1796415999000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "STEEL BALL RUN JoJo's Bizarre Adventure ganha trailer teaser para sua 4ª ETAPA",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/anime-steel-ball-run-jojo-s-bizarre-adventure-4-etapa-trailer",
+   "summary": "Os próximos 12 episódios do anime serão lançados no ano que vem",
+   "img": "https://a.storyblok.com/f/178900/1460x821/cd1b85bad0/steel-ball-run-jojos-bizarre-adventure-4th-stage.jpg",
+   "at": 1796415900000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "eBay Suspends GameStop’s Controversial Game Informer Vault Auction",
+   "url": "https://www.gamespot.com/articles/ebay-suspends-gamestops-controversial-game-informer-vault-auction/",
+   "summary": "Following immense backlash to GameStop's decision to auction off the contents of the Game Informer Vault, eBay suspended the listing and is no longer letting people bid on the…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Informer-Vault.png?w=300",
+   "at": 1796415604000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
+   "summary": "Other winners included: A Man's Man , Formula for Romance , Savior of Divine Blood , Yumi's Cells",
+   "img": "",
+   "at": 1796415300000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "JoJo’s Bizarre Adventure: Próxima temporada de ‘Steel Ball Run’ estreia em junho de 2027",
+   "url": "https://www.jbox.com.br/2026/12/04/jojos-bizarre-adventure-proxima-temporada-de-steel-ball-run-estreia-em-junho-de-2027/",
+   "summary": "Nova fase do animê vai cobrir da 4ª à 6ª etapa da corrida que dá título à parte 7.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/jojos-bizarre-adventure-steel-ball-run-4a-etapa-destacada.jpg?ssl=1",
+   "at": 1796415091000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+   "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+   "summary": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase.…",
+   "img": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796414930000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Dispatch 2 é oficialmente confirmado, com retorno de Aaron Paul e escolhas do primeiro jogo preservadas",
+   "url": "https://www.hardware.com.br/games/dispatch-2-e-oficialmente-confirmado/",
+   "summary": "AdHoc Studio confirma o desenvolvimento da segunda temporada, que dará continuidade direta à história original.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/07/Dispatch-Xbox_07-15-26.jpg",
+   "at": 1796413905000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Natal chegando: console portátil retrô com emuladores está por menos de R$ 300 na Amazon",
+   "url": "https://www.hardware.com.br/hardware-indica/console-portatil-retro-com-emuladores-menos-300-amazon/",
+   "summary": "Com tela IPS de 4,3 polegadas, controles analógicos e suporte a diversos emuladores, o M17 pode ser uma opção de presente para quem gosta de videogames clássicos.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/61-y8WzDc7L._AC_SL1500-1500x844.jpg",
+   "at": 1796413163000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+   "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+   "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar…",
+   "img": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796411550000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Hogwarts Legacy e Resident Evil destacam-se nas promoções de fim de ano do Steam com até 95% de desconto",
+   "url": "https://br.ign.com/hogwarts-legacy/158233/hogwarts-legacy-e-resident-evil-destacam-se-nas-promocoes-de-fim-de-ano-do-steam-com-ate-95-de-desco",
+   "summary": "Grandes jogos por menos de R$ 100",
+   "img": "https://sm.ign.com/ign_br/photo/default/resident-evil-4-remake-story-trailer-gallery-g4m1-1785333688_jqtz.jpg",
+   "at": 1796410684000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Cyberpulp Comix anuncia o mangá Seibou - Starlight",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/seibou-starlight-cyberpulp-comix-manga-anuncio",
+   "summary": "Coletânea de histórias de ficção científica chega em 2027.",
+   "img": "",
+   "at": 1796408580000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "GTA 6 no PC: tudo que sabemos sobre a data de lançamento",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158239/gta-6-no-pc-tudo-que-sabemos-sobre-a-data-de-lancamento",
+   "summary": "O que a Rockstar disse, o que a história sugere e quando uma versão para PC poderia chegar Enquanto milhões de jogadores estão causando o maior caos em Leonida, há um grupo que…",
+   "img": "https://sm.ign.com/ign_br/photo/default/gta-6-jason-and-lucia-1795799950723_71y4.jpg",
+   "at": 1796408225000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
+   "summary": "Ishikawa plays Takeshi Kitahanada",
+   "img": "",
+   "at": 1796408100000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "O Grande Funeral é anunciado pela Tábula",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/o-grande-funeral-tabula-editora-anuncio",
+   "summary": "Mangá tem autoria de Shintaro Kago.",
+   "img": "",
+   "at": 1796407620000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Sato Company confirma distribuição nacional do novo filme de ‘Madoka Magica’",
+   "url": "https://www.jbox.com.br/2026/12/04/sato-company-confirma-distribuicao-nacional-do-novo-filme-de-madoka-magica/",
+   "summary": "Informação foi revelada durante painel na CCXP26.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/06/madoka-magica-filme-4-destacada.jpg?ssl=1",
+   "at": 1796407211000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
    "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
    "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
    "summary": "The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games . A new update has now taken a few swipes at the game's combat and…",
    "img": "https://assetsio.gnwcdn.com/wolverine-classic-cowl-adamantium-claws.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1796407100000,
    "source": "Eurogamer"
+  },
+  {
+   "title": "The Game Awards 2026 contará com performance ao vivo da trilha sonora de GTA 6",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158237/the-game-awards-2026-contara-com-performance-ao-vivo-da-trilha-sonora-de-gta-6",
+   "summary": "Evento premiará os melhores games do ano Uma apresentação ao vivo da trilha sonora de GTA 6 está confirmada para o The Game Awards 2026 . Ainda não está claro se isso envolve a…",
+   "img": "https://sm.ign.com/ign_br/news/t/the-game-a/the-game-awards-2026-to-feature-live-musical-set-from-gta-6_yrvw.jpg",
+   "at": 1796406889000,
+   "source": "IGN Brasil"
   },
   {
    "title": "All Active Petit Planet Codes For Free Sea Whistles, Lucasprouts, And More",
@@ -101,6 +393,14 @@
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Procurando-um-headset-sem-fio-Logitech-G321-com-mais-de-20-horas-de-bateria-cai-de-preco-na-Amazon.jpg",
    "at": 1796405944000,
    "source": "Hardware.com.br"
+  },
+  {
+   "title": "Depois da Steam cancelar o Vem Aí, loja de jogos indie promove festival próprio de demos",
+   "url": "https://www.adrenaline.com.br/games/pc-games/depois-da-steam-cancelar-o-vem-ai-loja-de-jogos-indie-promove-festival-proprio-de-demos/",
+   "summary": "Itch.io inicia inscrições para \"Festival para novos jogos, demos e mais\" logo depois do cancelamento do Steam Vem Aí de fevereiro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/itch-io-festival-demo-steam-640x400.jpg",
+   "at": 1796405646000,
+   "source": "Adrenaline"
   },
   {
    "title": "Robert Downey Jr. detalha sua experiência e preparação para viver Doutor Destino em Vingadores",
@@ -126,14 +426,6 @@
    "img": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1796403460000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
-   "url": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
-   "summary": "A new update is out for Marvel's Wolverine , and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300",
-   "at": 1796403274000,
-   "source": "GameSpot"
   },
   {
    "title": "Jogo VR brasileiro promete narrativas únicas a cada jogada",
@@ -198,14 +490,6 @@
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/firebat-s5c-ryzen-5-7525u-chip-steam-deck-van-gogh-notebook-china-640x400.jpg",
    "at": 1796401100000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "On Dragon Age Day, Passionate Fans Are The Ones Keeping Its Legacy Alive",
-   "url": "https://www.gamespot.com/articles/on-dragon-age-day-passionate-fans-are-the-ones-keeping-its-legacy-alive/",
-   "summary": "It's Dragon Age Day! Unfortunately, this year is a far more somber affair compared to years past, due entirely to EA's recent decision to shutter BioWare , ending the studio's…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/DAI.png?w=300",
-   "at": 1796400944000,
-   "source": "GameSpot"
   },
   {
    "title": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
@@ -273,22 +557,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-   "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-   "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300",
-   "at": 1796397190000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault",
-   "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
-   "summary": "GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash. Since then, several current and former…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Inofrmer-Vault.png?w=300",
-   "at": 1796396727000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Microsoft quer acabar com a forma mais fácil de acumular conquistas no Xbox",
    "url": "https://www.adrenaline.com.br/games/xbox-fim-conquistas-duplicadas-stacking-gamerscore-xbox-one-series-pc/",
    "summary": "Regra nova corta listas repetidas entre console e PC, ainda sem data nem resposta sobre o Gamerscore já obtido. Entenda o que muda.",
@@ -311,14 +579,6 @@
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Qual-notebook-gamer-escolher_chamada-com-logos-640x400.jpg",
    "at": 1796396400000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "My Favorite VR Headset, The Steam Frame, Could Be Yours For Just $1 If You’re Lucky",
-   "url": "https://www.gamespot.com/articles/my-favorite-vr-headset-the-steam-frame-could-be-yours-for-just-1-if-youre-lucky/",
-   "summary": "Entering a different reality for just a buck sounds too good to be true. And, well, for many people, that will be the case. However, if you’ve been looking to bulk up your Steam…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-steam-frame-birthday-bundle.jpg?w=300",
-   "at": 1796396400000,
-   "source": "GameSpot"
   },
   {
    "title": "This Week in Games - Generating Problems",
@@ -353,14 +613,6 @@
    "at": 1796393700000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "More Than 9,000 New Steam Releases Couldn’t Find 10 Concurrent Players Last Month",
-   "url": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/",
-   "summary": "More games than ever are being released on Steam, and barely anyone is playing them. According to a new report by Alinea Analytics head of market analysis Rhys Elliott, the last…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300",
-   "at": 1796393680000,
-   "source": "GameSpot"
   },
   {
    "title": "Dressmaker review",
@@ -600,14 +852,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
-   "url": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
-   "summary": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/08/4540889-9441912227-ps5-p.webp?w=300",
-   "at": 1796387051000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Booty Royale: Never Go Down Without a Fight! Anime Reveals Theme Song Artist, January 3 Debut",
    "url": "https://www.animenewsnetwork.com/news/2026-12-04/booty-royale-never-go-down-without-a-fight-anime-reveals-theme-song-artist-january-3-debut/.244470",
    "summary": "Hitomi Sano performs theme song; anime gets uncensored version on AnimeFesta",
@@ -700,30 +944,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Dispatch Storyboard Mode Screenshots",
-   "url": "https://br.ign.com/dispatch/158220/dispatch-storyboard-mode-screenshots",
-   "summary": "",
-   "img": "https://sm.ign.com/ign_br/gallery/d/dispatch-s/dispatch-storyboard-mode-screenshots_merd.jpg",
-   "at": 1796382387000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "AdHoc Studio confirma Temporada 2 de Dispatch em novo vídeo teaser",
-   "url": "https://br.ign.com/dispatch/158219/adhoc-studio-confirma-temporada-2-de-dispatch-em-novo-video-teaser",
-   "summary": "“Agora estamos plenamente cientes de que não estamos mais apenas criando um jogo; estamos construindo uma franquia”",
-   "img": "https://sm.ign.com/ign_br/news/d/dispatch-s/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-vi_w12r.png",
-   "at": 1796382387000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Jogador de GTA 6 dedicou mais de 150 horas para se tornar a primeira pessoa no mundo a desbloquear a Conquista Mítica no Xbox",
-   "url": "https://br.ign.com/grand-theft-auto-vi/158198/jogador-de-gta-6-dedicou-mais-de-150-horas-para-se-tornar-a-primeira-pessoa-no-mundo-a-desbloquear-a",
-   "summary": "Equivalente ao Troféu de Platina no PlayStation, a conquista foi desbloqueada no dia 28 de novembro Este jogador foi o primeiro a desbloquear fazer 100% em GTA 6 no Xbox.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_wrxy.jpg",
-   "at": 1796382025000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'",
    "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
    "summary": "Mecha exciting. Well, we thought this might happen at some point. AdHoc Studio has announced that the beloved superhero drama Dispatch is getting a 'Season 2' follow-up. The team…",
@@ -748,15 +968,6 @@
    "at": 1796380980000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Steel Ball Run JoJo's Bizarre Adventure Anime's '4th Stage' Debuts on June 25",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/steel-ball-run-jojo-bizarre-adventure-anime-4th-stage-debuts-on-june-25/.244471",
-   "summary": "Teaser PV for '4th stage' of anime revealed",
-   "img": "",
-   "at": 1796379802000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
@@ -792,14 +1003,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Should You Help Or Refuse Mattia In GTA 6?",
-   "url": "https://www.gamespot.com/articles/should-you-help-or-refuse-mattia-in-gta-6/",
-   "summary": "Following the events of Chapter 1 in Grand Theft Auto 6 , it's safe to say that Mattia Tauro is one of the primary villains in the story. He's the character who originally sets…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/1cc3774511070c4d632fb9440c188d9d.jpg?w=300",
-   "at": 1796376931000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Mythos anuncia quatro novos mangás na CCXP 2026",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/mythos-the-crown-of-rutile-quartz-make-it-stop-i-m-not-strong-it-s-just-my-sword-i-only-have-six-months-to-live-so-i-m-gonna-break-the-curse-with-light-magic-or-die-trying-the-troubles-of-miss-nicola-the-exorcist-anuncios-ccxp-2026",
    "summary": "Todos os títulos são adaptações de light novels.",
@@ -807,15 +1010,6 @@
    "at": 1796376780000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Fudou Fudono's Sagami-san wa Nisemono Manga Gets Live-Action Series",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/fudou-fudono-sagami-san-wa-nisemono-manga-gets-live-action-series/.244454",
-   "summary": "Series starring Kōshū Hirano, Ayana Taniguchi debuts on January 4",
-   "img": "",
-   "at": 1796371675000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "MPEG anuncia BLACK TORCH e mais mangás na CCXP 2026",
@@ -833,33 +1027,6 @@
    "img": "https://images.nintendolife.com/952145c5a1871/large.jpg",
    "at": 1796365500000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Akane-banashi Season 2 Anime Debuts on Netflix Worldwide on January 10",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455",
-   "summary": "Series to also stream on ADN, aniverse, Ani-One YouTube, Catchplay, other services",
-   "img": "",
-   "at": 1796360400000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Eyes of One Piece's Nerona Imu Light Up Tokyo Tower",
-   "url": "https://www.animenewsnetwork.com/interest/2026-12-03/eyes-of-one-piece-nerona-imu-light-up-tokyo-tower/.244444",
-   "summary": "One Piece's King of The World is looking upon Tokyo",
-   "img": "",
-   "at": 1796360340000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Senren * Banka Anime Reveals Staff, April Debut, Deregula Production",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-03/senren-banka-anime-reveals-staff-april-debut-deregula-production/.244453",
-   "summary": "Anime gets censored, uncensored version; Takumi Tsukumo directs anime at Zero-G, ZG-R",
-   "img": "",
-   "at": 1796357295000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice",
@@ -894,30 +1061,6 @@
    "source": "Adrenaline"
   },
   {
-   "title": "Kirby and the World Beyond inicia pré-venda no Nintendo Switch 2",
-   "url": "https://www.adrenaline.com.br/games/nintendo/kirby-and-the-world-beyond-inicia-pre-venda-no-nintendo-switch-2/",
-   "summary": "Saiba quanto Kirby and the World Beyond para Nintendo Switch 2 está custando na pré-venda e garanta a sua cópia do game",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/kirby-and-the-world-beyond-640x400.webp",
-   "at": 1796349655000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "PC Gaming Show 2026 revela dezenas de jogos e mais de 15 novidades inéditas; veja tudo",
-   "url": "https://www.adrenaline.com.br/games/pc-gaming-show-2026-revela-dezenas-de-jogos-e-mais-de-15-novidades-ineditas-veja-tudo/",
-   "summary": "Lista do PC Gaming Show: Most Wanted traz 20 jogos mais aguardados, com Divinity no topo. Saiba a ordem completa, do 20º ao 1º lugar!",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/pc-gaming-show-2026-revela-dezenas-de-jogos-e-mais-de-15-novidades-ineditas-veja-tudo-cover-640x400.jpg",
-   "at": 1796349076000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Mario Kart World Has Been Updated To Version 1.9.1, Here Are The Full Patch Notes",
-   "url": "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes",
-   "summary": "This small update is available now. Following a major game update for Mario Kart World in November, Nintendo has now rolled out Version 1.9.1 . This latest update isn't as big (…",
-   "img": "https://images.nintendolife.com/1b128aaa1aa40/large.jpg",
-   "at": 1796348100000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Pokémon se une à aclamada diretora de animes Naoko Yamada em um videoclipe especial",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/pokemon-evergreen-videoclipe-naoko-yamada-official-hige-dandism-madhouse",
    "summary": "O vídeo conta com a música “Evergreen”, cantada por Official HIGE DANdism",
@@ -934,22 +1077,6 @@
    "at": 1796346300000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
-   "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
-   "summary": "Including a \"Little Golden Book\". The Legend of Zelda movie will arrive in cinemas next April, and ahead of this, a range of books \"inspired by the live-action film\" have been…",
-   "img": "https://images.nintendolife.com/1f2694f5ea0e8/large.jpg",
-   "at": 1796345700000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "XBOX libera 8 jogos para jogar de graça neste fim de semana – veja lista!",
-   "url": "https://www.adrenaline.com.br/games/xbox/xbox-libera-8-jogos-para-jogar-de-graca-neste-fim-de-semana-veja-lista-2/",
-   "summary": "Assinantes XBOX Game Pass Essential, Premium e Ultimate podem aproveitar esses jogos grátis para jogar durante os próximos dias",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Diablo-IV-Switch-2-Review-640x400.jpg",
-   "at": 1796342050000,
-   "source": "Adrenaline"
   },
   {
    "title": "Ultraman: Netflix recebe filmes clássicos e documentário de 60 anos",
@@ -970,14 +1097,6 @@
    "source": "JBox"
   },
   {
-   "title": "NVIDIA GeForce NOW recebe 29 jogos em dezembro – veja lista!",
-   "url": "https://www.adrenaline.com.br/games/pc-games/nvidia-geforce-now-recebe-29-jogos-em-dezembro-veja-lista/",
-   "summary": "Confira a lista completa de jogos chegando ao catálogo do serviço na nuvem GeForce Now da NVIDIA em setembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/09/Rayman-Legends-Retold-RTX-4080-640x400.jpeg",
-   "at": 1796339470000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "ESPer Mami: Mangá de Fujiko F Fujio, ganha novo animê em 2027",
    "url": "https://www.jbox.com.br/2026/12/03/esper-mami-manga-de-fujiko-f-fujio-ganha-novo-anime-em-2027/",
    "summary": "Produzida pelo estúdio Madhouse, nova série celebrando os 50 anos da obra.",
@@ -985,30 +1104,6 @@
    "at": 1796338242000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
-   "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
-   "summary": "Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety…",
-   "img": "https://assetsio.gnwcdn.com/roadless-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796335200000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "GTA 6 quase repetiu antecessor e teve três protagonistas distintos",
-   "url": "https://www.adrenaline.com.br/games/gta-6-quase-repetiu-antecessor-e-teve-tres-protagonistas-distintos/",
-   "summary": "Segundo Ron Nelson, GTA 6 é a tentativa da Rockstar Games de usar a série para apresentar uma história de amor",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/GTA-6-Fora-Estados-Unidos-640x400.jpeg",
-   "at": 1796334044000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
-   "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
-   "summary": "Anytime, anywhere. Stop your grinnin' and drop your linen, because remaster specialist Nightdive Studios has announced its next project, and it's a doozy . Alien Trilogy:…",
-   "img": "https://images.nintendolife.com/f6c6b29d2fa1f/large.jpg",
-   "at": 1796332500000,
-   "source": "Nintendo Life"
   },
   {
    "title": "‘Transformers: O Filme’, de 1986, ganha exibição especial na CCXP26",
@@ -1027,38 +1122,6 @@
    "at": 1796326020000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "GTA 6 supera US$ 5 bilhões em receita e quase 80% do faturamento vem do PS5",
-   "url": "https://www.hardware.com.br/games/gta-6-supera-us-5-bilhoes/",
-   "summary": "Participação do Xbox nas receitas vem diminuindo desde o lançamento, enquanto parceria entre Sony e Rockstar fortalece a posição do PlayStation",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA-6-supera-US-5-bilhoes-em-receita-e-quase-80-do-faturamento-vem-do-PS5.jpg",
-   "at": 1796325654000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Rayman Legends Retold: construindo um legado artístico",
-   "url": "https://news.xbox.com/pt-br/2026/12/03/rayman-legends-retold-construindo-um-legado-artistico/",
-   "summary": "The post Rayman Legends Retold: construindo um legado artístico appeared first on Xbox Wire em Português .",
-   "img": "",
-   "at": 1796322983000,
-   "source": "Xbox Wire Brasil"
-  },
-  {
-   "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
-   "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
-   "summary": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's…",
-   "img": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796321890000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Teclado Gamer Redragon Karura 2 está com 53% de desconto na Amazon, confira!",
-   "url": "https://www.hardware.com.br/hardware-indica/teclado-gamer-redragon-karura-2-esta-com-53-de-desconto-na-amazon-confira/",
-   "summary": "Aproveite o desconto na Amazon e descubra o conforto e estilo do Redragon Karura 2 K502RGB. Adquira já o seu!",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2025/10/3-15-1344x756.jpg",
-   "at": 1796320824000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Anime Giant Ojo-sama confirma data de lançamento em novo trailer",
@@ -1104,159 +1167,6 @@
    "at": 1796308620000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Anime de Magic Knight Rayearth se prepara para o final do seu 1º cour com um novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/3/anime-magic-knight-rayearth-final-cour-1-trailer",
-   "summary": "A nova versão da série clássica está atualmente em simulcast aqui na Crunchyroll",
-   "img": "https://a.storyblok.com/f/178900/960x540/8f6989be38/magic-knight-rayearth-trailer-hero.png",
-   "at": 1796305680000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Anime THE ONE PIECE revela data de lançamento da sua 1ª temporada com um novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/2/anime-the-one-piece-temporada-1-trailer-data-elenco",
-   "summary": "Foram confirmadas ainda mais adições ao elenco de voz japonês que retornam a seus respectivos papéis",
-   "img": "https://a.storyblok.com/f/178900/1460x821/bc90d70745/theonepiece_honyokoku_00011.jpeg",
-   "at": 1796238300000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "The One Piece: Reboot ganha data de estreia em novo trailer",
-   "url": "https://www.jbox.com.br/2026/12/02/the-one-piece-reboot-ganha-data-de-estreia-em-novo-trailer/",
-   "summary": "Produção estreia em fevereiro de 2027 na Netflix, com a 1ª temporada contando com um total de 7 episódios.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/the-one-piece-destacada.jpg?ssl=1",
-   "at": 1796237754000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Conheça os dubladores brasileiros da 2ª temporada de A Returner's Magic Should Be Special",
-   "url": "https://crunchyroll.com/pt-br/news/announcements/2026/12/2/dubladores-a-returner-s-magic-should-be-special-temporada-2",
-   "summary": "A temporada atual do anime começa a receber sua dublagem hoje aqui na Crunchyroll!",
-   "img": "https://a.storyblok.com/f/178900/960x540/97ea34291f/a-returners-magic.png",
-   "at": 1796235300000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
-   "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime/",
-   "summary": "Especial ocorrerá após o episódio 100 da quinta adaptação, com Minami Takayama novamente como voz de Kitaro e o retorno de parte da equipe original.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/gegege-no-kitaro-destacada-1.jpg?ssl=1",
-   "at": 1796227031000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
-   "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/",
-   "summary": "Tetralogia foi removida do Prime Video este ano, onde estava disponível desde 2021.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-destacada.jpg?ssl=1",
-   "at": 1796219448000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "The Sorcery Emperor’s Aide ganhará mangá",
-   "url": "https://animenew.com.br/the-sorcery-emperors-aide-manga/",
-   "summary": "A light novel The Sorcery Emperor’s Aide Breaks the Second Catastrophe (Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku), escrita por Sty, receberá uma adaptação em mangá…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/The-Sorcery-Emperors-Aide-ganhara-manga.webp",
-   "at": 1796169515000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Metal Hero: Quadrinho nacional inspirado em tokusatsu será lançado este mês",
-   "url": "https://www.jbox.com.br/2026/12/01/metal-hero-quadrinho-nacional-inspirado-em-tokusatsu-sera-lancado-este-mes/",
-   "summary": "Nostalgia e bastidores das séries guiam o novo título da editora Taverna do Rei.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/metalherodestaque.jpg?ssl=1",
-   "at": 1796148799000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Killer Shark in Another World ganhará anime",
-   "url": "https://animenew.com.br/killer-shark-in-another-world-anime/",
-   "summary": "O mangá Killer Shark in Another World, de kuboken (Isekai Kuimetsu no Same), terá uma adaptação em anime para televisão. O anúncio aconteceu através da Kadokawa nesta…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Killer-Shark-in-Another-World-ganhara-anime.webp",
-   "at": 1795741339000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "As a Reincarnated Aristocrat revela novos dubladores na 3ª temporada",
-   "url": "https://animenew.com.br/as-a-reincarnated-aristocrat-temporada-3-elenco/",
-   "summary": "O anime As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill (Tensei Kizoku Kantei Sukiru de Nariagaru) divulgou três novos integrantes do elenco da terceira temporada. O…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/As-a-Reincarnated-Aristocrat-revela-novos-dubladores-na-3a-temporada.webp",
-   "at": 1795480641000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Aria the Scarlet Ammo anuncia novo anime para abril de 2027",
-   "url": "https://animenew.com.br/hidan-no-aria-corto-anime-abril-2027/",
-   "summary": "O anime Aria the Scarlet Ammo ganhará um novo projeto em formato curto para celebrar os 15 anos da adaptação original. Sendo assim, Intitulado Hidan no Aria Corto, a produção…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Aria-the-Scarlet-Ammo-anuncia-novo-anime-para-abril-de-2027.webp",
-   "at": 1795480285000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Bride of the Barrier Master estreia em janeiro com especial de 1 hora",
-   "url": "https://animenew.com.br/bride-of-the-barrier-master-anime-estreia/",
-   "summary": "O anime Bride of the Barrier Master (Kekkaishi no Ichirinka) revelou um novo trailer, visual inédito, integrantes do elenco e sua data de estreia. A série chegará à televisão…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Bride-of-the-Barrier-Master-estreia-em-janeiro-com-especial-de-1-hora.webp",
-   "at": 1795398038000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "SHIBOYUGI: Playing Death Games terá sequência",
-   "url": "https://animenew.com.br/shiboyugi-anime-sequencia-anunciada/",
-   "summary": "O anime SHIBOYUGI: Playing Death Games to Put Food on the Table confirmou a produção de uma sequência. O anúncio aconteceu através da Kadokawa em 21 de novembro, acompanhado de…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/SHIBOYUGI-Playing-Death-Games-tera-sequencia.webp",
-   "at": 1795397517000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Classroom of the Elite revela título e visual da 5ª temporada",
-   "url": "https://animenew.com.br/classroom-of-the-elite-5-temporada-2027/",
-   "summary": "A quinta temporada do anime Classroom of the Elite ganhou título oficial, novo visual promocional e previsão de estreia para 2027. A continuação adaptará a primeira metade do…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Classroom-of-the-Elite-revela-titulo-e-visual-da-5a-temporada.webp",
-   "at": 1795387129000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Anime de Pen to Wappa ganha data para janeiro de 2027",
-   "url": "https://animenew.com.br/pen-to-wappa-anime-estreia-janeiro-2027/",
-   "summary": "O anime A Pen, Handcuffs, and a Common-Law Marriage (Pen to Wappa to Jijitsu Kon) divulgou um novo trailer, músicas-tema, integrantes do elenco e confirmou sua estreia para 9 de…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Anime-de-Pen-to-Wappa-ganha-data-para-janeiro-de-2027.webp",
-   "at": 1795386719000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Jimoto no Ijimekko-tachi ganha anime na temporada de 2027",
-   "url": "https://animenew.com.br/jimoto-no-ijimekko-tachi-anime-2027/",
-   "summary": "O mangá Jimoto no Ijimekko-tachi ni Shikaeshi Shiyō to Shitara (When I Tried to Get Payback Against My Hometown Bullies, Another Battle Began), de Kengo Matsumoto, ganhará uma…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Jimoto-no-Ijimekko-tachi-ganha-anime-na-temporada-de-2027.webp",
-   "at": 1795386221000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "I Lost My Adventurer’s License estreia dia 7 de janeiro",
-   "url": "https://animenew.com.br/i-lost-my-adventurers-license-estreia-janeiro-2027/",
-   "summary": "O anime I Lost My Adventurer’s License (Bōkensha License o Hakudatsusareta Ossan Dakedo) divulgou seu primeiro vídeo promocional completo, revelando novos integrantes da equipe de…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/11/I-Lost-My-Adventurers-License-estreia-dia-7-de-janeiro.webp",
-   "at": 1795385871000,
-   "cat": "geek",
-   "source": "AnimeNew"
   }
  ]
 }
