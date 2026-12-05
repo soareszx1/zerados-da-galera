@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1796432311216,
+ "atualizadoEm": 1796471904409,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -53,8 +53,8 @@
   },
   {
    "nome": "AnimeNew",
-   "ok": false,
-   "itens": 0
+   "ok": true,
+   "itens": 10
   },
   {
    "nome": "IntoxiAnime",
@@ -79,12 +79,222 @@
  ],
  "itens": [
   {
+   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+   "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+   "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind…",
+   "img": "https://assetsio.gnwcdn.com/penguin-colony-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796470840000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Depois de Zelda e Mario no Switch 2, o próximo grande jogo de mundo aberto da Nintendo pode decepcionar",
+   "url": "https://br.ign.com/kirby-and-the-world-beyond/158206/depois-de-zelda-e-mario-no-switch-2-o-proximo-grande-jogo-de-mundo-aberto-da-nintendo-pode-decepcion",
+   "summary": "Primeiras imagens e jogabilidade de Kirby preocupam Previsto para o início de março no Switch 2, o próximo capítulo desta famosa saga da Nintendo prometia romper todas as…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ech6.jpg",
+   "at": 1796468427000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet",
+   "url": "https://www.gamespot.com/articles/forget-starfighter-star-wars-galactic-racer-lets-you-become-an-action-star-for-its-lowest-price-yet/",
+   "summary": "I’m a bit of a Star Wars nerd. No, not one who argues about which trilogy is best or whether the shows are good enough—I’ve just always loved the galaxy far, far away. It’s much…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-star-wars-galactic-racer-deal.jpg?w=300",
+   "at": 1796468400000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488",
+   "summary": "East of Eden, Nagi Yanagi perform themes for series debuting on January 10",
+   "img": "",
+   "at": 1796468400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480",
+   "summary": "The Daishowa Robot Investigations, Heisei Holdout Sumire-chan, A Nobody Like Me Could Never Deserve the Prince's Proposal! more debut in English digitally",
+   "img": "",
+   "at": 1796465700000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Já sabemos o verdadeiro impacto financeiro de GTA 6 na economia dos jogos para PC, e ele é impressionante",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158204/ja-sabemos-o-verdadeiro-impacto-financeiro-de-gta-6-na-economia-dos-jogos-para-pc-e-ele-e-impression",
+   "summary": "Mesmo sendo exclusivo dos consoles, o jogo pesou nos números do Steam Sabíamos que GTA 6 ofuscaria seus concorrentes, mas talvez imaginássemos que os jogadores de PC seriam…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_wh8k.jpg",
+   "at": 1796464829000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Talking Point: What Are You Playing This Weekend? (5th December)",
+   "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
+   "summary": "Train is beauty. As one Daniel Craig once so exhaustedly said, \"Ladies and gentlemen, the weekend\". It was a rather busy one in Nintendo Land this week, as we rejoiced at hearing…",
+   "img": "https://images.nintendolife.com/c05864c773e5e/large.jpg",
+   "at": 1796464800000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486",
+   "summary": "Publisher to release 2 anthologies, Rei Kyouso's Pairing Gear manga in spring 2027",
+   "img": "",
+   "at": 1796462100000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Por que tantos jogadores odeiam Lucia, protagonista de GTA 6?",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158201/por-que-tantos-jogadores-odeiam-lucia-protagonista-de-gta-6",
+   "summary": "Uma simples cena no Capítulo 1 serviu para um ataque desproporcional Após treze anos de espera, os primeiros dias de GTA 6 já estão repletos de debates tão previsíveis quanto…",
+   "img": "https://sm.ign.com/ign_br/news/r/rumored-lu/rumored-lucia-actress-goes-viral-after-dodging-swarm-of-gta_f7yb.jpg",
+   "at": 1796461231000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
+   "summary": "Campaign to launch in early 2027",
+   "img": "",
+   "at": 1796458500000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+   "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+   "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This…",
+   "img": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1796457600000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484",
+   "summary": "Both manga debut digitally in early 2027",
+   "img": "",
+   "at": 1796454900000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+   "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+   "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch…",
+   "img": "https://images.nintendolife.com/9de88e194254e/large.jpg",
+   "at": 1796450700000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
+   "summary": "Service to stream both series in U.S., Canada, U.K., Ireland, Australia, New Zealand",
+   "img": "",
+   "at": 1796449832000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
+   "summary": "Cure Answer had her turn. Now it's time for her partner",
+   "img": "",
+   "at": 1796446740000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+   "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+   "summary": "Here's what the critics had to say. Xenoblade Chronicles 3 officially arrived on the Switch 2 this week, and this paid upgrade comes loaded with a new mythical hero, new mode,…",
+   "img": "https://images.nintendolife.com/39e81fca7318b/large.jpg",
+   "at": 1796437800000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Suikoden: The Anime ‒ Episodes 8-9",
+   "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
+   "summary": "I certainly did not have “Riliu befriends a fantasy-alt Doggie Kruger voice by Takaya Kuroda aka Mister Kazuma Kiryu himself” on my 2026 bingo card.",
+   "img": "",
+   "at": 1796434200000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Roblox: códigos de Dress to Impress para resgatar itens grátis em dezembro de 2026",
+   "url": "https://www.adrenaline.com.br/games/roblox-codigos-de-dress-to-impress-para-resgatar-itens-gratis-em-dezembro-de-2026/",
+   "summary": "Códigos ativos de Dress To Impress Roblox em dezembro de 2026 e o passo a passo para resgatar cada recompensa no jogo!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/roblox-codigos-de-dress-to-impress-para-resgatar-itens-gratis-em-dezembro-de-2026-cover-640x400.jpg",
+   "at": 1796433867000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
+   "summary": "Game launched in November 2020",
+   "img": "",
+   "at": 1796433705000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+   "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+   "summary": "Available now at Pokémon Centers in Japan. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect all sorts of merchandise to follow. With…",
+   "img": "https://images.nintendolife.com/9ba5fff5f265a/large.jpg",
+   "at": 1796433300000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
+   "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/",
+   "summary": "Do you still remember Psycho Mantis from Metal Gear Solid? Although that game came out in 1998, the boss encounter against him remains memorable to this day. That's due to his…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-fortune-teller-psychic-secrets-.jpg?w=300",
+   "at": 1796432552000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "GTA 6 Has The Best Public Transit In Video Game History",
+   "url": "https://www.gamespot.com/videos/gta-6-has-the-best-public-transit-in-video-game-history/",
+   "summary": "Rockstar’s Grand Theft Auto VI has a long list of standout features, but the public transportation system might be its coolest.",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTAVI_PublicTransit3.jpg?w=300",
+   "at": 1796432400000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "All GTA 6 Collectible Cards In Vice-Dale County And Vice City",
+   "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-vice-dale-county-vice-city/",
+   "summary": "The sprawling megapolis of Vice City awaits you in Grand Theft Auto 6 . From clothing stores and robbery opportunities to towering skyscrapers and hotels with surreal Easter eggs,…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-collectible-cards-vice-city-vice-dale-county-.jpg?w=300",
+   "at": 1796432303000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Midori Tayama's K-Pop-Themed Manga Girl Crush Resumes Serialization",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-04/midori-tayama-k-pop-themed-manga-girl-crush-resumes-serialization/.244301",
+   "summary": "Series enters irregular schedule with a break after every two chapters",
+   "img": "",
+   "at": 1796432278000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
    "title": "All GTA 6 Collectible Cards In Kelly County",
    "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-kelly-county-port-gellhorn/",
    "summary": "So, you’re still completing your tally in Grand Theft Auto 6 ? There are hundreds of collectible cards in the game, and so many of them can be found in Kelly County. While you can…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-collectible-cards-kelly-county-port-gellhorn-.jpg?w=300",
    "at": 1796431823000,
    "source": "GameSpot"
+  },
+  {
+   "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+   "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+   "summary": "\"For now we wanted to make it only available to Retold\". Ubisoft revived Rayman this week with Rayman Legends Retold and it also came bundled with Rayman Origins: Enhanced Edition…",
+   "img": "https://images.nintendolife.com/4ce5d6910a27d/large.jpg",
+   "at": 1796431500000,
+   "source": "Nintendo Life"
   },
   {
    "title": "Suikoden: The Anime ‒ Episode 7",
@@ -253,14 +463,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "eBay Suspends GameStop’s Controversial Game Informer Vault Auction",
-   "url": "https://www.gamespot.com/articles/ebay-suspends-gamestops-controversial-game-informer-vault-auction/",
-   "summary": "Following immense backlash to GameStop's decision to auction off the contents of the Game Informer Vault, eBay suspended the listing and is no longer letting people bid on the…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Informer-Vault.png?w=300",
-   "at": 1796415604000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
    "url": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
    "summary": "Other winners included: A Man's Man , Formula for Romance , Savior of Divine Blood , Yumi's Cells",
@@ -379,14 +581,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "All Active Petit Planet Codes For Free Sea Whistles, Lucasprouts, And More",
-   "url": "https://www.gamespot.com/articles/all-active-petit-planet-codes-for-free-sea-whistles-lucasprouts-and-more/",
-   "summary": "Petit Planet is out now on PC and mobile devices, and, as mentioned in our review , it brings a wealth of cozy cuteness that'll have you absorbed for hours. However, your…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/13_3c6777.png?w=300",
-   "at": 1796406075000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Procurando um headset sem fio? Logitech G321 com mais de 20 horas de bateria cai de preço na Amazon",
    "url": "https://www.hardware.com.br/artigos/logitech-g321-cai-de-preco-na-amazon/",
    "summary": "Com tecnologia LIGHTSPEED, conexão Bluetooth e bateria de mais de 20 horas, o Logitech G321 é uma opção interessante para jogadores de PC e consoles",
@@ -409,15 +603,6 @@
    "img": "https://sm.ign.com/ign_br/screenshot/default/1-20261204-141626-0000_gnp4.jpg",
    "at": 1796405084000,
    "source": "IGN Brasil"
-  },
-  {
-   "title": "Mashle: Magic and Muscles Volumes 1-9 Manga Review",
-   "url": "https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081",
-   "summary": "Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile…",
-   "img": "",
-   "at": 1796403600000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
@@ -490,15 +675,6 @@
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/firebat-s5c-ryzen-5-7525u-chip-steam-deck-van-gogh-notebook-china-640x400.jpg",
    "at": 1796401100000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
-   "summary": "Manga went on hiatus in 2025 for Okaue to focus on son's college exams, her injured hand's rehabilitation",
-   "img": "",
-   "at": 1796400900000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Para jogar e maratonar filmes e séries! Smart TV AOC 32” com Roku despenca de preço no Mercado Livre",
@@ -581,15 +757,6 @@
    "source": "Adrenaline"
   },
   {
-   "title": "This Week in Games - Generating Problems",
-   "url": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351",
-   "summary": "Generative AI may be ruining everything for everyone, but at least we know why American Kirby is so angry.",
-   "img": "",
-   "at": 1796396400000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "GTA 6 afeta mercado de unidades recondicionadas do PS5",
    "url": "https://www.adrenaline.com.br/games/gta-6-afeta-mercado-de-unidades-recondicionadas-do-ps5/",
    "summary": "O jogo aumentou tanto a demanda pelo PS5 que até unidades usadas estão sendo vendidas em pré-venda",
@@ -604,15 +771,6 @@
    "img": "https://images.nintendolife.com/27a3a61d25a0d/large.jpg",
    "at": 1796395500000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Panzer Dragoon II Zwei: Remake Game Launches January 21",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419",
-   "summary": "Remake will be available for PS5, Switch 2, Xbox Series X|S, PC",
-   "img": "",
-   "at": 1796393700000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Dressmaker review",
@@ -645,15 +803,6 @@
    "img": "https://images.nintendolife.com/86c8d41ac9461/large.jpg",
    "at": 1796392800000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Interview: All That's New with Muramasa: Revenant Blades",
-   "url": "https://www.animenewsnetwork.com/interview/2026-12-04/all-that-new-with-muramasa-revenant-blades/.244205",
-   "summary": "Director Wataru Nakanishi and Producer Makoto Shioda talk about all that's new with the updated HD remaster of Vanillaware's Muramasa: The Demon Blade .",
-   "img": "",
-   "at": 1796392800000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Kusunoki’s Flunking – Romance sobre colegas tentando serem populares ganha visual e Data",
@@ -779,15 +928,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "He Does a Body Good Anime's Video Reveals Theme Song, December 11 Debut",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/he-does-a-body-good-anime-video-reveals-theme-song-december-11-debut/.244468",
-   "summary": "OceanVeil to also begin streaming anime on December 11",
-   "img": "",
-   "at": 1796390100000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
    "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
    "summary": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever…",
@@ -852,15 +992,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "Booty Royale: Never Go Down Without a Fight! Anime Reveals Theme Song Artist, January 3 Debut",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/booty-royale-never-go-down-without-a-fight-anime-reveals-theme-song-artist-january-3-debut/.244470",
-   "summary": "Hitomi Sano performs theme song; anime gets uncensored version on AnimeFesta",
-   "img": "",
-   "at": 1796386500000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
    "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
    "summary": "The campaign against loot boxes is gathering momentum, it seems. The UK government has just announced the results of independent research into loot boxes - paid-for packs or…",
@@ -885,47 +1016,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Um Oscar e uma carreira ressuscitada: ator completa 58 anos e retorna à saga que o tornou uma estrela global",
-   "url": "https://br.ign.com/brendan-fraser/158199/um-oscar-e-uma-carreira-ressuscitada-ator-completa-58-anos-e-retorna-a-saga-que-o-tornou-uma-estrela",
-   "summary": "Brendan Fraser está de volta para interpretar Rick O'Connell quase três décadas depois do primeiro filme Ator ficou inconsciente com uma corda no pescoço durante as filmagens de…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/blob_v7by.jpg",
-   "at": 1796385625000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Netflix confirma lançamento da 4ª, 5ª e 6ª parte de JoJo's Bizarre Adventure: Steel Ball Run",
-   "url": "https://br.ign.com/jojos-bizarre-adventure/158222/netflix-confirma-lancamento-da-4a-5a-e-6a-parte-de-jojos-bizarre-adventure-steel-ball-run",
-   "summary": "Novos episódios estreiam em julho de 2027 A Warner Bros. Japan revelou a data de retorno de JoJo's Bizarre Adventure: Steel Ball Run para 25 de junho de 2027. \"Exige uma…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/upld-fmt-20190916163607216-1-1024x534_1dxp.jpg",
-   "at": 1796385213000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Ghost Mikawa, Takami Nobi's Sotsugyō Album no Kanojo-tachi Manga Gets TV Anime",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/ghost-mikawa-takami-nobi-sotsugyo-album-no-kanojo-tachi-manga-gets-tv-anime/.244478",
-   "summary": "Romantic comedy manga launched in February 2025",
-   "img": "",
-   "at": 1796385061000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Larian Studios divulga novos detalhes sobre Divinity e promete que o jogo será ainda mais grandioso e interativo do que Baldur’s Gate 3",
-   "url": "https://br.ign.com/divinity/158221/larian-studios-divulga-novos-detalhes-sobre-divinity-e-promete-que-o-jogo-sera-ainda-mais-grandioso",
-   "summary": "“Nunca fizemos algo assim antes”",
-   "img": "https://sm.ign.com/ign_br/news/l/larian-stu/larian-studios-share-new-divinity-details-with-promises-that_wyw9.jpg",
-   "at": 1796384956000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
-   "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
-   "summary": "Could it appear at The Game Awards? It's been such an exceptionally busy year, it's easy to forget that Resident Evil Requiem hit shelves back in February. Yet as we gradually…",
-   "img": "https://images.nintendolife.com/fea471aac64cc/large.jpg",
-   "at": 1796384700000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Anime de Tsugumi Project ganha trailer, revelando equipe de produção, data de lançamento, e muito mais",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/anime-tsugumi-project-estreia-7-janeiro-2027-trailer-elenco-equipe-producao",
    "summary": "Yasuhiro Irie (Fullmetal Alchemist: Brotherhood) irá dirigir a série de ação pós-apocalítica que estreia dia 7 de janeiro",
@@ -935,32 +1025,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Gacha Girls Corps TV Anime Reveals Opening Theme, January 7 Debut in Video",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/gacha-girls-corps-tv-anime-reveals-opening-theme-january-7-debut-in-video/.244476",
-   "summary": "Ine, KAF perform opening theme",
-   "img": "",
-   "at": 1796382871000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'",
-   "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
-   "summary": "Mecha exciting. Well, we thought this might happen at some point. AdHoc Studio has announced that the beloved superhero drama Dispatch is getting a 'Season 2' follow-up. The team…",
-   "img": "https://images.nintendolife.com/f8fc840ee2e58/large.jpg",
-   "at": 1796382000000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World TV Anime Reveals January 4 Debut in Video",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-04/the-diary-of-a-middle-aged-sage-carefree-life-in-another-world-tv-anime-reveals-january-4-debut-in-/.244474",
-   "summary": "More cast, theme song artists also revealed",
-   "img": "",
-   "at": 1796381673000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "JBC anuncia O Caso de Charles Dexter Ward, mangá da coleção H. P. Lovecraft",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/o-caso-de-charles-dexter-ward-hp-lovecraft-manga-jbc-anuncio",
    "summary": "Obra começou a ser publicada no Japão este ano.",
@@ -968,30 +1032,6 @@
    "at": 1796380980000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
-   "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-   "summary": "Larian CEO Swen Vincke has given us some tantalising new information about the Baldur's Gate 3 studio's next game, Divinity. In a new mini-documentary first shown during the PC…",
-   "img": "https://assetsio.gnwcdn.com/Divinity-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796379560000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "New Octopath Traveler 0 Update Adds New Residents & More, Here Are The Full Patch Notes",
-   "url": "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
-   "summary": "What is this? A crossover episode? After drip-feeding us information on it for the last couple of weeks, Square Enix has today released its latest update for Octopath Traveler 0…",
-   "img": "https://images.nintendolife.com/6fba00070dfef/large.jpg",
-   "at": 1796379300000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
-   "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-   "summary": "Dispatch Season 2 has officially been announced. Developer AdHoc confirmed the news last night at the end of a Dispatch anniversary musical concert in Hollywood, Los Angeles.…",
-   "img": "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1796379240000,
-   "source": "Eurogamer"
   },
   {
    "title": "Fate/EXTRA Record ganha novo trailer e tem demo anunciada",
@@ -1019,46 +1059,6 @@
    "at": 1796369220000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out",
-   "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out",
-   "summary": "Have you been able to secure the Special Edition yet? Metroid Ravenous for the Switch 2 is almost here, and in the US this week, Nintendo surprised fans with a restock of the…",
-   "img": "https://images.nintendolife.com/952145c5a1871/large.jpg",
-   "at": 1796365500000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice",
-   "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice",
-   "summary": "Update: Zelda makes it to the next round. The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice award, which takes place across three…",
-   "img": "https://images.nintendolife.com/420c259f28222/large.jpg",
-   "at": 1796355000000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Jogos da Ubisoft em oferta na Nuuvem; até 90% de desconto (+cupom)",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90-de-desconto-cupom/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/01/Game-Pass-recebe-Assassins-Creed-Valhalla-e-Resident-Evil-2-em-janeiro-640x400.jpg",
-   "at": 1796353628000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Nintendo Store Adds New Zelda: Ocarina Of Time Switch 2 Reward (North America)",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america",
-   "summary": "Fancy a holiday ornament? The holiday season has arrived, and if you're planning on decorating a tree or anything else, the online Nintendo Store in the US and Canada is now…",
-   "img": "https://images.nintendolife.com/cc79d175bbd1d/large.jpg",
-   "at": 1796352900000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Aplicativo gratuito permite jogar games da Steam, Epic Games e Xbox pelo celular ou TV",
-   "url": "https://www.adrenaline.com.br/games/aplicativo-gratuito-permite-jogar-games-da-steam-epic-games-e-xbox-pelo-celular-ou-tv/",
-   "summary": "Backbone lança app PC Remote Play para transmitir jogos do PC a celulares e TVs, gratuito e com suporte a Roku, Apple TV, Android e iOS!",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/aplicativo-gratuito-permite-jogar-games-da-steam-epic-games-e-xbox-pelo-celular-ou-tv-cover-640x400.jpg",
-   "at": 1796350450000,
-   "source": "Adrenaline"
   },
   {
    "title": "Pokémon se une à aclamada diretora de animes Naoko Yamada em um videoclipe especial",
@@ -1167,6 +1167,96 @@
    "at": 1796308620000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "The Sorcery Emperor’s Aide ganhará mangá",
+   "url": "https://animenew.com.br/the-sorcery-emperors-aide-manga/",
+   "summary": "A light novel The Sorcery Emperor’s Aide Breaks the Second Catastrophe (Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku), escrita por Sty, receberá uma adaptação em mangá…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/The-Sorcery-Emperors-Aide-ganhara-manga.webp",
+   "at": 1796169515000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Killer Shark in Another World ganhará anime",
+   "url": "https://animenew.com.br/killer-shark-in-another-world-anime/",
+   "summary": "O mangá Killer Shark in Another World, de kuboken (Isekai Kuimetsu no Same), terá uma adaptação em anime para televisão. O anúncio aconteceu através da Kadokawa nesta…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Killer-Shark-in-Another-World-ganhara-anime.webp",
+   "at": 1795741339000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "As a Reincarnated Aristocrat revela novos dubladores na 3ª temporada",
+   "url": "https://animenew.com.br/as-a-reincarnated-aristocrat-temporada-3-elenco/",
+   "summary": "O anime As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill (Tensei Kizoku Kantei Sukiru de Nariagaru) divulgou três novos integrantes do elenco da terceira temporada. O…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/As-a-Reincarnated-Aristocrat-revela-novos-dubladores-na-3a-temporada.webp",
+   "at": 1795480641000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Aria the Scarlet Ammo anuncia novo anime para abril de 2027",
+   "url": "https://animenew.com.br/hidan-no-aria-corto-anime-abril-2027/",
+   "summary": "O anime Aria the Scarlet Ammo ganhará um novo projeto em formato curto para celebrar os 15 anos da adaptação original. Sendo assim, Intitulado Hidan no Aria Corto, a produção…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Aria-the-Scarlet-Ammo-anuncia-novo-anime-para-abril-de-2027.webp",
+   "at": 1795480285000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Bride of the Barrier Master estreia em janeiro com especial de 1 hora",
+   "url": "https://animenew.com.br/bride-of-the-barrier-master-anime-estreia/",
+   "summary": "O anime Bride of the Barrier Master (Kekkaishi no Ichirinka) revelou um novo trailer, visual inédito, integrantes do elenco e sua data de estreia. A série chegará à televisão…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Bride-of-the-Barrier-Master-estreia-em-janeiro-com-especial-de-1-hora.webp",
+   "at": 1795398038000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "SHIBOYUGI: Playing Death Games terá sequência",
+   "url": "https://animenew.com.br/shiboyugi-anime-sequencia-anunciada/",
+   "summary": "O anime SHIBOYUGI: Playing Death Games to Put Food on the Table confirmou a produção de uma sequência. O anúncio aconteceu através da Kadokawa em 21 de novembro, acompanhado de…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/SHIBOYUGI-Playing-Death-Games-tera-sequencia.webp",
+   "at": 1795397517000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Classroom of the Elite revela título e visual da 5ª temporada",
+   "url": "https://animenew.com.br/classroom-of-the-elite-5-temporada-2027/",
+   "summary": "A quinta temporada do anime Classroom of the Elite ganhou título oficial, novo visual promocional e previsão de estreia para 2027. A continuação adaptará a primeira metade do…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Classroom-of-the-Elite-revela-titulo-e-visual-da-5a-temporada.webp",
+   "at": 1795387129000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Anime de Pen to Wappa ganha data para janeiro de 2027",
+   "url": "https://animenew.com.br/pen-to-wappa-anime-estreia-janeiro-2027/",
+   "summary": "O anime A Pen, Handcuffs, and a Common-Law Marriage (Pen to Wappa to Jijitsu Kon) divulgou um novo trailer, músicas-tema, integrantes do elenco e confirmou sua estreia para 9 de…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Anime-de-Pen-to-Wappa-ganha-data-para-janeiro-de-2027.webp",
+   "at": 1795386719000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Jimoto no Ijimekko-tachi ganha anime na temporada de 2027",
+   "url": "https://animenew.com.br/jimoto-no-ijimekko-tachi-anime-2027/",
+   "summary": "O mangá Jimoto no Ijimekko-tachi ni Shikaeshi Shiyō to Shitara (When I Tried to Get Payback Against My Hometown Bullies, Another Battle Began), de Kengo Matsumoto, ganhará uma…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/Jimoto-no-Ijimekko-tachi-ganha-anime-na-temporada-de-2027.webp",
+   "at": 1795386221000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "I Lost My Adventurer’s License estreia dia 7 de janeiro",
+   "url": "https://animenew.com.br/i-lost-my-adventurers-license-estreia-janeiro-2027/",
+   "summary": "O anime I Lost My Adventurer’s License (Bōkensha License o Hakudatsusareta Ossan Dakedo) divulgou seu primeiro vídeo promocional completo, revelando novos integrantes da equipe de…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/11/I-Lost-My-Adventurers-License-estreia-dia-7-de-janeiro.webp",
+   "at": 1795385871000,
+   "cat": "geek",
+   "source": "AnimeNew"
   }
  ]
 }
