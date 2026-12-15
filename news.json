@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797257234198,
+ "atualizadoEm": 1797336029095,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -63,8 +63,8 @@
   },
   {
    "nome": "Anime News Network",
-   "ok": false,
-   "itens": 0
+   "ok": true,
+   "itens": 15
   },
   {
    "nome": "Crunchyroll Notícias",
@@ -79,12 +79,859 @@
  ],
  "itens": [
   {
+   "title": "GTA 6 feito por IA? Executivo da Epic Games acredita que isso será possível em poucos meses",
+   "url": "https://www.hardware.com.br/games/gta-6-feito-por-ia-da-epic-games/",
+   "summary": "Executivo afirma que o avanço da inteligência artificial poderá reduzir drasticamente a necessidade de profissionais no desenvolvimento de jogos AAA",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA-6-feito-por-IA-Executivo-da-Epic-Games-acredita-que-isso-sera-possivel-em-poucos-meses.jpg",
+   "at": 1797335143000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Xbox lança novo app para PC feito em Rust que reduz em 70% o uso de memória",
+   "url": "https://www.adrenaline.com.br/games/xbox/xbox-lanca-novo-app-para-pc-feito-em-rust-que-reduz-em-70-o-uso-de-memoria/",
+   "summary": "O novo app do Xbox é resultado de experimentos que a Microsoft fez com a inteligência artificial",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Xbox-App-Rust-Microsoft-640x400.jpg",
+   "at": 1797334523000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+   "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+   "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game…",
+   "img": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797334130000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+   "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and…",
+   "img": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797333600000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+   "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+   "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S,…",
+   "img": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797332860000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "\"Funciona como um sonho em comparação com Cities Skylines 2\": novo jogo de construção de cidades está recebendo avaliações muito positivas no Steam",
+   "url": "https://br.ign.com/citystate-metropolis/158523/funciona-como-um-sonho-em-comparacao-com-cities-skylines-2-novo-jogo-de-construcao-de-cidades-esta-r",
+   "summary": "Com mais de 85% de aprovação, game indie está surpreendendo no acesso antecipado A estreia do simulador de cidades Citystate Metropolis no Steam foi um sucesso. O jogo está…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_es46.jpg",
+   "at": 1797332444000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Dead By Daylight’s Survivors Are Getting A Zombie Apocalypse Of Their Own",
+   "url": "https://www.gamespot.com/articles/dead-by-daylight-survivors-are-getting-a-zombie-apocalypse-of-their-own/",
+   "summary": "Another Dead by Daylight crossover has been announced, but this time, the popular online survival-horror game is the one that's making a leap into a different title. Starting…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/SoS-DBD.jpg?w=300",
+   "at": 1797332400000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Danganronpa 2's Cosy 'Island Mode' Returns In Upcoming Remake",
+   "url": "https://www.nintendolife.com/news/2026/12/danganronpa-2s-cosy-island-mode-returns-in-upcoming-remake",
+   "summary": "Goodbye Boredom. Spike Chunsoft has offered up some new information on Danganronpa 2x2 ahead of its release on 14th January 2027 . The company has confirmed that the cosy Island…",
+   "img": "https://images.nintendolife.com/2410d47e171f1/large.jpg",
+   "at": 1797330600000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "GTA 6 deixou de ser o melhor jogo de todos os tempos? Jogo perdeu a nota 99 no Metacritic e caiu para segundo lugar",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158522/gta-6-deixou-de-ser-o-melhor-jogo-de-todos-os-tempos-jogo-perdeu-a-nota-99-no-metacritic-e-caiu-para",
+   "summary": "The Jimquisition deu nota 70 para o game da Rockstar e abaixou a média para 98 Segundo o Metacritic, GTA 6 foi brevemente o melhor jogo de todos os tempos, ocupando o primeiro…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_a9hd.jpg",
+   "at": 1797328828000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\"",
+   "url": "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2",
+   "summary": "Well that's good, isn't it. RedOctane Games has released a hotfix for Stage Tour following a rocky, disappointing launch. The catch, however, is that it's available on \"all…",
+   "img": "https://images.nintendolife.com/1ab3768bd5fb0/large.jpg",
+   "at": 1797327900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
+   "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+   "summary": "The Witcher 4 is very much Ciri's game, and the start of a new Ciri-led trilogy. While Geralt of Rivia - the protagonist of all other games in the series - does return, we won't…",
+   "img": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797326900000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "\"Uma das minhas primeiras experiências cinematográficas\": Christopher Nolan presta homenagem a uma das maiores obras-primas da história da ficção científica",
+   "url": "https://br.ign.com/christopher-nolan/158521/uma-das-minhas-primeiras-experiencias-cinematograficas-christopher-nolan-presta-homenagem-a-uma-das",
+   "summary": "Ele até usou o filme de inspiração para fazer A Odisseia Christopher Nolan prestou homenagem ao clássico Star Wars ao dirigir seu último sucesso.",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_mcv2.jpg",
+   "at": 1797325230000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Necromancer Isekai Anime Streams Teaser",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
+   "summary": "Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite debuts in 2027",
+   "img": "",
+   "at": 1797321735000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Capcom Gifts Onimusha: Way Of The Sword Players Free Outfit And Items",
+   "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
+   "summary": "Celebrating two million sales. Following the news last week about Onimusha: Way of the Sword slicing past two million sales worldwide, Capcom is now offering some in-game items to…",
+   "img": "https://images.nintendolife.com/43fdc056542fc/large.jpg",
+   "at": 1797309000000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Uru Okabe Teases Yajin Game Based on Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
+   "summary": "Game to continue manga's story in 2028",
+   "img": "",
+   "at": 1797303600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Três jogos clássicos de SNES chegando ao Nintendo Switch 1 & 2",
+   "url": "https://www.adrenaline.com.br/games/nintendo/tres-jogos-classicos-de-snes-chegando-ao-nintendo-switch-1-2/",
+   "summary": "Os assinantes do Nintendo Switch Online poderão acessar os três jogos diretamente do aplicativo do SNES no Switch",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/nintendo-switch-classics-snes-640x400.webp",
+   "at": 1797301804000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "PSA: You Can Now Turn Off The Border Graphic In Switch Online's SNES App",
+   "url": "https://www.nintendolife.com/news/2026/12/psa-you-can-now-turn-off-the-border-graphic-in-switch-onlines-snes-app",
+   "summary": "Here's how to do it. Last month, Nintendo released an update for the Switch Online GameCube app, allowing users to turn off the border graphic from the settings menu. Read the…",
+   "img": "https://images.nintendolife.com/3284c79ebeed8/large.jpg",
+   "at": 1797301800000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Centimillimental tem show cancelado no Brasil",
+   "url": "https://www.jbox.com.br/2026/12/14/centimillimental-tem-show-cancelado-no-brasil/",
+   "summary": "Produtora Ninshi alegou dificuldades para garantir as condições necessárias para a apresentação, prevista para maio do ano que vem.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/10/Centimillimental-destacada.jpg?ssl=1",
+   "at": 1797300900000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy ganha trailer com novos personagens e detalhes da história",
+   "url": "https://www.adrenaline.com.br/games/digimon-story-time-stranger-a-heros-eternal-legacy/",
+   "summary": "Nova aventura terá lançamento em 2027 para PC, PlayStation 5, Xbox Series X|S, Nintendo Switch e Switch 2; jogadores terão de enfrentar ZeedMillenniumon para recuperar o futuro do…",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/02/digimon-640x400.jpg",
+   "at": 1797300870000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Demon Slayer Trio Serve Your Orders as Figures in McDonald's Uniforms",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-14/demon-slayer-trio-serve-your-orders-as-figures-in-mcdonald-uniforms/.244776",
+   "summary": "Become the Hamburger Hashira",
+   "img": "",
+   "at": 1797300000000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Jogos da Capcom para PC em oferta com até 84% de desconto",
+   "url": "https://www.adrenaline.com.br/games/pc-games/resident-evil-e-outros-jogos-para-pc-em-oferta-com-ate-84-de-desconto/",
+   "summary": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/devil-may-cry-4-640x400.webp",
+   "at": 1797298982000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "The Walking Dead Franchise Orders 2-Season Anime Series",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
+   "summary": "Anime to be set in Japan during zombie pandemic, produced in Japan",
+   "img": "",
+   "at": 1797297318000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Nintendo Expands Switch Online's SNES Library With Three More Titles",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
+   "summary": "December game updates have arrived. We're halfway through December and Nintendo has this week released a new retro update for its Switch Online service, adding three more titles…",
+   "img": "https://images.nintendolife.com/403982406ba9d/large.jpg",
+   "at": 1797297300000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+   "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
+   "summary": "The game was delisted from digital stores last week. : After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the…",
+   "img": "https://images.nintendolife.com/9de88e194254e/large.jpg",
+   "at": 1797296700000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List",
+   "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779",
+   "summary": "The first volume of Gege Akutami's Jujutsu Kaisen manga ranked at #7 on The New York Times' monthly Graphic Books and Manga bestseller list released in...",
+   "img": "",
+   "at": 1797296400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
+   "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
+   "summary": "Fixes, fixes, and more fixes. Last week, Aussie developer Team Cherry released its free content update Sea of Sorrow for the outstanding Hollow Knight: Silksong . It's now rolled…",
+   "img": "https://images.nintendolife.com/dbdd8df6a9a2f/large.jpg",
+   "at": 1797293100000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S.",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775",
+   "summary": "16 manga volumes including One Piece, The Guy She Was Interested In Wasn't a Guy at All, Witch Hat Atelier, Kagurabach make list",
+   "img": "",
+   "at": 1797292800000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+   "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027/",
+   "summary": "Sucesso dos autores Kawahali e Tetsuo Ideuchi ainda terá mais informações reveladas neste sábado (19) durante a Jump Festa.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-destacada.jpg?ssl=1",
+   "at": 1797290935000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Jogos em oferta na Steam por menos de R$ 5; até 90% de desconto",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-em-oferta-na-steam-por-menos-de-r-5-ate-90-de-desconto-2/",
+   "summary": "A Steam renovou as ofertas baratinhas em sua plataforma com diversos jogos para PC com desconto por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/03/bioshock-2-remastered-640x400.webp",
+   "at": 1797289500000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Lady Gaga on Her Role as Aurelia in The Witcher 4",
+   "url": "https://www.gamespot.com/videos/lady-gaga-on-her-role-as-aurelia-in-the-witcher-4/",
+   "summary": "We got a chance to catch up with Lady Gaga who plays Aurelia in The Witcher 4 to learn more about her influence on the role, performance capture, and how she wants to help give…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/interview_witcher4_ladygaga_v2.jpg?w=300",
+   "at": 1797289200000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "K Manga Adds Downtime in the Dragon's Belly Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
+   "summary": "Series debuted in February 9",
+   "img": "",
+   "at": 1797289200000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "IA poderia recriar GTA 6 em poucos meses, afirma COO da Epic Games",
+   "url": "https://www.adrenaline.com.br/games/ia-poderia-recriar-gta-6-em-poucos-meses-afirma-coo-da-epic-games/",
+   "summary": "Segundo Daniel Vogel, um jogo com qualidade semelhante à de GTA 6 poderá ter sua criação quase totalmente automatizada",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/IA-Recriar-GTA-6-Epic-Games-640x400.jpeg",
+   "at": 1797287520000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Live-Action My Noisy Roommate Series' Teaser Reveals Theme Song",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/live-action-my-noisy-roommate-series-teaser-reveals-theme-song/.244758",
+   "summary": "ICEx perform theme song \"Night Hero\"",
+   "img": "",
+   "at": 1797287400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Our Burning Witcher 4 Questions, Answered By CD Projekt Red",
+   "url": "https://www.gamespot.com/articles/our-burning-witcher-4-questions-answered-by-cd-projekt-red/",
+   "summary": "With The Witcher 4, series' protagonist Ciri isn't the only one making a much-anticipated return home. After years spent immersed in Night City's neon-soaked sprawl, CD Projekt…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/ciri.png?w=300",
+   "at": 1797287216000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/tokyopop-manga-quest-imprint-educational-licenses-dangerous-beasts-the-great-depression-and-wwii-1-/.244784",
+   "summary": "Also: Math Adventures for Grades 5–6: The Fun Way to Learn About Fractions, Decimals, and More!",
+   "img": "",
+   "at": 1797285600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Anime de Magical Buffs: The Support Caster is Stronger Than He Realized! convoca duas novas adições ao seu elenco de voz",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/anime-magical-buffs-the-support-caster-is-stronger-than-he-realized-2-adicoes-elenco-de-voz",
+   "summary": "A adaptação da light novel de fantasia estreia dia 4 de janeiro",
+   "img": "https://a.storyblok.com/f/178900/1460x821/fce7f79280/magical_buffs_header_wim_strauss.jpg",
+   "at": 1797285000000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "2ª temporada de The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat ganha trailer, temas musicais e data de lançamento",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/anime-the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-temporada-2-estreia-13-janeiro-2027-trailer-arte",
+   "summary": "A nova temporada chega aqui na Crunchyroll a partir do dia 13 de janeiro de 2027",
+   "img": "https://a.storyblok.com/f/178900/960x540/44c2cc2692/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2.jpg",
+   "at": 1797283500000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Control Resonant não vai ser base para próximos jogos da Remedy",
+   "url": "https://www.adrenaline.com.br/games/control-resonant-nao-vai-ser-base-para-proximos-jogos-da-remedy/",
+   "summary": "A Remedy acredita que Control Resonant só funcionou porque tem uma identidade própria",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Control-Resonant-Remedy-640x400.jpg",
+   "at": 1797282904000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
+   "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+   "summary": "The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character. Geralt will still appear in The Witcher 4, and there are still…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/geraltw4.png?w=300",
+   "at": 1797282082000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Jogos de Terror para PlayStation em oferta com até 90% de desconto",
+   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-terror-para-playstation-em-oferta-com-ate-90-de-desconto-2/",
+   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/fatal-frame-II-crimson-butterfly-remake-640x400.webp",
+   "at": 1797282000000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
+   "summary": "Top 20 include Hitoner , The Journey of a Dark Elf with Fading Powers , Not Quite Love , Oh My Panda! , more",
+   "img": "",
+   "at": 1797282000000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+   "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+   "summary": "Oscar-nominated actor, noted Bayonetta enjoyer and global pop star Lady Gaga is set to portray what appears to be a central villain in The Witcher 4 . I doubt many people saw that…",
+   "img": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797281150000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "46 Years Later, Pac-Man’s World Is Getting Much Bigger",
+   "url": "https://www.gamespot.com/articles/46-years-later-pac-mans-world-is-getting-much-bigger/",
+   "summary": "I was in shock. I thought surely Pac-Man had been a long-standing staple of the Macy’s Thanksgiving Day Parade. But as Pac-Man senior director of brand development Susan Tran…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-3.21.42-PM-e1797279805990.png?w=300",
+   "at": 1797280044000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Novidade no Steam: um jogo de estratégia de verdade que ninguém esperava chega em acesso antecipado",
+   "url": "https://br.ign.com/steam/158518/novidade-no-steam-um-jogo-de-estrategia-de-verdade-que-ninguem-esperava-chega-em-acesso-antecipado",
+   "summary": "Aqui estão todos os lançamentos importantes na semana antes do Natal Depois de uma demo, game chega em early access neste finalzinho de ano junto com outros lançamentos no Steam.",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ruzq.jpg",
+   "at": 1797278439000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Giving KOTOR Remake’s Protagonist A Voice Took Trust… And A Lot Of Text Messages",
+   "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
+   "summary": "The remake of Knights of the Old Republic is adding modern touches like revised cinematics, and that means for the first time the protagonist will be a fully voiced role. The…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_0149670bba93bb0530274bcf61ced5ef11ea3cbe.1920x1080_48edbc.jpg?w=300",
+   "at": 1797278400000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
+   "summary": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
+   "img": "",
+   "at": 1797278400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "JUJUTSU KAISEN, The Vermilion Mask e mais músicas de anime chegam à Crunchyroll",
+   "url": "https://crunchyroll.com/pt-br/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-musica-videos",
+   "summary": "Confira novos clipes musicais de yutori, jo0ji e muito mais!",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/d58cbd5da5/yutori-koe-music-video.png",
+   "at": 1797278400000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Saros Actor Reacts To Backlash: “I Don’t Like The Community”",
+   "url": "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/",
+   "summary": "Actor Rahul Kohli, who played the main character Arjun in this year's Saros, has said he's questioning if he wants to keep working on games, in part because of the community. He…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Saros.png?w=300",
+   "at": 1797277257000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
+   "url": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
+   "summary": "In an age where sequels can sometimes take an entire console generation to come out, Spyro: A Realm Beyond is taking flight after a relatively brief two-year development cycle -…",
+   "img": "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797276840000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Como a PS Store moldou e molda o mercado de videogames mesmo após 20 anos",
+   "url": "https://br.ign.com/playstation-5/158520/como-a-ps-store-moldou-e-molda-o-mercado-de-videogames-mesmo-apos-20-anos",
+   "summary": "As lojas digitais se tornaram a principal forma de consumir videogames e a PlayStation tem uma das maiores do mercado",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/sie-innovationhubhmd-blogheader-1920x1080_z3ug.png",
+   "at": 1797275666000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "‘Evangelion’ ganha perfil oficial em português no Instagram",
+   "url": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram/",
+   "summary": "Páginas oficiais em inglês, espanhol e coreano também foram lançadas.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/evangelion-destacada.jpg?ssl=1",
+   "at": 1797275637000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Jogos de PC por menos de R$ 5 em oferta de fim de ano; até 95% de desconto",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-r-5-em-oferta-de-fim-de-ano-ate-95-de-desconto/",
+   "summary": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/12/metro-2033-redux-640x400.jpg",
+   "at": 1797274856000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "GTA 6: Como desbloquear as rádios secretas escaneando cartazes?",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158517/gta-6-como-desbloquear-as-radios-secretas-escaneando-cartazes",
+   "summary": "Veja a localização dos pôsteres para liberar The Vault Radio e The Sniper of La Perle Além das 22 estações acessíveis por padrão no rádio, pelo menos duas frequências escondidas…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_62mx.jpg",
+   "at": 1797274833000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "BRADIO Band Suspend Activities by End of 2027",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/bradio-band-suspend-activities-by-end-of-2027/.244764",
+   "summary": "Band performed theme songs for Yu-Gi-Oh! Go Rush!!, Death Parade , more anime",
+   "img": "",
+   "at": 1797274800000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Nintendo To Copycat Games On The eShop: GTFO",
+   "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+   "summary": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop. GameDiscoverCo's Simon Carless shared an image of…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/eshop.png?w=300",
+   "at": 1797274606000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Pragmata atrasou tanto porque o game foi odiado em seus primeiros testes",
+   "url": "https://www.adrenaline.com.br/games/pragmata-atrasou-tanto-porque-o-game-foi-odiado-em-seus-primeiros-testes/",
+   "summary": "Agora premiado, Pragmata passou por críticas pesadas em suas primeiras versões",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/pragmata-feedback-negativo-640x400.jpg",
+   "at": 1797274103000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
+   "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
+   "summary": "One of the big announcements at The Game Awards was the re-reveal of the fan-favorite Star Wars game, Knights of the Old Republic. The developers did not use generative AI to…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300",
+   "at": 1797273285000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+   "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+   "summary": "Nintendo is seemingly taking steps to block the low-effort, low-quality shovelware and copycat games that have plagued the Switch and Switch 2 eShop for years now. Read more",
+   "img": "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797273060000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Logitech G lança headset ASTRO A50 X LIGHTSPEED vermelho no Brasil por R$ 2.899",
+   "url": "https://www.adrenaline.com.br/perifericos/logitech-astro-a50x-lightspeed-vermelho-preco-lancamento/",
+   "summary": "Nova versão do headset premium mantém tecnologia PLAYSYNC para alternar entre PC e consoles, drivers de grafeno, áudio de 24 bits e conectividade HDMI 2.1 com suporte a 4K a 120 Hz",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/astro-640x360.webp",
+   "at": 1797272899000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "DualSense Edge está com 22% de desconto na Amazon e é uma opção superior ao controle tradicional do PS5",
+   "url": "https://www.hardware.com.br/hardware-indica/dualsense-edge-22-desconto-amazonopcao-superior-controle-tradicional-ps5/",
+   "summary": "Com botões traseiros personalizáveis, gatilhos ajustáveis e analógicos substituíveis, controle premium da PlayStation oferece muito mais possibilidades de personalização.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/dualsenseedge.jpg",
+   "at": 1797272295000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Man Arrested After Self-Inflicted Injury Incident at Tokyo's Comitia Convention",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/man-arrested-after-self-inflicted-injury-incident-at-tokyo-comitia-convention/.244745",
+   "summary": "Comitia reported no other individuals were injured in incident on Sunday",
+   "img": "",
+   "at": 1797272100000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "The Lord of the Rings: The Hunt for Gollum Official Teaser Trailer - Screenshots",
+   "url": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158515/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-trailer-screenshots",
+   "summary": "",
+   "img": "https://sm.ign.com/ign_br/gallery/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr_4g1t.jpg",
+   "at": 1797271863000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Trailer de O Senhor dos Anéis: A Caçada por Gollum revela primeiras imagens de Aragorn mais jovem, Gandalf e mais",
+   "url": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158514/trailer-de-o-senhor-dos-aneis-a-cacada-por-gollum-revela-primeiras-imagens-de-aragorn-mais-jovem-gan",
+   "summary": "Embora seja mais um teaser do que qualquer outra coisa, ele nos dá alguns flashes marcantes de personagens clássicos da fantasia",
+   "img": "https://sm.ign.com/ign_br/news/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-fi_5s1h.jpg",
+   "at": 1797271863000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Monster Hunter Ascendance pode trazer mais de 30 monstros novos no lançamento",
+   "url": "https://www.adrenaline.com.br/games/monster-hunter-ascendance-pode-trazer-mais-de-30-monstros-novos-no-lancamento/",
+   "summary": "Lista incluiria 10 dragões anciões para os jogadores caçarem.",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/38-ascendance-kushala-daora-640x400.jpg",
+   "at": 1797271796000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "O que estava presente nos outros jogos da série GTA, mas não está em GTA 6?",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158512/o-que-estava-presente-nos-outros-jogos-da-serie-gta-mas-nao-esta-em-gta-6",
+   "summary": "Propriedades, câmera em primeira pessoa, arsenal infinito... Embora GTA 6 tenha quebrado recordes com quase 60 milhões de unidades vendidas em três semanas, esse sucesso teve um…",
+   "img": "https://sm.ign.com/ign_br/news/h/heres-why-/heres-why-gta-6s-casinos-are-locked-and-prohibit-you-from-ga_qw7r.jpg",
+   "at": 1797271229000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Review: Stage Tour (Switch 2) - Captures Guitar Hero's Gameplay, But Not Its Soul",
+   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
+   "summary": "Fading rock star. One of my most prominent memories of the Wii was spending night after night playing Guitar Hero 3: Legends of Rock . It was my introduction to the series and…",
+   "img": "https://images.nintendolife.com/reviews/nintendo-switch-2/stage-tour/large.jpg",
+   "at": 1797271200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Smart TV 4K de 55 polegadas da LG ganha mais de R$ 750 de desconto na Amazon",
+   "url": "https://br.ign.com/descontos/158513/smart-tv-4k-de-55-polegadas-da-lg-ganha-mais-de-r-750-de-desconto-na-amazon",
+   "summary": "Modelo conta com webOS 25, HDR10 Pro e recursos para jogos",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/lg-ua75-55-capa-1280x720_15hq.jpg",
+   "at": 1797270888000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "“Sabemos onde estarão os pontos polêmicos”: Irmãos Russo afirmam que recepção de Vingadores: Doutor Destino não mudará os planos para Guerras Secretas",
+   "url": "https://br.ign.com/avengers-doomsday/158508/sabemos-onde-estarao-os-pontos-polemicos-irmaos-russo-afirmam-que-recepcao-de-vingadores-doutor-dest",
+   "summary": "“Estamos sempre abertos a ouvir a opinião do público. [...] Mas nunca tomamos decisões com base nisso\"",
+   "img": "https://sm.ign.com/ign_br/news/a/avengers-d/avengers-doomsday-reactions-wont-change-secret-wars-because_3yg6.jpg",
+   "at": 1797270747000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Hot Toys' Avengers: Doomsday Figures - Image Gallery",
+   "url": "https://br.ign.com/avengers-doomsday/158511/hot-toys-avengers-doomsday-figures-image-gallery",
+   "summary": "",
+   "img": "https://sm.ign.com/ign_br/gallery/h/hot-toys-a/hot-toys-avengers-doomsday-figures-image-gallery_bv7x.jpg",
+   "at": 1797270650000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Hot Toys Avengers: Doomsday Victor von Doom Figure",
+   "url": "https://br.ign.com/gallery/158509/hot-toys-avengers-doomsday-victor-von-doom-figure",
+   "summary": "",
+   "img": "https://sm.ign.com/ign_br/gallery/h/hot-toys-a/hot-toys-avengers-doomsday-victor-von-doom-figure_31gr.jpg",
+   "at": 1797270650000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778",
+   "summary": "Anime stars Konomi Kohara as Naoki, Junya Enoki as Shun",
+   "img": "",
+   "at": 1797269800000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Jogadores de GTA 6 já descobriram maneira de burlar física do jogo e voar pelos céus",
+   "url": "https://br.ign.com/grand-theft-auto-vi/158510/jogadores-de-gta-6-ja-descobriram-maneira-de-burlar-fisica-do-jogo-e-voar-pelos-ceus",
+   "summary": "Talvez o bug seja corrigido em breve",
+   "img": "https://sm.ign.com/ign_br/news/g/gta-6-play/gta-6-players-have-already-found-a-way-to-break-the-games-ph_ju2v.jpg",
+   "at": 1797269607000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Mass Effect Veteran Says BioWare Closure Was “Awful,” Hopes The Franchise Can Be Sold",
+   "url": "https://www.gamespot.com/articles/mass-effect-veteran-says-bioware-closure-was-awful-hopes-the-franchise-can-be-sold/",
+   "summary": "One of the biggest stories in gaming this year was the closure of iconic and esteemed RPG studio BioWare and the cancellation of the next Mass Effect. Another voice has reacted to…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/masseffect.png?w=300",
+   "at": 1797269387000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "The Lord of the Rings: The Hunt for Gollum - Official Teaser Trailer",
+   "url": "https://br.ign.com/lord-of-the-rings-the-hunt-for-gollum/158516/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-trailer",
+   "summary": "Watch the teaser trailer for The Lord of the Rings: The Hunt for Gollum, an upcoming movie starring Andy Serkis, Ian McKellen, Kate Winslet, Jamie Dornan, Leo Woodall, with Lee…",
+   "img": "https://sm.ign.com/ign_br/video/t/the-lord-o/the-lord-of-the-rings-the-hunt-for-gollum-official-teaser-tr_8xct.jpg",
+   "at": 1797269018000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "PlayStation PULSE Explore: fones sem fio da Sony estão com desconto",
+   "url": "https://www.hardware.com.br/artigos/playstation-pulse-explore-com-desconto/",
+   "summary": "Acessório da Sony oferece áudio de alta fidelidade, conexão de baixa latência e até 15 horas de autonomia com o estojo de carregamento",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/PlayStation-PULSE-Explore-fones-sem-fio-da-Sony-estao-com-desconto.jpg",
+   "at": 1797268504000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
+   "summary": "Share of respondents who read print comics at least once a week also rose from last year to 38.3%",
+   "img": "",
+   "at": 1797268500000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Jogos da Capcom em oferta no Nintendo Switch 1 & 2; até 85% de desconto",
+   "url": "https://www.adrenaline.com.br/games/nintendo/jogos-da-capcom-em-oferta-no-nintendo-switch-1-2-ate-85-de-desconto-4/",
+   "summary": "Confira a lista de jogos em oferta no Nintendo Switch e não perca a oportunidade de comprar estes jogos com desconto por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/onimusha-requiem-640x400.webp",
+   "at": 1797268260000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Nintendo Publishes New Guidelines To Crack Down On Low-Effort 'eSlop'",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop",
+   "summary": "And we welcome it. If you haven't come across a lot of so-called 'eSlop' (low-effort shovelware that often leans heavily on genAI) on the Switch eShop recently, then Nintendo's…",
+   "img": "https://images.nintendolife.com/f6ca499578e88/large.jpg",
+   "at": 1797267600000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Tired Of Game Demo Slop? Discovery Days Wants To Help You Find The Good Stuff",
+   "url": "https://www.gamespot.com/articles/tired-of-game-demo-slop-discovery-days-wants-to-help-you-find-the-good-stuff/",
+   "summary": "It's no secret that finding a good game demo is harder than ever. Steam Next Fest used to be the premier destination for getting an early look at games, but this year it devolved…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Discovery-Days.jpg?w=300",
+   "at": 1797267600000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Lady Gaga Loves The Witcher 4’s Story And Its ‘Feminine Edge’",
+   "url": "https://www.gamespot.com/articles/lady-gaga-loves-the-witcher-4s-story-and-its-feminine-edge/",
+   "summary": "When CD Projekt Red dropped a full trailer for The Witcher 4 at The Game Awards on Thursday, the biggest reveals weren't about the story, but rather the cast. The trailer was…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/lady-gaga-witcher-4.jpg?w=300",
+   "at": 1797267600000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "The Best PC Games Of 2026 According To Metacritic",
+   "url": "https://www.gamespot.com/articles/the-best-pc-games-of-2026-according-to-metacritic/",
+   "summary": "It's the end of the year, and once again, PC gaming has thrived even as users have dealt with rising component costs, a deluge of AI slop games, and console-makers reconsidering…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-PC-Games-2026-Metacritic.jpg?w=300",
+   "at": 1797267600000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Saber Vermelha ganha trailer de gameplay em Fate/EXTRA Record",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/fate-extra-record-red-saber-gameplay",
+   "summary": "O jogo vai ser lançado no próximo mês de janeiro.",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/88f4430726/fate-extra-record-red-saber-nero.jpg",
+   "at": 1797267180000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "De Naruto a jogos 3D: 9 criações impressionantes do GPT-6.3 Astra",
+   "url": "https://www.hardware.com.br/tecnologia/criacoes-gpt-6-3-astra/",
+   "summary": "De recriações de cidades inteiras a jogos em 3D, o GPT-6.3 Astra vem surpreendendo usuários nas redes sociais",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/De-Naruto-a-jogos-3D-9-criacoes-impressionantes-do-GPT-6.3-Astra.jpg",
+   "at": 1797266732000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Pesquisa interna do Xbox revela desconfianças sobre liderança atual",
+   "url": "https://www.adrenaline.com.br/games/pesquisa-interna-do-xbox-revela-desconfiancas-sobre-lideranca-atual/",
+   "summary": "Uma pesquisa recente feita entre funcionários do Xbox aponta um descontentamento crescente",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/07/Xbox-Receitas-Crescimento-Asha-Sharma-Nadella-03-640x400.jpeg",
+   "at": 1797265636000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Anjo the Mischievous Gal tem adaptação em anime confirmada",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/anjo-the-mischievous-gal-adaptacao-anime-anunciada",
+   "summary": "O mangá de Yuichi Kato conta a história de um estudante que se vê em situações complicadas com uma garota popular do colégio",
+   "img": "https://a.storyblok.com/f/178900/960x663/bef7bc4c5d/anjo-the-mischievous-gal-manga-panel.jpg",
+   "at": 1797265500000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Sci-Fi Mystery 'The Invincible' Shadow Drops On Switch Today",
+   "url": "https://www.nintendolife.com/news/2026/12/sci-fi-mystery-the-invincible-shadow-drops-on-switch-today",
+   "summary": "Invincible think. Just when we thought the December announcements were done for the year, Starward Industries has popped up and announced that its 2023 sci-fi mystery The…",
+   "img": "https://images.nintendolife.com/8be445c64fdf3/large.jpg",
+   "at": 1797264900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Star Wars: Knights of the Old Republic — Jennifer Hale volta a dar voz a Bastila Shan no próximo remake",
+   "url": "https://news.xbox.com/pt-br/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-volta-a-dar-voz-a-bastila-shan-no-proximo-remake/",
+   "summary": "The post Star Wars: Knights of the Old Republic — Jennifer Hale volta a dar voz a Bastila Shan no próximo remake appeared first on Xbox Wire em Português .",
+   "img": "",
+   "at": 1797264553000,
+   "source": "Xbox Wire Brasil"
+  },
+  {
+   "title": "LEGO Pokémon Eevee articulável com 39% de desconto: para quem cresceu amando Pokémon",
+   "url": "https://www.hardware.com.br/hardware-indica/lego-pokemon-eevee-articulavel-com-39-de-desconto-para-quem-cresceu-amando-pokemon/",
+   "summary": "LEGO Pokémon Eevee com 39% de desconto. Peça colecionável de 587 peças cheia de detalhes para fãs da franquia.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/eevelego.jpg",
+   "at": 1797264045000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "RESULTADO: Melhores aberturas da temporada de outubro de 2026 de acordo com os fãs brasileiros",
+   "url": "https://crunchyroll.com/pt-br/news/quizzes/2026/12/14/resultado-aberturas-outubro-2026",
+   "summary": "Será que a sua abertura favorita entrou no Top 5?",
+   "img": "https://a.storyblok.com/f/178900/960x540/a1cecdc4a9/the-apothecary-diaries-season-3-episode-9.png",
+   "at": 1797264000000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Resident Evil Veronica ganha novo trailer focado em sua história",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/resident-evil-veronica-game-awards-trailer",
+   "summary": "O remake do jogo de Dreamcast estreia no 4º trimestre de 2027",
+   "img": "https://a.storyblok.com/f/178900/960x537/b93a371e96/re-veronica.jpg",
+   "at": 1797261000000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "7 jogos independentes de 2026 que encantaram a equipe PlayStation",
+   "url": "https://blog.br.playstation.com/2026/12/14/7-jogos-independentes-de-2026-que-encantaram-a-equipe-playstation/",
+   "summary": "De histórias inesquecíveis e mundos únicos a novas experiências de gameplay e surpresas inesperadas, esta seleção de jogos indies que se destacaram mostra a incrível criatividade…",
+   "img": "",
+   "at": 1797260561000,
+   "source": "PlayStation Blog BR"
+  },
+  {
+   "title": "Video: Here's How Yooka-Laylee And The Impossible Lair Performs On Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/video-heres-how-yooka-laylee-and-the-impossible-lair-performs-on-switch-2",
+   "summary": "A definitive upgrade in every way. Playtonic Games recently dropped a bombshell to reveal that it is updating Yooka-Laylee and the Impossible Lair for the Switch 2 in the form of…",
+   "img": "https://images.nintendolife.com/8e6590a37fc37/large.jpg",
+   "at": 1797260400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+   "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+   "summary": "We're finally going to see some gameplay for Larian's next title, Divinity… in April 2027. In a press release shared by the studio today - promoting the first of Divinity’s…",
+   "img": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797259620000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Logitech G PRO X TKL: o teclado gamer sem fio criado por profissionais, agora com 32% de desconto por R$ 735,91!",
+   "url": "https://www.hardware.com.br/hardware-indica/logitech-g-pro-x-tkl-o-teclado-gamer-sem-fio-que-os-pros-amam-agora-com-38-de-desconto-por-r-73591/",
+   "summary": "Melhore seu setup com o G PRO X TKL, o teclado que os pros adoram. Aproveite a oferta por menos de R$ 1.075",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2025/10/4-5-1384x779.jpg",
+   "at": 1797258625000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
+   "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
+   "summary": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players…",
+   "img": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797258370000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Books Bought – Comédia sobre delinquente trabalhando em biblioteca ganha 1º trailer, Staff e Data",
+   "url": "https://www.intoxianime.com/2026/12/books-bought-comedia-sobre-delinquente-trabalhando-em-biblioteca-ganha-1o-trailer-staff-e-data/",
+   "summary": "... O post Books Bought – Comédia sobre delinquente trabalhando em biblioteca ganha 1º trailer, Staff e Data apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797257422000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "[Rumor]Firefly Wedding – Anime pode ter anuncio de 2º temporada",
+   "url": "https://www.intoxianime.com/2026/12/rumorfirefly-wedding-anime-pode-ter-anuncio-de-2o-temporada/",
+   "summary": "... O post [Rumor]Firefly Wedding – Anime pode ter anuncio de 2º temporada apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797257420000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Ultimate Exorcist – Mangá de Ação sobre Exorcista com medo de Demônios tem anuncio de anime",
+   "url": "https://www.intoxianime.com/2026/12/ultimate-exorcist-manga-de-acao-sobre-exorcista-com-medo-de-demonios-tem-anuncio-de-anime/",
+   "summary": "... O post Ultimate Exorcist – Mangá de Ação sobre Exorcista com medo de Demônios tem anuncio de anime apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797257419000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "The World’s Finest Assassin – 2º temporada ganha trailer com OP e ED e Data",
+   "url": "https://www.intoxianime.com/2026/12/the-worlds-finest-assassin-2o-temporada-ganha-trailer-com-op-e-ed-e-data/",
+   "summary": "... O post The World’s Finest Assassin – 2º temporada ganha trailer com OP e ED e Data apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797257417000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "A Fine Day – Romance sobre garoto que não pode jogar futebol ganha trailer",
+   "url": "https://www.intoxianime.com/2026/12/a-fine-day-romance-sobre-garoto-que-nao-pode-jogar-futebol-ganha-trailer/",
+   "summary": "... O post A Fine Day – Romance sobre garoto que não pode jogar futebol ganha trailer apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797257415000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Autor de Orb comenta sobre como Serializações pode limitar potencial dos Criadores",
+   "url": "https://www.intoxianime.com/2026/12/autor-de-orb-comenta-sobre-como-serializacoes-pode-limitar-potencial-dos-criadores/",
+   "summary": "... O post Autor de Orb comenta sobre como Serializações pode limitar potencial dos Criadores apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797257413000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
    "title": "Reúna seu esquadrão – o modo Firefight volta a Halo: Campaign Evolved em 15 de dezembro",
    "url": "https://news.xbox.com/pt-br/2026/12/14/reuna-seu-emodo-firefight-volta-a-halo-campaign-evolved/",
    "summary": "The post Reúna seu esquadrão – o modo Firefight volta a Halo: Campaign Evolved em 15 de dezembro appeared first on Xbox Wire em Português .",
    "img": "",
    "at": 1797257126000,
    "source": "Xbox Wire Brasil"
+  },
+  {
+   "title": "Language-Learning Dungeon Crawler 'Shujinkou' Gets A Switch Demo Today",
+   "url": "https://www.nintendolife.com/news/2026/12/language-learning-dungeon-crawler-shujinkou-gets-a-switch-demo-today",
+   "summary": "\"a substantial introduction\". Rice Games' Shujinkou is getting a free demo on the Nintendo eShop later today. This dungeon-crawling JRPG, which helps you learn Japanese via…",
+   "img": "https://images.nintendolife.com/72bda16aacd20/large.jpg",
+   "at": 1797256860000,
+   "source": "Nintendo Life"
   },
   {
    "title": "Mini Review: Hollow Knight: Silksong - Sea Of Sorrow (Switch 2) - DLC Worth Plundering",
@@ -95,6 +942,14 @@
    "source": "Nintendo Life"
   },
   {
+   "title": "Conquista de GTA 6 rendeu diversos banimentos acidentais no Xbox",
+   "url": "https://www.adrenaline.com.br/games/conquista-de-gta-6-rendeu-diversos-banimentos-acidentais-no-xbox/",
+   "summary": "Quem passou do segundo capítulo de GTA 6 no Xbox pode ter sido suspenso acidentalmente",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/GTA-6-Conquista-Banimento-640x400.jpeg",
+   "at": 1797256469000,
+   "source": "Adrenaline"
+  },
+  {
    "title": "GTA 6 mostrou que os jogos single-player ainda têm muito futuro",
    "url": "https://www.hardware.com.br/artigos/gta-6-jogos-single-player-muito-futuro/",
    "summary": "Mesmo em uma indústria cada vez mais interessada em jogos como serviço, GTA 6 demonstra que o público continua disposto a investir em grandes experiências para um jogador",
@@ -103,36 +958,12 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "All Squib Jig Locations For Retrieve Squib Jigs In Hollow Knight Silksong Sea Of Sorrow",
-   "url": "https://www.gamespot.com/articles/hollow-knight-silksong-sea-of-sorrow-squib-jig-locations/",
-   "summary": "Pharloom Bay’s Wish board promises some delightful bounties in return for scouring the settlement, alongside its nearby islets, for various resources. Completing Retrieve Squib…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/hollow-knight-silksong-sea-of-sorrow-squib-jigs-locations.jpg?w=300",
-   "at": 1797255738000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "All Groll Egg Locations For Egg Gathering In Hollow Knight Silksong Sea Of Sorrow",
-   "url": "https://www.gamespot.com/articles/hollow-knight-silksong-sea-of-sorrow-groll-egg-locations/",
-   "summary": "So, you’ve made your way to Pharloom Bay and you’ve checked out the Wish board. One of Hollow Knight Silksong Sea of Sorrow’s first tasks has you track down six Groll Eggs in…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/hollow-knight-silksong-sea-of-sorrow-groll-egg-locations.jpg?w=300",
-   "at": 1797255718000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Promoção traz Nintendo Switch OLED + Super Mario Bros. Wonder e 3 meses de assinatura por menos de R$1.760",
    "url": "https://www.hardware.com.br/hardware-indica/promocao-traz-nintendo-switch-oled-super-mario-bros-wonder-e-3-meses-de-assinatura-por-menos-de-r1-885/",
    "summary": "Bundle Nintendo Switch OLED + Super Mario Bros. Wonder + 3 meses de online por R$ 1.804 a vista",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/10/promocao-switch.jpg",
    "at": 1797255055000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Um dos animes mais surpreendentes de 2026 confirma data de retorno para 2027 em janeiro",
-   "url": "https://br.ign.com/anime/158488/um-dos-animes-mais-surpreendentes-de-2026-confirma-data-de-retorno-para-2027-em-janeiro",
-   "summary": "Though I Am an Inept Villainess retorna para a 2ª parte da 1ª temporada A 2ª parte de Though I Am an Inept Villainess finalmente ganhou uma data exata de retorno , agora marcado…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261214-101910-0000_3usr.jpg",
-   "at": 1797254864000,
-   "source": "IGN Brasil"
   },
   {
    "title": "OLED e 240Hz: monitor gamer LG UltraGear está mais barato na Amazon",
@@ -151,22 +982,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Play It Now: This Mouse-Based Switch 2 Party Game Is Great For The Holidays",
-   "url": "https://www.gamespot.com/articles/play-it-now-this-mouse-based-switch-2-party-game-is-great-for-the-holidays/",
-   "summary": "As a largely iterative console, the Switch 2 isn't all that different from its predecessor--the ability to use its Joy-Con controllers like a computer mouse is one of its few…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/IMG_5925.jpg?w=300",
-   "at": 1797253200000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "One Piece: mangá recomendado por Eiichiro Oda finalmente ganhará adaptação em anime",
-   "url": "https://br.ign.com/one-piece-2/158487/one-piece-manga-recomendado-por-eiichiro-oda-finalmente-ganhara-adaptacao-em-anime",
-   "summary": "Adaptação não ganhou janela de lançamento Recomendado por Eiichiro Oda , Ultimate Exorcist Kiyoshi, de Shoichi Usui, finalmente ganhará uma adaptação em anime. A produção foi…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261214-094805-0000_wae8.jpg",
-   "at": 1797252835000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "2ª temporada de YAIBA: Samurai Legend ganha trailer principal",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/14/yaiba-samurai-legend-temporada-2-anime-trailer",
    "summary": "O anime retorna no próximo ano",
@@ -174,14 +989,6 @@
    "at": 1797252300000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Escape from Tarkov está fora do ar por tempo indeterminado",
-   "url": "https://www.adrenaline.com.br/games/escape-from-tarkov-esta-fora-do-ar-por-tempo-indeterminado/",
-   "summary": "Uma manutenção de rotina dos servidores de Escape from Tarkov gerou problemas inesperados para o game",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Escape-Tarkov-Fora-Ar-640x400.jpg",
-   "at": 1797250781000,
-   "source": "Adrenaline"
   },
   {
    "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
@@ -192,116 +999,12 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Jogos da Ubisoft em oferta na Nuuvem com até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-com-ate-90-de-desconto-2/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2023/06/assassins-creed-valhalla-640x400.jpg",
-   "at": 1797250140000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Xbox suspende jogadores de GTA 6 simplesmente por desbloquearem uma conquista",
    "url": "https://www.hardware.com.br/games/xbox-suspende-jogadores-de-gta-6/",
    "summary": "Microsoft reconheceu falha em seu sistema de moderação e começou a reverter as punições aplicadas indevidamente",
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Xbox-suspende-jogadores-de-GTA-6-simplesmente-por-desbloquearem-uma-conquista.jpg",
    "at": 1797249119000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-   "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-   "summary": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially…",
-   "img": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797248330000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "GTA 6 perde média de 99 no Metacritic por causa de um único review",
-   "url": "https://www.adrenaline.com.br/games/gta-6-perde-media-de-99-no-metacritic-por-causa-de-um-unico-review/",
-   "summary": "Uma nota 70 fez com que GTA 6 deixasse de ocupar o mesmo posto no agregador que The Legend of Zelda: Ocarina of Time",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/GTA-6-Media-99-Metacritic-640x400.jpeg",
-   "at": 1797247995000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "How To Rescue Boatbug In Hollow Knight Silksong Sea Of Sorrow",
-   "url": "https://www.gamespot.com/articles/hollow-knight-silksong-sea-of-sorrow-boatbug-brig-key/",
-   "summary": "So, you’ve finally put a stop to the Bluebloods’ shenanigans in Sea of Sorrow, bringing an end to the Hollow Knight Silksong DLC’s main storyline. Peace has returned to Pharloom…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/hollow-knight-silksong-boatbug-rescue-.jpg?w=300",
-   "at": 1797244148000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-   "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-   "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more",
-   "img": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797243200000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Hollow Knight Silksong Fishing Guide – How To Get The Linecaster, All Fish Locations, And More",
-   "url": "https://www.gamespot.com/articles/hollow-knight-silksong-fishing-all-fish-lures-rewards/",
-   "summary": "Everyone loves a good fishing minigame, and Team Cherry has finally brought the feature to Hollow Knight Silksong . In Sea of Sorrow, you’ll be able to take your trusty Linecaster…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/hollow-knight-silksong-fishing.jpg?w=300",
-   "at": 1797243194000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-   "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-   "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked…",
-   "img": "https://assetsio.gnwcdn.com/Game-Pass-Kotor.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797243110000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Ter recebido 5.467 jogos em novembro não é o principal problema para o Steam no momento; há algo muito pior",
-   "url": "https://br.ign.com/steam/158313/ter-recebido-5467-jogos-em-novembro-nao-e-o-principal-problema-para-o-steam-no-momento-ha-algo-muito",
-   "summary": "Avalanche de games prejudica jogadores, desenvolvedores e a própria plataforma Jogos com \"IA de baixa qualidade\" não estão roubando tantos jogadores quanto se pensava…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_dmzj.jpg",
-   "at": 1797242600000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "UK Charts: Stage Tour Brings The Rhythm Genre Back Into The Top Ten",
-   "url": "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten",
-   "summary": "Encore! The latest UK charts data is in, and surprise surprise, the top 3 remain unchanged once again. Grand Theft Auto VI continues to sell despite being a code in a box, but…",
-   "img": "https://images.nintendolife.com/8641f3050948d/large.jpg",
-   "at": 1797241500000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-   "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
-   "summary": "Halo: Campaign Evolved is getting a massive update tomorrow, 15th December, on Xbox, PlayStation, and PC. The game - which will seemingly be the final Halo title developed by Halo…",
-   "img": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797241390000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
-   "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
-   "summary": "Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable. Developer Battlestate Games announced a…",
-   "img": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797239740000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Quase virou realidade: o GTA que nunca chegamos a jogar nos levaria ao Japão com katanas e derrapagens no estilo GTA 3",
-   "url": "https://br.ign.com/grand-theft-auto-1/158312/quase-virou-realidade-o-gta-que-nunca-chegamos-a-jogar-nos-levaria-ao-japao-com-katanas-e-derrapagen",
-   "summary": "GTA: Tokyo foi o mais perto que tivemos da franquia sair dos EUA novamente Leslie Benzies, diretor da Rockstar North, se interessou pessoalmente pelo projeto após o lançamento de…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/blob_x9de.jpg",
-   "at": 1797239000000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Promoção liberada com até 95% de desconto; jogos de PC em oferta neste fim de ano",
-   "url": "https://www.adrenaline.com.br/games/pc-games/promocao-de-fim-de-ano-liberada-com-ate-95-de-desconto-jogos-de-pc-em-oferta/",
-   "summary": "Os interessados podem aproveitar as ofertas da GOG por tempo limitado, até que novos jogos entrem em promoção",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/cyberpunk-2077-1-640x400.webp",
-   "at": 1797218159000,
-   "source": "Adrenaline"
   },
   {
    "title": "2ª temporada do anime The Cat and the Dragon revela data de estreia e novos integrantes do elenco em novo trailer",
@@ -331,158 +1034,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
-   "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-   "summary": "Update: \"First look\" scheduled for April. : Following rumours and stories, we've now got an official confirmation that The Simpsons Hit & Run will be getting a remaster in summer…",
-   "img": "https://images.nintendolife.com/fad55eac23613/large.jpg",
-   "at": 1797202800000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Nova extensão para navegador resgata os jogos grátis da Epic, Steam e GOG para você",
-   "url": "https://www.adrenaline.com.br/games/pc-games/nova-extensao-para-navegador-resgata-os-jogos-gratis-da-epic-steam-e-gog-para-voce/",
-   "summary": "Free Game Claimer vai lhe ajudar a se manter atualizado dos jogos grátis bem a tempo das férias de fim de ano",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/extensao-resgate-jogos-gratis-navegador-640x400.jpg",
-   "at": 1797187091000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Jogos de RPG para PlayStation em oferta com até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-rpg-para-playstation-em-oferta-com-ate-90-de-desconto-2/",
-   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/03/Final-Fantasy-XVI-pode-chegar-a-outras-plataformas-alem-do-PC-640x400.jpg",
-   "at": 1797185700000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "SEGA convida jogadores a votarem em jogos clássicos para o SEGA Universe 2027",
-   "url": "https://www.adrenaline.com.br/games/sega-convida-jogadores-a-votarem-em-jogos-classicos-para-o-sega-universe-2027/",
-   "summary": "Fãs da SEGA podem votar em até três jogos por dia, e serão escolhidos os 10 mais populares",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/sega-universe-2027-votacao-640x400.jpg",
-   "at": 1797185158000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "GTA VI já foi zerado no PC por jogadores usando ports não oficiais",
-   "url": "https://www.hardware.com.br/games/gta-vi-pc-nao-oficial-ja-permite-zerar-antes-do-lancamento/",
-   "summary": "Com Ryzen 5 8400F e RTX 5060, jogador concluiu a campanha rodando entre 25 e 40 FPS.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA6-PC_vcz-1600x900.webp",
-   "at": 1797182688000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "“Ainda sem Devil May Cry 6?”: diretor de Clair Obscur cobra a Capcom",
-   "url": "https://www.hardware.com.br/games/ainda-sem-devil-may-cry-6/",
-   "summary": "Guillaume Broche é um grande fã da franquia de ação, que serviu de inspiração para diversos elementos do premiado RPG",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Ainda-sem-Devil-May-Cry-6-diretor-de-Clair-Obscur-cobra-a-Capcom.jpg",
-   "at": 1797182500000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "The Best Nintendo Switch Games Of 2026 According to Metacritic",
-   "url": "https://www.gamespot.com/articles/the-best-nintendo-switch-games-of-2026-according-to-metacritic/",
-   "summary": "It's been another big year for Nintendo, as the Switch 2’s sophomore year kicked off and the original Switch console continued to be an affordable platform for enjoying new indie…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Switch-Games-2026-Metacritic.jpg?w=300",
-   "at": 1797181200000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "R$ 450 OFF! PS5 Slim com leitor de disco e dois jogos entra em oferta relâmpago na Amazon",
-   "url": "https://br.ign.com/descontos/158486/r-450-off-ps5-slim-com-leitor-de-disco-e-dois-jogos-entra-em-oferta-relampago-na-amazon",
-   "summary": "Oferta exclusiva para assinantes Amazon Prime garante R$ 450 de desconto no PS5 Slim com dois jogos inclusos",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_ny7z.jpg",
-   "at": 1797179330000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "GTA 6 acelera o fim da geração PS4 e impulsiona a procura pelo PS5",
-   "url": "https://www.hardware.com.br/games/gta-6-acelera-o-fim-da-geracao-ps4/",
-   "summary": "Mesmo com o aumento no preço dos consoles, GTA 6 acelerou a transição entre gerações e trouxe de volta jogadores que estavam inativos há meses",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/GTA-6-acelera-o-fim-da-geracao-PS4-e-impulsiona-a-procura-pelo-PS5.jpeg",
-   "at": 1797178641000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Não é CGI: CD Projekt diz que o gameplay de The Witcher 4 vai se parecer com o trailer cinemático",
-   "url": "https://www.hardware.com.br/games/nao-e-cgi-gameplay-de-the-witcher-4-vai-parecer-com-o-trailer/",
-   "summary": "Desenvolvedores garantem que todos os assets e animações foram extraídos diretamente do Unreal Engine e que a qualidade visual do trailer representa a meta para o jogo final.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/The-Witcher-4-tera-Ciri-mais-impulsiva-que-Geralt.jpg",
-   "at": 1797176916000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
-   "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-   "summary": "Roger Craig Smith, who has just been confirmed as Batman in Injustice 3 , will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more",
-   "img": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797176760000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Steam no banco dos réus: Valve enfrentará julgamento por suposto monopólio em 2027",
-   "url": "https://www.hardware.com.br/games/valve-julgamento-por-monopolio/",
-   "summary": "Após mais de cinco anos de disputa judicial, a Valve terá de responder a acusações de práticas anticompetitivas no mercado de jogos para PC",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Steam-no-banco-dos-reus-Valve-enfrentara-julgamento-por-suposto-monopolio-em-2027.jpg",
-   "at": 1797174645000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Fim de uma era: Sony estabelece prazo final para produção de novos jogos em mídia física no PlayStation",
-   "url": "https://www.hardware.com.br/games/fim-discos-do-playstation-2027/",
-   "summary": "Distribuidoras terão até dezembro de 2027 para solicitar a fabricação de discos; mudança marca transição definitiva para os lançamentos digitais",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Sony-estabelece-prazo-final-para-producao-de-novos-jogos-em-midia-fisica-no-PlayStation.jpg",
-   "at": 1797170909000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Feature: Catching Jabu Jabu's Saliva, Shipping Link & Malon - My Ocarina Of Time Photo Quest",
-   "url": "https://www.nintendolife.com/features/catching-jabu-jabus-saliva-shipping-link-and-malon-my-ocarina-of-time-photo-quest",
-   "summary": "Bokeh-rina of Time. Toy Story 5 is a decent film, but in it they mention the difference between the Game and the Play. Ocarina of Time is a brilliant game (you may have heard),…",
-   "img": "https://images.nintendolife.com/4ce97f07a2384/large.jpg",
-   "at": 1797170400000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
-   "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-   "summary": "Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who…",
-   "img": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797168720000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Logitech G515 LIGHTSPEED com 33% de desconto: teclado gamer mecânico sem fio ultrafino",
-   "url": "https://www.hardware.com.br/hardware-indica/logitech-g515-lightspeed-com-40-de-desconto-teclado-gamer-mecanico-sem-fio-ultrafino/",
-   "summary": "Logitech G515 LIGHTSPEED com 38% de desconto. Teclado mecânico slim, sem fio e com até 36h de bateria.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/09/2-1-8-1287x724.jpg",
-   "at": 1797168615000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
-   "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-   "summary": "Sega is asking fans to vote on which of its classic series it should bring back into the spotlight next year as part of its Sega Universe project. Read more",
-   "img": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797167060000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "\"Eles reduziram a mecânica muitas vezes, não parece mais um RPG\": diretor criativo de New Vegas detona Bethesda e Fallout",
-   "url": "https://br.ign.com/fallout-4/158309/eles-reduziram-a-mecanica-muitas-vezes-nao-parece-mais-um-rpg-diretor-criativo-de-new-vegas-detona-b",
-   "summary": "Chris Avellone critica a simplificação das mecânicas de RPG e defende os sistemas utilizados em 1997 Alguns desenvolvedores veteranos acreditam que a Bethesda diluiu parte da…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_c72q.jpg",
-   "at": 1797167001000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Play It Now: Am I Nima Might Just Be The Smartest Horror Game Of The Year",
-   "url": "https://www.gamespot.com/articles/play-it-now-am-i-nima-might-just-be-the-smartest-horror-game-of-the-year/",
-   "summary": "I have a complicated relationship with my mother. As one of nine children born to a woman who had her first child at the tender age of 18, I don’t think she was emotionally…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/nima1.jpg?w=300",
-   "at": 1797166800000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Girl Meets Rock! – Mangá sobre Garota Tímida e Música tem anuncio de anime",
    "url": "https://www.intoxianime.com/2026/12/girl-meets-rock-manga-sobre-garota-timida-e-musica-tem-anuncio-de-anime/",
    "summary": "... O post Girl Meets Rock! – Mangá sobre Garota Tímida e Música tem anuncio de anime apareceu primeiro em IntoxiAnime .",
@@ -508,126 +1059,6 @@
    "at": 1797166431000,
    "cat": "geek",
    "source": "IntoxiAnime"
-  },
-  {
-   "title": "Ambicioso mod gratuito promete realizar o sonho de jogar o modo história de Red Dead Redemption 2 com amigos",
-   "url": "https://br.ign.com/red-dead-redemption-2/158307/ambicioso-mod-gratuito-promete-realizar-o-sonho-de-jogar-o-modo-historia-de-red-dead-redemption-2-co",
-   "summary": "Após muitos meses de trabalho, um grupo de fãs deu o primeiro passo para alcançar esse objetivo Os criadores do RDR2 Together queriam cobrar pelo mod, mas a Take-Two os impediu, e…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_yk52.jpg",
-   "at": 1797163400000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
-   "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-   "summary": "Phasmophobia 's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's annual…",
-   "img": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797163240000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Jogos da THQ Nordic em oferta na Steam com até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-thq-nordic-em-oferta-na-steam-com-ate-90-de-desconto-2/",
-   "summary": "Garanta os principais jogos distribuídos pela THQ Nordic com desconto na Steam nesta oferta por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/03/remnant-II-640x400.webp",
-   "at": 1797163200000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-   "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-   "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more",
-   "img": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797161390000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Se você passou horas no editor de Baldur's Gate 3, espere até ver até onde a Larian quer ir com Divinity",
-   "url": "https://br.ign.com/divinity/158305/se-voce-passou-horas-no-editor-de-baldurs-gate-3-espere-ate-ver-ate-onde-a-larian-quer-ir-com-divini",
-   "summary": "\"Se quiser personalizar os genitais do seu lagarto, vá em frente\", afirma diretora de arte do game Próximo RPG da Larian Studios terá opções próprias para espécies como orcs e…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_zuw9.jpg",
-   "at": 1797159801000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "\"Podemos fazer coisas que não podíamos fazer antes\": novo jogo do criador de Doom estava em apuros, mas não corre risco de ser cancelado",
-   "url": "https://br.ign.com/john-romero/158304/podemos-fazer-coisas-que-nao-podiamos-fazer-antes-novo-jogo-do-criador-de-doom-estava-em-apuros-mas",
-   "summary": "Com retirada de financiamento da Microsoft, 90% da equipe foi demitida John Romero está abordando seu próximo projeto com uma filosofia diferente.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_sxnq.jpg",
-   "at": 1797156202000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Poll: Which Red Steel 2 Box Art Is The Best?",
-   "url": "https://www.nintendolife.com/features/poll-which-red-steel-2-box-art-is-the-best",
-   "summary": "Took something perfect and painted it red. We are back, back, back with another edition of Box Art Brawl ! Last week, it was the DS gem 999: Nine Hours, Nine Persons, Nine Doors…",
-   "img": "https://images.nintendolife.com/e17b22ff6c0bb/large.jpg",
-   "at": 1797156000000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "No estilo Total War: atualmente em acesso antecipado, jogo de estratégia clássico ganha data de lançamento",
-   "url": "https://br.ign.com/strategos/158299/no-estilo-total-war-atualmente-em-acesso-antecipado-jogo-de-estrategia-classico-ganha-data-de-lancam",
-   "summary": "Versão completa de Strategos chegará em 20 janeiro Os criadores deste RTS único cumpriram sua promessa aos jogadores com uma precisão verdadeiramente diabólica.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_rbkz.jpg",
-   "at": 1797152602000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Koei Tecmo Announces Romance Of The Three Kingdoms XV",
-   "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
-   "summary": "Celebrating 40 years. Koei Tecmo's historical sim and grand strategy series Romance of the Three Kingdoms (inspired by the novel and a heavily romanticised version of Chinese…",
-   "img": "https://images.nintendolife.com/02a6621a0aa0b/large.jpg",
-   "at": 1797148800000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Jogos para XBOX em oferta com até 90% de desconto – confira!",
-   "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-com-ate-90-de-desconto-confira/",
-   "summary": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
-   "at": 1797135407000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "I Really Want To Like Stage Tour But…",
-   "url": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/",
-   "summary": "Stage Tour is just an ok game that lacks the flair of its predecessor or the customization and community support of freeware games like Clone Hero.",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Opinon_StageTour_20261211_SITE.jpg?w=300",
-   "at": 1797134400000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "LEGO Pokémon no 12.12! Set de Pokébola aparece com 40% de desconto na Amazon",
-   "url": "https://br.ign.com/descontos/158473/lego-pokemon-no-1212-set-de-pokebola-aparece-com-40-de-desconto-na-amazon",
-   "summary": "Com 2.386 peças, a Pokébola abre e revela o laboratório do Professor Oak e uma cena de batalha. Confira a oferta do 12.12 na Amazon, leve um modelo de decoração para fãs adultos…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/ign-22_fj8c.png",
-   "at": 1797130282000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "PRÉVIA | Eu só espero que Dungeons & Dragons: Long Rest Tavern não termine um jogo genérico",
-   "url": "https://www.adrenaline.com.br/games/dungeons-dragons-long-rest-tavern-previa/",
-   "summary": "Título apresenta muitos elementos típicos de D&D, mas ainda pode ser um bom, mas genérico jogo de gerenciamento.",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/00-dungeons-and-dragons-tavern-rest-640x400.jpg",
-   "at": 1797129731000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
-   "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-   "summary": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2 following the initial reveal of the box art , but it seems…",
-   "img": "https://images.nintendolife.com/4916a603b2e8c/large.jpg",
-   "at": 1797123900000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
-   "url": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/",
-   "summary": "Like every previous entry in the franchise, Grand Theft Auto 6 has been marketed as a game that is largely about stealing cars, breaking the law, and outrunning the cops. So when…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTABike.png?w=300",
-   "at": 1797112800000,
-   "source": "GameSpot"
   },
   {
    "title": "The Greatest Estate – Isekai sobre Engenheiro tentando evitar falência tem anuncio de anime vazado",
@@ -666,185 +1097,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "The Chaotic Road Trip – Leonida Man: Chapter 2",
-   "url": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/",
-   "summary": "The Leonida Man is back and he's taking a road trip. Join Jason as he makes his way across the state, and causes some chaos on the way.",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/LeonidaMan_Chapter2_site.jpg?w=300",
-   "at": 1797102000000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-   "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-   "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and…",
-   "img": "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797101960000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-   "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-   "summary": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more",
-   "img": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797099620000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Jogos de Luta para PlayStation em oferta com até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-luta-para-playstation-em-oferta-com-ate-90-de-desconto-3/",
-   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/marvel-tokon-640x400.webp",
-   "at": 1797098400000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Por menos de R$ 200, este controle sem fio da 8BitDo é uma ótima alternativa ao controle do Xbox para PC",
-   "url": "https://www.hardware.com.br/noticias/8bitdo-ultimate-2c-wireless-oferta-amazon/",
-   "summary": "Controle sem fio 8BitDo Ultimate 2C aparece por R$ 197,60 na Amazon, com analógicos Hall Effect, polling rate de 1.000 Hz e autonomia de até 32 horas.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/ofeerta-controle.jpg",
-   "at": 1797096984000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Últimos dias para garantir o box de colecionador de Jogos Vorazes com desconto na Amazon",
-   "url": "https://br.ign.com/descontos/158485/ultimos-dias-para-garantir-o-box-de-colecionador-de-jogos-vorazes-com-desconto-na-amazon",
-   "summary": "Edição especial reúne os cinco livros de Suzanne Collins, com capas inéditas e acabamento diferenciado",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/jogos-vorazes-box-colecionador-produto-1280x720_3cb8.jpg",
-   "at": 1797096847000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "O inimigo silencioso dos colecionadores de videogames: gamer mostra o estado de seus cartuchos antigos",
-   "url": "https://www.hardware.com.br/noticias/umidade-mofo-cartuchos-videogames-antigos/",
-   "summary": "Colecionador mostra cartuchos antigos da Nintendo cobertos por manchas brancas. Entenda os riscos da umidade e como preservar seus jogos.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/cartucho-umidade.jpg",
-   "at": 1797095887000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Após 200 horas em GTA 6, gamer brasileiro lista o que a Rockstar deveria melhorar em futuras atualizações",
-   "url": "https://www.hardware.com.br/games/gta-6-jogador-brasileiro-5-melhorias-rockstar/",
-   "summary": "Após 200 horas em GTA 6, jogador brasileiro sugere cinco mudanças que a Rockstar poderia implementar em futuras atualizações do jogo.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/gta-6-o-que-poderia-mudar.jpg",
-   "at": 1797095202000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "The Best PS5 Games Of 2026 According To Metacritic",
-   "url": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/",
-   "summary": "It's the sixth year of the PS5 era, but 2026 was challenging for Sony. Amid global instability and rising component costs, the PS5 became more expensive than ever, but several big…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-PS5-games-according-to-Metacritic-2026.jpg?w=300",
-   "at": 1797094800000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Apple TV 4K agora roda jogos de PS2, até mesmo em modelos mais antigos",
-   "url": "https://www.hardware.com.br/tecnologia/apple-tv-4k-agora-roda-jogos-de-ps2/",
-   "summary": "Nova versão beta do Consoles 2.0 adiciona emulação de PlayStation 2, PSP e Dreamcast.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Sem-titulo-1600x900.jpg",
-   "at": 1797094311000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "12.12: Death Stranding 2 para PS5 cai para menos de R$ 150 com cupom relâmpago na Amazon",
-   "url": "https://br.ign.com/descontos/158484/1212-death-stranding-2-para-ps5-cai-para-menos-de-r-150-com-cupom-relampago-na-amazon",
-   "summary": "Aventura de Hideo Kojima tem desconto extra com código promocional e fica ainda mais barata por tempo limitado na Amazon",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_f4a8.jpg",
-   "at": 1797092120000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Slam Dunk causa revolta em cidade japonesa: fãs do anime defecam e urinam no local e leva governo a cirar banheiros públicos, mesmo a contragosto da comunidade",
-   "url": "https://br.ign.com/slam-dunk/158377/slam-dunk-causa-revolta-em-cidade-japonesa-fas-do-anime-defecam-e-urinam-no-local-e-leva-governo-a-c",
-   "summary": "Travessia de trem em Kamakura é um ponto obrigatório para fãs de Slam Dunk A cidade de Kamakura, na prefeitura de Kamagawa, é conhecida por ser uma vizinhança tranquila, mas cheia…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/sd-20261210-170617-0000_sqjq.jpg",
-   "at": 1797091230000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
-   "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
-   "summary": "The new GOAT? 8BitDo’s original Arcade Controller is, in my opinion, the best option for those looking to dip their toes into the world of leverless controllers. It’s wireless,…",
-   "img": "https://images.nintendolife.com/90a3d70108c7f/large.jpg",
-   "at": 1797091200000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
-   "url": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
-   "summary": "Ahead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/stage-tour.jpeg?w=300",
-   "at": 1797091200000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "12.12 da Amazon: Nintendo Switch 2 com Sports Resort ganha R$ 800 de desconto",
-   "url": "https://br.ign.com/descontos/158483/1212-da-amazon-nintendo-switch-2-com-sports-resort-ganha-r-800-de-desconto",
-   "summary": "Bundle inclui o jogo e três meses de assinatura do Nintendo Switch Online",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/nintendo-switch-2-sports-resort-produto-1280x720_7edq.jpg",
-   "at": 1797090748000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "All Hidden Bunker Locations In GTA 6",
-   "url": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/",
-   "summary": "The state of Leonida, inspired by Florida in the United States, hides many secrets in Grand Theft Auto 6 . Some of these are located in long-forgotten facilities of a bygone era.…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-hidden-bunkers-.jpg?w=300",
-   "at": 1797087634000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
-   "url": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/",
-   "summary": "The world of Grand Theft Auto 6 is filled with dazzling lights, at least in major cities. Go out into the wilderness, and your environment might turn pitch black at night. That…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-space-debris-c0-b8-powdered-sugar-cheat-.jpg?w=300",
-   "at": 1797087544000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "All Fences In GTA 6 And What To Sell Them",
-   "url": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/",
-   "summary": "Across Leonida, certain NPCs will take whatever illegal goods you have, sell them, and immediately wire the cash from the sale into your BuckMe account. These NPCs are known as…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Vice_City_20.18c75478u52nf.jpg?w=300",
-   "at": 1797087420000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Promoção 12.12 da Nuuvem: jogos de PC em oferta com até 88% de desconto + cupom extra",
-   "url": "https://www.adrenaline.com.br/games/pc-games/promocao-12-12-da-nuuvem-jogos-de-pc-em-oferta-com-ate-88-de-desconto-cupom-extra/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/injustice-3-4-640x400.webp",
-   "at": 1797083626000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "The Unwanted Undead – 2º temporada ganha trailer com OP e previsão de estreia",
-   "url": "https://www.intoxianime.com/2026/12/the-unwanted-undead-2o-temporada-ganha-trailer-com-op-e-previsao-de-estreia/",
-   "summary": "... O post The Unwanted Undead – 2º temporada ganha trailer com OP e previsão de estreia apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797079594000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Yaiba – 2º temporada do Remake ganha trailer com OP e Data de estreia",
-   "url": "https://www.intoxianime.com/2026/12/yaiba-2o-temporada-do-remake-ganha-trailer-com-op-e-data-de-estreia/",
-   "summary": "... O post Yaiba – 2º temporada do Remake ganha trailer com OP e Data de estreia apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797079592000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Mangás mais Vendidos (Novembro 30 – Dezembro 03)",
-   "url": "https://www.intoxianime.com/2026/12/mangas-mais-vendidos-novembro-30-dezembro-03/",
-   "summary": "... O post Mangás mais Vendidos (Novembro 30 – Dezembro 03) apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797079530000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
    "title": "Mangá de As Crônicas de Nárnia: O Sobrinho do Mago é anunciado pela HarperCollins",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/12/as-cronicas-de-narnia-o-sobrinho-do-mago-manga-harpercollins-anuncio",
    "summary": "Obra começa a ser publicada no Brasil em fevereiro.",
@@ -870,96 +1122,6 @@
    "at": 1797026747000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "Witch on the Holy Night – O Filme invoca seu trailer dublado em português brasileiro",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/anime-witch-on-the-holy-night-o-filme-trailer-dublado",
-   "summary": "O filme estreia dia 28 de janeiro nos cinemas brasileiros",
-   "img": "https://a.storyblok.com/f/178900/1920x1080/f7d648fed1/witch-on-the-holy-night.png",
-   "at": 1797017100000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Anime de The Fake Alchemist tem estreia marcada para 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/the-fake-alchemist-poster-data-2027",
-   "summary": "Novo pôster foi divulgado para a adaptação.",
-   "img": "https://a.storyblok.com/f/178900/960x540/3442e845b3/the-fake-alchemist.jpg",
-   "at": 1797016980000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Black Night Parade tem anime anunciado para 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/black-night-parade-anime-anuncio-2027",
-   "summary": "O primeiro trailer e detalhes foram divulgados.",
-   "img": "https://a.storyblok.com/f/178900/1460x821/47e65de624/black-night-parade.jpg",
-   "at": 1797016020000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Final Fantasy VII Revelation luta pelo planeta em novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/final-fantasy-7-revelation-game-awards-2026-trailer",
-   "summary": "Final Fantasy VII também chegará ao Fortnite mês que vem",
-   "img": "https://a.storyblok.com/f/178900/960x540/40bd673c2a/ff-revelation-tga.jpg",
-   "at": 1797015900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "GUILTY GEAR -STRIVE- anuncia DLC de Ragna the Bloodedge, de BlazBlue",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/guilty-gear-strive-ragna-blazblue-dlc",
-   "summary": "O personagem já está disponível.",
-   "img": "https://a.storyblok.com/f/178900/1024x576/5f1f94d3b0/guilty-gear-strive-ragna-the-bloodedge-blazblue.jpg",
-   "at": 1797012420000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Honkai: Star Rail anuncia colaboração com Final Fantasy VII: Remake",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/honkai-star-rail-final-fantasy-vii-colaboracao",
-   "summary": "Colaboração chega no 3º trimestre de 2027.",
-   "img": "https://a.storyblok.com/f/178900/1024x576/4b30d22ace/honkai-star-rail-final-fantasy-vii-remake-tifa.jpg",
-   "at": 1797009780000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Persona 6 ganha teaser apresentando o protagonista",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/persona-6-teaser-the-game-awards-2026",
-   "summary": "A prévia foi divulgada junto a uma homenagem aos 30 anos da franquia.",
-   "img": "https://a.storyblok.com/f/178900/1784x1004/81aba58c6c/persona-6-protagonista-teaser.jpg",
-   "at": 1797008820000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Reincarnated Witch – Isekai sobre Bruxa Isolada por ser Perigosa tem anuncio de anime",
-   "url": "https://www.intoxianime.com/2026/12/reincarnated-witch-isekai-sobre-bruxa-isolada-por-ser-perigosa-tem-anuncio-de-anime/",
-   "summary": "... O post Reincarnated Witch – Isekai sobre Bruxa Isolada por ser Perigosa tem anuncio de anime apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797000484000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Though I Am an Inept – 2º parte da 1º temporada ganha trailer com OP e Data",
-   "url": "https://www.intoxianime.com/2026/12/though-i-am-an-inept-2o-parte-da-1o-temporada-ganha-trailer-com-op-e-data/",
-   "summary": "... O post Though I Am an Inept – 2º parte da 1º temporada ganha trailer com OP e Data apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797000477000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Gacha Girls Corps – Isekai sobre garoto que pode invocar personagens de gacha ganha trailer com ED",
-   "url": "https://www.intoxianime.com/2026/12/gacha-girls-corps-isekai-sobre-garoto-que-pode-invocar-personagens-de-gacha-ganha-trailer-com-ed/",
-   "summary": "... O post Gacha Girls Corps – Isekai sobre garoto que pode invocar personagens de gacha ganha trailer com ED apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797000477000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
   },
   {
    "title": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
@@ -1039,33 +1201,6 @@
    "summary": "Adaptação do jogo da Garena, que teve 1º episódio apresentado na CCXP26, estreia em abril de 2027.",
    "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/free-fire-daybreak-destacada.jpg?ssl=1",
    "at": 1796854629000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Japão pretende encerrar fundo de incentivo à cultura japonesa no exterior após prejuízo de 54 bilhões de ienes",
-   "url": "https://www.jbox.com.br/2026/12/09/japao-pretende-encerrar-fundo-de-incentivo-a-cultura-japonesa-no-exterior-apos-prejuizo-de-54-bilhoes-de-ienes/",
-   "summary": "Criado em 2013 para promover animês, mangás e outros produtos culturais, Cool Japan Fund deve ser dissolvido até o fim de 2028.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/fim-do-cool-japan-fund.jpg?ssl=1",
-   "at": 1796851747000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Diários de uma Apotecária: Filme tem datas de lançamento fora do Japão divulgadas",
-   "url": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/",
-   "summary": "No Brasil, o longa estreia no dia 25 de março do ano que vem.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-filme-destacada.jpg?ssl=1",
-   "at": 1796846596000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Como Frank Miller ajudou a abrir portas para o mangá nas Américas",
-   "url": "https://www.jbox.com.br/2026/12/09/como-frank-miller-ajudou-a-abrir-portas-para-o-manga-nas-americas/",
-   "summary": "Antes do boom dos anos 1990, autor usou influência dos quadrinhos japoneses em sua obra e introduziu 'Lobo Solitário', 1º mangá publicado no Brasil.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/frankmiller_destaque.jpg?ssl=1",
-   "at": 1796841476000,
    "cat": "geek",
    "source": "JBox"
   },
