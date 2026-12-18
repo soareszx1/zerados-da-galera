@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797615789092,
+ "atualizadoEm": 1797631174093,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -79,12 +79,168 @@
  ],
  "itens": [
   {
+   "title": "Primeiro trailer do filme de The Legend of Zelda ganha data de estreia",
+   "url": "https://www.adrenaline.com.br/games/primeiro-trailer-do-filme-de-the-legend-of-zelda-ganha-data-de-estreia/",
+   "summary": "O filme de The Legend of Zelda vai receber uma transmissão Direct totalmente direcionada a ele",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Trailer-Zelda-Direct-Nintendo-640x400.jpeg",
+   "at": 1797627711000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Jogos da Ubisoft para PlayStation em oferta com até 80% de desconto",
+   "url": "https://www.adrenaline.com.br/games/playstation/jogos-da-ubisoft-para-playstation-em-oferta-com-ate-80-de-desconto/",
+   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Fim de Ano na PS Store, válida até 22 de dezembro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/assassins-creed-valhalla-640x400.jpg",
+   "at": 1797627600000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Duas coisas que mais quero nos games em 2027 estavam sumidas por um tempo e retornam com força total",
+   "url": "https://br.ign.com/resident-evil-veronica/158687/duas-coisas-que-mais-quero-nos-games-em-2027-estavam-sumidas-por-um-tempo-e-retornam-com-forca-total",
+   "summary": "Nostalgia e modernidade lado a lado",
+   "img": "https://sm.ign.com/ign_br/news/r/resident-e/resident-evil-lore-master-reveals-the-5-burning-questions-ve_jf9a.jpg",
+   "at": 1797626660000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Palworld é removido da loja da Epic Games, que cancela parceria com Fortnite",
+   "url": "https://www.adrenaline.com.br/games/palworld-e-removido-da-loja-da-epic-games-que-cancela-parceria-com-fortnite/",
+   "summary": "Poucos dias após sua estreia, Palworld sumiu da loja graças a um erro da Epic Games",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Palworld-Epic-Games-Store-Fortnite-01-640x400.jpeg",
+   "at": 1797625780000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Anime de TOUGEN ANKI revela nova arte e adição ao elenco para o Arco das Cataratas de Nikko Kegon",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/18/anime-tougen-anki-arco-cataratas-nikko-kegon-arte-elenco",
+   "summary": "O 2º cour da atual temporada estreia em abril de 2027",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/61c0f95b62/tougen_anki_nikko_kegon_falls_arc_teru_momosumi_header.jpg",
+   "at": 1797625080000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
+   "url": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data/",
+   "summary": "Fase atual foi iniciada no último mês de outubro e hoje (18) chegou ao fim de sua primeira parte.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-3a-temporada-destacada.jpg?ssl=1",
+   "at": 1797624215000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+   "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+   "summary": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of…",
+   "img": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797624080000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Witch on the Holy Night – O Filme ganha seu 4º pôster",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/18/anime-witch-on-the-holy-night-o-filme-poster-4",
+   "summary": "O filme estreia dia 28 de janeiro nos cinemas brasileiros",
+   "img": "https://a.storyblok.com/f/178900/960x539/b60b56821f/witch-on-the-holy-night-kv4.jpg",
+   "at": 1797621600000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Os notebooks gamer que estão dominando as recomendações",
+   "url": "https://www.adrenaline.com.br/artigos/os-notebooks-gamer-que-estao-dominando-as-recomendacoes/",
+   "summary": "Com processadores Intel Core, placas de vídeo NVIDIA GeForce RTX e telas de alta frequência de atualização, Alienware 15 e Alienware 16 Aurora são opções para quem procura um…",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Mais-FPS-menos-travamentos_chamada-com-logos-1-640x400.jpg",
+   "at": 1797621459000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
+   "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
+   "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300",
+   "at": 1797620875000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
+   "url": "https://www.jbox.com.br/2026/12/18/pokemon-continuacao-de-horizontes-tem-trailer-divulgado/",
+   "summary": "Animê retorna apenas em outubro do ano que vem, trazendo de volta os personagens da fase atual.",
+   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/anipokemon2027-pv-destacada.jpg?ssl=1",
+   "at": 1797619479000,
+   "cat": "geek",
+   "source": "JBox"
+  },
+  {
+   "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+   "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+   "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read…",
+   "img": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797618960000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "PlayStation lança trailer destacando os diversos jogos que chegam ao PS5 em 2027",
+   "url": "https://www.hardware.com.br/games/playstation-trailer-lancaentos-2027/",
+   "summary": "2027 promete ser um excelente ano para os donos do console, com muitas novidades a caminho.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/maxresdefault.jpg",
+   "at": 1797617620000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
+   "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
+   "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
+   "at": 1797617024000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Jogos da Capcom para XBOX em oferta com até 85% de desconto – veja lista!",
+   "url": "https://www.adrenaline.com.br/games/xbox/jogos-da-capcom-para-xbox-em-oferta-com-ate-85-de-desconto-veja-lista-2/",
+   "summary": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+   "at": 1797616980000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+   "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+   "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
+   "img": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797616510000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+   "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+   "summary": "Steady climbing. Aggro Crab and Landfall's delightful co-op climber, Peak , has just been updated on Switch 2, and it includes a welcome feature for smoother gameplay. The ver.…",
+   "img": "https://images.nintendolife.com/d4aeec5501c14/large.jpg",
+   "at": 1797615900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Anbernic RG 47G1, portátil para emulação no estilo Game Boy Color, chega por US$ 150",
+   "url": "https://www.adrenaline.com.br/mobile/anbernic-rg-47g1-portatil-para-emulacao-no-estilo-game-boy-color-chega-por-us-150/",
+   "summary": "Novo portátil retrô da Anbernic chega com duas opções de memória e armazenamento, em três cores diferentes",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/anbernic-rg-47g1-venda-preco-640x400.jpg",
+   "at": 1797614978000,
+   "source": "Adrenaline"
+  },
+  {
    "title": "Duna: Parte Três: Final explicado",
    "url": "https://br.ign.com/duna-parte-3/158662/duna-parte-tres-final-explicado",
    "summary": "O fim da trilogia de Muad'dib Esta matéria contém SPOILERS COMPLETOS de Duna: Parte Três. Duna: Parte Três finalmente chega aos cinemas, concluindo a ambiciosa adaptação,…",
    "img": "https://sm.ign.com/ign_br/feature/d/dune-part-/dune-part-3-ending-explained_6t5z.jpg",
    "at": 1797614937000,
    "source": "IGN Brasil"
+  },
+  {
+   "title": "Moon Studios libera teste de classes para No Rest for the Wicked",
+   "url": "https://www.adrenaline.com.br/games/moon-studios-libera-teste-de-classes-para-no-rest-for-the-wicked/",
+   "summary": "Beta traz uma versão prévia do que virá no lançamento do jogo, sendo o útlimo teste antes da versão 1.0 prevista para março.",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/48-beta-no-rest-for-the-wicked-640x400.jpg",
+   "at": 1797614860000,
+   "source": "Adrenaline"
   },
   {
    "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
@@ -395,28 +551,12 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
-   "url": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
-   "summary": "IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it doesn’t have a title yet, and we don’t know what updates and improvements to…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlight-1.png?w=300",
-   "at": 1797603263000,
-   "source": "GameSpot"
-  },
-  {
    "title": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December",
    "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
    "summary": "Hey, watch! If you thought Nintendo was done in 2026, think again: we're getting a Nintendo Direct next week focusing entirely on The Legend of Zelda movie. Tune in on 22nd…",
    "img": "https://images.nintendolife.com/c1ede070a3ddf/large.jpg",
    "at": 1797603240000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
-   "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
-   "summary": "Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcoming Legend of Zelda live-action movie. The stream will kick off on December 22 at…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=300",
-   "at": 1797603034000,
-   "source": "GameSpot"
   },
   {
    "title": "LiSA é confirmada para o Anime Friends de 2027",
@@ -474,14 +614,6 @@
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/09/gamesirge.jpg",
    "at": 1797600781000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-   "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-   "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=300",
-   "at": 1797600426000,
-   "source": "GameSpot"
   },
   {
    "title": "J.A. Bayona, de ‘Sociedade da Neve’, vai dirigir filme live-action de ‘Attack on Titan’",
@@ -619,22 +751,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "Há 21 anos, ele estreou em uma série de super-heróis; hoje, é uma das maiores estrelas do cinema de ação: você o reconhece?",
-   "url": "https://br.ign.com/alan-ritchson/158640/ha-21-anos-ele-estreou-em-uma-serie-de-super-herois-hoje-e-uma-das-maiores-estrelas-do-cinema-de-aca",
-   "summary": "Primeira aparição foi em 2005 no seriado Smallville Ator é presença constante nas listas de atores prediletos da DC, tendo já interpretado dois super-heróis da franquia na…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_489g.jpg",
-   "at": 1797595231000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Modo offline do Steam agora pode ser ativado sem uma conexão com a internet",
-   "url": "https://www.adrenaline.com.br/games/modo-offline-do-steam-agora-pode-ser-ativado-sem-uma-conexao-com-a-internet/",
-   "summary": "A Valve finalmente atendeu a uma reclamação bastante antiga dos usuários do Steam",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Steam-Jogos-IA-Catalogo-01-640x400.jpeg",
-   "at": 1797593578000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold",
    "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
    "summary": "Another win for the series. Atlus has announced that Persona 3 Reload has now surpassed 4 million units sold since its launch on 2nd February 2024 (23rd October 2025 on Switch 2).…",
@@ -751,22 +867,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "My Time at Sandrock para PC de graça hoje – resgate agora!",
-   "url": "https://www.adrenaline.com.br/games/pc-games/my-time-at-sandrock-para-pc-de-graca-hoje-resgate-agora/",
-   "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 18 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/my-time-at-sandrock-1-640x400.webp",
-   "at": 1797555602000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Jogos de PC em oferta de Natal na Nuuvem; até 91% de desconto e cupom limitado",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-de-natal-na-nuuvem-ate-91-de-desconto-e-cupom-limitado/",
-   "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/05/007-First-Light-Gameplay-60-FPS-640x400.jpg",
-   "at": 1797549734000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Animê de ‘Star Tripper’ é anunciado para 2027",
    "url": "https://www.jbox.com.br/2026/12/17/anime-de-star-tripper-e-anunciado-para-2027/",
    "summary": "História acompanha um viajante espacial que percorre planetas adormecidos para preservar suas culturas e memórias.",
@@ -776,14 +876,6 @@
    "source": "JBox"
   },
   {
-   "title": "XBOX libera 13 jogos para jogar de graça neste fim de semana – veja lista!",
-   "url": "https://www.adrenaline.com.br/games/xbox/xbox-libera-13-jogos-para-jogar-de-graca-neste-fim-de-semana-veja-lista/",
-   "summary": "Assinantes XBOX Game Pass Essential, Premium e Ultimate podem aproveitar esses jogos grátis para jogar durante os próximos dias",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/Call-Of-Duty-Modern-Warfare-4-Campanha-640x400.jpg",
-   "at": 1797547279000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Chainsaw Man: Direitos da série podem ter sido transferidos",
    "url": "https://www.jbox.com.br/2026/12/17/chainsaw-man-direitos-da-serie-podem-ter-sido-transferidos/",
    "summary": "Plataformas oficiais que anteriormente listavam a Shueisha agora apontam a MIX GREEN como detentora da obra.",
@@ -791,14 +883,6 @@
    "at": 1797545738000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "Jogos na Steam em oferta de Fim de Ano com até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-na-steam-em-oferta-de-fim-de-ano-com-ate-90-de-desconto/",
-   "summary": "A Steam iniciou a sua Grande Promoção de Fim de Ano em sua plataforma trazendo diversos jogos para PC com desconto por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/10/Black-Myth-Wukong-FSR-4-Melhorias-Desempenho-640x400.jpg",
-   "at": 1797544809000,
-   "source": "Adrenaline"
   },
   {
    "title": "Window between us: Novo filme de Makoto Shinkai estreia em 2027",
@@ -834,14 +918,6 @@
    "at": 1797541794000,
    "cat": "geek",
    "source": "AnimeNew"
-  },
-  {
-   "title": "Sony não tem nenhuma pressa para lançar o PlayStation 6 (PS6)",
-   "url": "https://www.adrenaline.com.br/games/sony-nao-tem-nenhuma-pressa-para-lancar-o-playstation-6-ps6/",
-   "summary": "A empresa afirma que o PS6 pode esperar, dado os bons resultados de seu hardware mais recente",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/10/ps6-pode-custar-mais-de-us-1-000-e-transformar-console-em-produto-de-luxo-cover-640x400.jpg",
-   "at": 1797541389000,
-   "source": "Adrenaline"
   },
   {
    "title": "Anime de Giant Ojo-sama escala Hiroki Tochi para fazer a voz de Orihito Fujido",
@@ -887,28 +963,12 @@
    "source": "JBox"
   },
   {
-   "title": "Riot Games trabalha em até quatro novos jogos e atualiza situação do MMO de League of Legends",
-   "url": "https://www.adrenaline.com.br/games/riot-games-trabalha-em-ate-quatro-novos-jogos-e-atualiza-situacao-do-mmo-de-league-of-legends/",
-   "summary": "Riot tem de 3 a 4 jogos em desenvolvimento e adota cautela após o 2XKO. Saiba detalhes do MMORPG de League of Legends!",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/riot-games-trabalha-em-ate-quatro-novos-jogos-e-atualiza-situacao-do-mmo-de-league-of-legends-cover-640x400.jpg",
-   "at": 1797534063000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Opinion: Don't Let Silksong DLC Distract You From The Best Metroidvania Of The Year",
    "url": "https://www.nintendolife.com/features/opinion-dont-let-silksong-dlc-distract-you-from-the-best-metroidvania-of-the-year",
    "summary": "Well, well, well. Hollow Knight: Silksong - Sea of Sorrow really is excellent, isn't it? I've been diving back into Pharloom over the last week and I had forgotten just how much I…",
    "img": "https://images.nintendolife.com/ba32400434b0c/large.jpg",
    "at": 1797534000000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Nintendo Switch 2 edição especial de Zelda está disponível na Amazon com estoque limitado",
-   "url": "https://www.hardware.com.br/hardware-indica/nintendo-switch-2-edicao-especial-de-zelda-esta-disponivel-na-amazon-com-estoque-limitado/",
-   "summary": "Versão comemorativa de 40 anos da franquia traz visual exclusivo para o console e os Joy-Con 2.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-17-154632-scaled-1600x900.jpg",
-   "at": 1797533705000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Last Friday vai ser publicado pela NewPOP",
@@ -920,14 +980,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
-   "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
-   "summary": "Adjustments, bug fixes, and more. Level-5 has released a new update for Professor Layton and The New World of Steam for PS5 and Steam, with Switch 1 and 2 expected to arrive at a…",
-   "img": "https://images.nintendolife.com/127f3a81237cb/large.jpg",
-   "at": 1797532200000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Falcom anuncia Trails beyond the Horizon II e remakes de Trails in the Sky the 3rd e Trails from Zero",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/trails-beyond-the-horizon-trails-in-the-sky-3rd-trails-from-zero-remakes-anuncios",
    "summary": "A continuação vai ser lançada em 2027.",
@@ -937,14 +989,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
-   "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
-   "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the…",
-   "img": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797528450000,
-   "source": "Eurogamer"
-  },
-  {
    "title": "Mega Man: Dual Override ganha data de lançamento em novo trailer",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/mega-man-dual-override-trailer-data",
    "summary": "O jogo vai ser lançado no dia 23 de abril de 2027.",
@@ -952,14 +996,6 @@
    "at": 1797528180000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "EA Sports FC 27 ganha desconto que pode animar os fãs de futebol",
-   "url": "https://www.hardware.com.br/artigos/ea-sports-fc-27-ganha-desconto/",
-   "summary": "Jogo de futebol da Electronic Arts para PlayStation 5 traz novidades na jogabilidade, no modo Carreira e no Ultimate Team",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/EA-Sports-FC-27-ganha-desconto-que-pode-animar-os-fas-de-futebol.jpg",
-   "at": 1797527187000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Grand Blue Dreaming Season 3 Anime Series Review",
@@ -1196,47 +1232,11 @@
    "source": "JBox"
   },
   {
-   "title": "Kenshi Yonezu lança clipe de “Harugatomori”, música tema do filme de ‘Diários de uma Apotecária’",
-   "url": "https://www.jbox.com.br/2026/12/16/kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria/",
-   "summary": "'The Late Lady's Treasure' está em cartaz nos cinemas japoneses e estreia aqui no Brasil em de março do ano que vem.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-filme-destacada-1.jpg?ssl=1",
-   "at": 1797454914000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
    "title": "Jogo Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki ganha previsão de lançamento",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/16/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-jogo-previsao-lancamento",
    "summary": "O jogo será lançado para iOS e Android",
    "img": "https://a.storyblok.com/f/178900/1280x720/ee7fe2d7d2/demon-slayer-mobile.jpg",
    "at": 1797442020000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
-   "url": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027/",
-   "summary": "A DLC conta com mais de 50 Digimons, novos conteúdos de história e um salto temporal de três anos.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-story-time-stranger-destacada.jpg?ssl=1",
-   "at": 1797437402000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Colaboração entre Street Fighter 6 e Star Detective Precure! ganha vídeo da dança de encerramento com Chun-Li e Cure Answer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/16/street-fighter-6-star-detective-precure-projeto-colaboracao-video-chun-li-cure-answer",
-   "summary": "A colaboração começará no dia 17 de dezembro",
-   "img": "https://a.storyblok.com/f/178900/960x540/ac6c26b7ec/chun-li-cure-answer-ending-dance.png",
-   "at": 1797432900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Archer e Caster ganham trailer de gameplay em Fate/EXTRA Record",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/16/fate-extra-record-archer-caster-gameplay",
-   "summary": "O jogo tem lançamento marcado para janeiro de 2027.",
-   "img": "https://a.storyblok.com/f/178900/1920x1080/1496387c09/fate-extra-record-archer.jpg",
-   "at": 1797431580000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
   },
