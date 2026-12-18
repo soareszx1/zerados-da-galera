@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797554175896,
+ "atualizadoEm": 1797586649618,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -79,7 +79,115 @@
  ],
  "itens": [
   {
-   "title": "How To Unlock The Secret DSLR Camera In GTA 6",
+   "title": "SiN Reloaded Updated To Version 1.3, Here Are The Full Patch Notes",
+   "url": "https://www.nintendolife.com/news/2026/12/sin-reloaded-updated-to-version-1-3-here-are-the-full-patch-notes",
+   "summary": "Sinful bugs fixed. Nightdive Studios has released a new patch for SiN Reloaded on all platforms, bringing the game up to version 1.3 and introducing a wealth of fixes. Some of the…",
+   "img": "https://images.nintendolife.com/e4c17565c9aa8/large.jpg",
+   "at": 1797586200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+   "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+   "summary": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more",
+   "img": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797585430000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Salto gráfico absurdo no PS6? A Sony patenteou duas tecnologias relacionadas aos avanços mais recentes da Nvidia",
+   "url": "https://br.ign.com/playstation-6/158634/salto-grafico-absurdo-no-ps6-a-sony-patenteou-duas-tecnologias-relacionadas-aos-avancos-mais-recente",
+   "summary": "PlayStation está explorando como aplicar IA para levar os gráficos a um novo patamar As patentes da PlayStation estão relacionadas ao aprimoramento do ray tracing e à obtenção de…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ngbt.jpg",
+   "at": 1797584603000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Injustice 3 \"First Broadcast\" Teased For January 2027",
+   "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
+   "summary": "The resistance needs you! The next entry in NetherRealm's DC Comic book fighter series got announced at The Game Awards last week, locking in a release for Switch 2 and other…",
+   "img": "https://images.nintendolife.com/e543e375c12ca/large.jpg",
+   "at": 1797573600000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+   "url": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer/",
+   "summary": "A segunda temporada de The Wrong Way to Use Healing Magic (The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield) recebeu seu primeiro trailer e uma…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic-ganha-trailer-da-2a-temporada.webp",
+   "at": 1797570063000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Monogatari ganha prévia de novo episódio especial",
+   "url": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio/",
+   "summary": "O anime MONOGATARI Series: OFF & MONSTER Season divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão. Code…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Monogatari-ganha-previa-de-novo-episodio-especial.webp",
+   "at": 1797569709000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+   "url": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027/",
+   "summary": "O anime The Greatest Magicmaster’s Retirement Plan (Saikyō Mahōshi no Inton Keikaku) divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmaster-ganha-trailer-e-estreia-em-2027.webp",
+   "at": 1797569377000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+   "url": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco/",
+   "summary": "O novo anime Code Geass: Star Chaser Aspal divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos cinemas…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Code-Geass-Star-Chaser-Aspal-revela-trailer-e-elenco-completo.webp",
+   "at": 1797568860000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+   "summary": "\"Chisel away at these songs\". Nintendo Music has added a lot of albums in 2026, but it's not done just yet. Today the app has been updated with the soundtracks from Mario's Super…",
+   "img": "https://images.nintendolife.com/5bad6c75786f6/large.jpg",
+   "at": 1797567900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
+   "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
+   "summary": "New Battle Arena features, The Wrangler's Cauldron & more. Earlier this month, Square Enix rolled out its monster battler, Dragon Quest Monsters: The Withered World . Now, in…",
+   "img": "https://images.nintendolife.com/49fbe931b2cc4/large.jpg",
+   "at": 1797563100000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+   "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+   "summary": "\"Earlier key art was used as a placeholder\". Yesterday, Capcom's website confirmed Mega Man: Dual Override would be a Game-Key Card release for the Switch 2. Read the full article…",
+   "img": "https://images.nintendolife.com/517c7c77a0e29/large.jpg",
+   "at": 1797559200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+   "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
+   "summary": "\"Of course, the roster is a question for Nintendo\". If we get another Smash Bros. anytime soon, one third-party character request you'll likely hear people calling for is the…",
+   "img": "https://images.nintendolife.com/4abac94ebffbc/large.jpg",
+   "at": 1797557400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "My Time at Sandrock para PC de graça hoje – resgate agora!",
+   "url": "https://www.adrenaline.com.br/games/pc-games/my-time-at-sandrock-para-pc-de-graca-hoje-resgate-agora/",
+   "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 18 de dezembro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/my-time-at-sandrock-1-640x400.webp",
+   "at": 1797555602000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "How To Unlock The DSLR Camera In GTA 6",
    "url": "https://www.gamespot.com/articles/gta-6-dslr-camera-secret-hidden-device/",
    "summary": "Fancy some new items in Grand Theft Auto 6 ? Jason and Lucia have various tools at their disposal, such as flashlights, binoculars, and even fishing rods. But there’s one…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-dslr-camera-location-.jpg?w=300",
@@ -501,14 +609,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "My Time at Sandrock para PC de graça hoje – resgate agora!",
-   "url": "https://www.adrenaline.com.br/games/pc-games/my-time-at-sandrock-para-pc-de-graca-hoje-resgate-agora/",
-   "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 18 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/my-time-at-sandrock-1-640x400.webp",
-   "at": 1797523279000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Moi dix Mois anuncia turnê mundial em 2027 e São Paulo aparece na rota",
    "url": "https://www.jbox.com.br/2026/12/17/moi-dix-mois-anuncia-turne-mundial-em-2027-e-sao-paulo-aparece-na-rota/",
    "summary": "Banda liderada por Mana completa 25 anos com celebração em várias cidades, chegando ao Brasil no fim de novembro.",
@@ -883,14 +983,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "The Top 10 Robert Pattinson Movies",
-   "url": "https://br.ign.com/cosmopolis/158614/the-top-10-robert-pattinson-movies",
-   "summary": "",
-   "img": "https://sm.ign.com/ign_br/gallery/t/the-top-10/the-top-10-robert-pattinson-movies_jdew.jpg",
-   "at": 1797510896000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Reincarnated as a Sword Season 2 ‒ Episode 12",
    "url": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911",
    "summary": "In the end, the various visible growing pains in this anime and its story still make clear that it was, in fact, growing.",
@@ -898,14 +990,6 @@
    "at": 1797510600000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
-   "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-   "summary": "Worldwide release unconfirmed yet. Falcom's annual shareholder meeting brought about a bounty of announcements for Trails fans, with the headliner being the reveal of the 14th…",
-   "img": "https://images.nintendolife.com/52996317879f3/large.jpg",
-   "at": 1797508800000,
-   "source": "Nintendo Life"
   },
   {
    "title": "2ª temporada de The Wrong Way to Use Healing Magic confirma mês de lançamento",
@@ -942,14 +1026,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
-   "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
-   "summary": "A reverse Castlevania? If you haven't heard of ReVamp yet, listen up, because it looks awesome . Launching on both Switch 1 and 2 in Spring 2027 , it's a kind of reverse…",
-   "img": "https://images.nintendolife.com/eb32095e63b5e/large.jpg",
-   "at": 1797506100000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/makoto-shinkai-filme-window-between-us-imagem",
    "summary": "O filme será lançado no Japão em 2027",
@@ -976,14 +1052,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "The Next Two 'Trails' Remakes Have Been Announced",
-   "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-   "summary": "Falcom punch. At its recent shareholder meeting, Falcom president Toshihiro Kondo confirmed that the studio's 'Trails' remake series is being treated to another two entries…",
-   "img": "https://images.nintendolife.com/6d3dbaecebae9/large.jpg",
-   "at": 1797502500000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
    "url": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
    "summary": "Film previous won awards at Fantasia Int'l Film Fest, Nagoya Int'l Animation Film Fest",
@@ -991,14 +1059,6 @@
    "at": 1797501945000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-   "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-   "summary": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in…",
-   "img": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797500910000,
-   "source": "Eurogamer"
   },
   {
    "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
@@ -1035,30 +1095,6 @@
    "at": 1797497620000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
-   "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
-   "summary": "\"Ready to relive your gaming year?\". If you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update. Read the full article…",
-   "img": "https://images.nintendolife.com/3e61520fcef36/large.jpg",
-   "at": 1797486300000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
-   "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-   "summary": "Here's what's included. Konami has announced a new update for Castlevania: Belmont's Curse on the Switch and other platforms. It will be available soon for Switch users. Read the…",
-   "img": "https://images.nintendolife.com/6ff39087bc4c4/large.jpg",
-   "at": 1797473100000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
-   "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-   "summary": "Includes some handy fixes. Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title. This bumps it up to…",
-   "img": "https://images.nintendolife.com/53c2bb6e7e88c/large.jpg",
-   "at": 1797470100000,
-   "source": "Nintendo Life"
   },
   {
    "title": "One Piece: Arco de Wano estreia dublado na Netflix",
@@ -1219,42 +1255,6 @@
    "summary": "A Crunchyroll anunciou um vídeo original animado pelo estúdio P.A. Works para os voos da Delta Air Lines. A produção apresenta a personagem Hime e seus amigos. Shangri-La Frontier…",
    "img": "https://animenew.com.br/wp-content/uploads/2026/12/P.A.-Works-anima-video-da-Crunchyroll-para-voos-da-Delta.webp",
    "at": 1796861969000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-   "url": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer/",
-   "summary": "O anime Shangri-La Frontier divulgou nesta terça-feira (8) o trailer principal de sua terceira temporada, apresentando as músicas-tema interpretadas por Porno Graffitti e HALVES.…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Shangri-La-Frontier-3-revela-musicas-de-abertura-e-encerramento.webp",
-   "at": 1796737544000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Spirit Circle revela novos dubladores e estreia em dezembro",
-   "url": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia/",
-   "summary": "O anime Spirit Circle divulgou seu segundo trailer, novos integrantes do elenco e da equipe de produção. De acordo com o site oficial, a série estreia no dia 27 de dezembro, com…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Spirit-Circle-revela-novos-dubladores-e-estreia-em-dezembro.webp",
-   "at": 1796737318000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Magical Buffs revela novas vozes e música de encerramento",
-   "url": "https://animenew.com.br/magical-buffs-anime-trailer-elenco-netflix/",
-   "summary": "O anime Magical Buffs: The Support Caster is Stronger Than He Realized! divulgou um novo trailer com três integrantes do elenco, a música de encerramento e detalhes sobre sua…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Magical-Buffs-revela-novas-vozes-e-musica-de-encerramento.webp",
-   "at": 1796736880000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Gachiakuta confirma estreia da 2ª temporada em 2027",
-   "url": "https://animenew.com.br/gachiakuta-2-temporada-estreia-2027/",
-   "summary": "O anime Gachiakuta confirmou que sua 2ª temporada estreará em 2027. O anúncio estreou acompanhado por um novo vídeo promocional divulgado nesta terça-feira, 8 de dezembro. Bless…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Gachiakuta-confirma-estreia-da-2a-temporada-em-2027.webp",
-   "at": 1796736547000,
    "cat": "geek",
    "source": "AnimeNew"
   }
