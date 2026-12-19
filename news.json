@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797699957790,
+ "atualizadoEm": 1797715143372,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,48 @@
   }
  ],
  "itens": [
+  {
+   "title": "Anime de Nue's Exorcist revela trailer e mais nomes ao seu elenco de voz",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/anime-nues-exorcist-trailer-shiroha-kyokotsu-elenco",
+   "summary": "Studio Hibari (Tougen Anki) irá produzir a série baseada no mangá da Shonen Jump",
+   "img": "https://a.storyblok.com/f/178900/960x540/11d2c1bc2a/nues-exorcist.jpg",
+   "at": 1797710100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Lossless Scaling ganha nova versão do Frame Generation que promete reduzir ghosting e artefatos nos jogos",
+   "url": "https://www.hardware.com.br/games/lossless-scaling-3-3-lsfg-4-0-frame-generation/",
+   "summary": "Nova versão melhora a qualidade dos frames interpolados, reduz distorções nas bordas e traz menor latência nos multiplicadores mais altos.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/lossless2.webp",
+   "at": 1797708338000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "2ª temporada de Black Clover ganha arte de Yami e Nacht partindo para a batalha",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/anime-black-clover-temporada-2-arte-yami-nacht",
+   "summary": "Você pode conferir os destaques das lutas da temporada atual em um novo vídeo",
+   "img": "https://a.storyblok.com/f/178900/960x540/3fd3118ce4/black-clover-s2-pv.jpg",
+   "at": 1797708300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "GeForce NOW será o primeiro serviço de cloud gaming a ter suporte ao HDR10+",
+   "url": "https://www.hardware.com.br/games/geforce-now-primeiro-servico-cloud-gaming-hdr10-gaming/",
+   "summary": "Parceria entre Samsung e NVIDIA levará HDR dinâmico e ajustes automáticos de imagem ao serviço de jogos em nuvem, dispensando a necessidade de hardware local compatível.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/SAMSUNG-HDR10-PLUS-GEFORCE-NOW-1600x900.webp",
+   "at": 1797703189000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "6 erros que você precisa evitar no competitivo 6v6 de Overwatch",
+   "url": "https://br.ign.com/descontos/158675/6-erros-que-voce-precisa-evitar-no-competitivo-6v6-de-overwatch",
+   "summary": "Quer melhorar no competitivo 6v6 de Overwatch? Conheça seis erros que podem prejudicar suas partidas e saiba como evitá-los.",
+   "img": "https://sm.ign.com/ign_br/blogroll/b/blizzcon-2/blizzcon-2017-new-overwatch-hero-moira-revealed_uv38.jpg",
+   "at": 1797701167000,
+   "source": "IGN Brasil"
+  },
   {
    "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
    "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
@@ -473,15 +515,6 @@
    "source": "AnimeNew"
   },
   {
-   "title": "4ª temporada de JUJUTSU KAISEN estreia em outubro de 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/jujutsu-kaisen-temporada-4-estreia-outubro-2027-primeiro-trailer",
-   "summary": "A nova temporada também ganhou seu primeiro trailer durante o Jump Festa 2027",
-   "img": "https://a.storyblok.com/f/178900/1920x1076/a314d39477/jujutsu-kaisen-season-4-culling-game-part-2-sukuna.png",
-   "at": 1797680700000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "Kagurabachi revela novo trailer, elenco com estreia para 2027",
    "url": "https://animenew.com.br/anime-kagurabachi-estreia-abril-2027/",
    "summary": "O anime Kagurabachi ganhou um novo trailer durante a Jump Festa ’27 além de novidades. O vídeo confirmou a estreia para 3 de abril de 2027, além de apresentar um novo integrante…",
@@ -614,15 +647,6 @@
    "img": "https://images.nintendolife.com/1f45c53d85278/large.jpg",
    "at": 1797648900000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Mega Man: Dual Override ganha data de lançamento e novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/mega-man-dual-override-data-de-lancamento-novo-trailer",
-   "summary": "O vídeo apresenta novos Robot Masters",
-   "img": "https://a.storyblok.com/f/178900/960x542/5beff7925f/mega-man-dual-override-date.jpg",
-   "at": 1797647100000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "GTA 6 é eleito melhor jogo de 2026 pelos fãs do PlayStation; veja todos os vencedores",
@@ -997,14 +1021,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "Lag ou queda de FPS? Descubra o que está prejudicando suas partidas no Fortnite Infinite",
-   "url": "https://br.ign.com/descontos/158670/lag-ou-queda-de-fps-descubra-o-que-esta-prejudicando-suas-partidas-no-fortnite-infinite",
-   "summary": "Fortnite Infinite está travando? Entenda as diferenças entre lag, FPS e perda de pacotes para identificar a origem do problema",
-   "img": "https://sm.ign.com/ign_br/photo/default/fortnite-infinite-launch-8up-social-share-en-1796501228814_1814.jpg",
-   "at": 1797605321000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "007 First Light Sequel Is Now In Development At IO Interactive",
    "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
    "summary": "The name's Bond 2.0. IO Interactive and Amazon MGM Studios have confirmed that a sequel to 007 First Light is now in development. While the first game has yet to hit Switch 2…",
@@ -1054,14 +1070,6 @@
    "source": "PlayStation Blog BR"
   },
   {
-   "title": "GameSir G7 SE: controle sem drift com 40% de desconto para quem joga no PC",
-   "url": "https://www.hardware.com.br/hardware-indica/gamesir-g7-se-controle-sem-drift-com-34-de-desconto-para-quem-joga-no-pc/",
-   "summary": "GameSir G7 SE por R$240: Hall Effect nos analógicos e gatilhos, sem drift, plug and play para Xbox e PC. Vale muito!",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/09/gamesirge.jpg",
-   "at": 1797600781000,
-   "source": "Hardware.com.br"
-  },
-  {
    "title": "J.A. Bayona, de ‘Sociedade da Neve’, vai dirigir filme live-action de ‘Attack on Titan’",
    "url": "https://www.jbox.com.br/2026/12/18/j-a-bayona-de-sociedade-da-neve-vai-dirigir-filme-live-action-de-attack-on-titan/",
    "summary": "Projeto está em desenvolvimento pela Warner Bros.",
@@ -1069,14 +1077,6 @@
    "at": 1797600080000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "Jogo Brasileiro Kukoos: Lost Pets já está disponível para XBOX",
-   "url": "https://www.xbox.com/pt-BR/games/store/kukoos-lost-pets/9ndqz46ztb3w#new_tab",
-   "summary": "The post Jogo Brasileiro Kukoos: Lost Pets já está disponível para XBOX appeared first on Xbox Wire em Português .",
-   "img": "",
-   "at": 1797599260000,
-   "source": "Xbox Wire Brasil"
   },
   {
    "title": "Animê de ‘Star Tripper’ é anunciado para 2027",
