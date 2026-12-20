@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797769094525,
+ "atualizadoEm": 1797794417674,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,431 @@
   }
  ],
  "itens": [
+  {
+   "title": "Crise de memória leva fabricante japonesas a vender PCs gamer novos com RAM recondicionada",
+   "url": "https://www.hardware.com.br/tecnologia/pc-gamer-novo-com-ram-recondicionada-fabricante-japonesa-escassez/",
+   "summary": "Linha lançada no Japão utiliza módulos DDR4 de segunda mão em configurações novas.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2024/12/imagem_2024-12-12_063732080-1200x675.jpg",
+   "at": 1797793960000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Filme HAIKYU!!: VS The Little Giant estreia no Japão dia 4 de junho de 2027 e ganha trailer",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/filme-anime-haikyu-vs-the-little-giant-especial-haikyu-where-monsters-go-trailers-estreia-2027",
+   "summary": "O especial em anime HAIKYU!!: Where Monsters Go também ganhou um novo trailer",
+   "img": "https://a.storyblok.com/f/178900/1507x848/c1fbd351ff/haikyu-vs-the-little-giant-anime-film-teaser.png",
+   "at": 1797793500000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Anime de Mr. Clice ganha nova arte promocional",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/anime-mr-clice-nova-arte",
+   "summary": "O mangá de comédia e espionagem do autor de KochiKame é publicado desde 1985",
+   "img": "https://a.storyblok.com/f/178900/1064x599/ea79412275/mr-clice-teaser-visual-header.png",
+   "at": 1797788700000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Spy x Family confirma 4ª temporada e novo filme",
+   "url": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027/",
+   "summary": "O anime Spy x Family confirmou a estreia de sua quarta temporada para outubro de 2027. A franquia também ganhará um segundo filme original, previsto para o inverno japonês do…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Spy-x-Family-confirma-4a-temporada-e-novo-filme.webp",
+   "at": 1797788564000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Jogo de gerenciamento de cemitérios para PC de graça hoje – resgate agora!",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-gerenciamento-de-cemiterios-para-pc-de-graca-hoje-resgate-agora/",
+   "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 21 de dezembro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/04/Graveyard-Keeper-Gratuito-Tinybuild-Receitas-DLCs-640x400.jpeg",
+   "at": 1797788459000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
+   "summary": "Garanta os principais jogos distribuídos pela Electronic Arts com desconto na Steam nesta oferta por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/EA-Sports-FC-27-Comentarista-IA-640x400.jpeg",
+   "at": 1797788402000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Witch Watch revela estreia da 2ª temporada em 2027",
+   "url": "https://animenew.com.br/witch-watch-2-temporada-outubro-2027/",
+   "summary": "A segunda temporada do anime Witch Watch ganhou uma previsão de estreia para outubro de 2027. O anúncio aconteceu durante o evento Jump Festa ’27, que também divulgou um novo…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Witch-Watch-revela-estreia-da-2a-temporada-em-2027.webp",
+   "at": 1797788113000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+   "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+   "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+   "img": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797787090000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Nintendo patenteia compressão de jogos com IA que reduz arquivos sem perder nenhum dado",
+   "url": "https://www.hardware.com.br/games/compressao-neural-nintendo-transforma-cartuchos-switch-2/",
+   "summary": "Tecnologia usa pequenas redes neurais para prever dados e promete funcionar em hardware de baixo consumo, podendo reduzir o espaço ocupado por jogos em cartuchos e consoles…",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Jogos-de-Nintendo-Switch-2-comecam-a-funcionar-no-Mac-com-Donkey-Kong-Bananza-a-60-FPS.jpg",
+   "at": 1797786999000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "2ª temporada de Akane-banashi ganha trailer, revelando seus temas de abertura e encerramento",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/anime-akane-banashi-temporada-2-trailer-temas-abertura-encerramento-natsuki-hanae-elenco",
+   "summary": "Natsuki Hanae entra para o elenco como a voz de Rokuro Kashiwaya",
+   "img": "https://a.storyblok.com/f/178900/1920x1076/634e130bd5/akane-banashi-season-2-anime-main-trailer.png",
+   "at": 1797785100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Parte 2 da 2ª temporada de Aoashi estreia em abril de 2027",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/aoashi-temporada-2-parte-2-anime-estreia-abril-2027",
+   "summary": "A Crunchyroll transmite o anime baseado no mangá de futebol",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/814c57ffda/aoashi_season2_part1_header.jpg",
+   "at": 1797783300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+   "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+   "summary": "Timey whiney. In an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if…",
+   "img": "https://images.nintendolife.com/9e4416066b58b/large.jpg",
+   "at": 1797782400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "3ª temporada de DAN DA DAN estreia em julho de 2027 e filme é anunciado para 2028",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/dan-da-dan-temporada-3-anime-estreia-julho-2027-filme-2028",
+   "summary": "Ilustrações promocionais da nova temporada e do filme foram divulgadas na Jump Festa",
+   "img": "https://a.storyblok.com/f/178900/960x540/0ce6fb1473/dan-da-dan.jpg",
+   "at": 1797780900000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Pack Resident Evil para Switch 2 em promoção: leve RE 7, Village e Requiem com 16% OFF",
+   "url": "https://www.hardware.com.br/hardware-indica/pack-resident-evil-para-switch-2-em-promocao-leve-re-7-village-e-requiem-com-24-off/",
+   "summary": "Resident Evil Generation Pack para Switch 2 com 16% OFF: leve RE 7, Village e Requiem em um só pacote.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/repack.jpg",
+   "at": 1797780659000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Headset Xbox Edição Limitada Forza Horizon 6 com desconto! Pintura automotiva, resina translúcida e áudio espacial na sua cabeça",
+   "url": "https://www.hardware.com.br/hardware-indica/headset-xbox-edicao-limitada-forza-horizon-6-com-desconto-pintura-automotiva-resina-translucida-e-audio-espacial-na-sua-cabeca/",
+   "summary": "Headset sem fio Xbox Edição Limitada Forza Horizon 6 com 26% OFF na Amazon: áudio espacial, Bluetooth e design automotivo.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/headsetxbox.jpg",
+   "at": 1797780605000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "LEGO Pokémon com Venusaur, Charizard e Blastoise entra em oferta com 33% de desconto na Amazon",
+   "url": "https://www.hardware.com.br/hardware-indica/lego-pokemon-com-venusaur-charizard-e-blastoise-entra-em-oferta/",
+   "summary": "Conjunto reúne os três Pokémon iniciais de Kanto em uma construção de 6.838 peças.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/lego-pokemon-scaled-1600x900.jpg",
+   "at": 1797780304000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+   "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+   "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+   "img": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797780160000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "4ª temporada de SPY x FAMILY estreia em outubro de 2027, com novo filme estreando no inverno japonês de 2027",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/anime-spy-x-family-temporada-4-outubro-2027-segundo-filme-inverno-japones-2027",
+   "summary": "Uma ilustração e uma arte super teaser também foram mostradas na Jump Festa 2027",
+   "img": "https://a.storyblok.com/f/178900/960x540/1424d8f7f2/spy-x-family-season-3.jpg",
+   "at": 1797779700000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Chainsaw Man Devil Crush ganha novo trailer do jogo mobile",
+   "url": "https://animenew.com.br/chainsaw-man-devil-crush-trailer-lancamento-2027/",
+   "summary": "O jogo mobile Chainsaw Man Devil Crush recebeu um novo vídeo durante a Jump Festa 2027. Além disso, a franquia confirmou que o lançamento acontecerá no verão japonês de 2027.…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Chainsaw-Man-Devil-Crush-ganha-novo-trailer-do-jogo-mobile.webp",
+   "at": 1797778783000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "2ª temporada de WITCH WATCH estreia em outubro de 2027 e ganha trailer teaser",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/witch-watch-temporada-2-anime-estreia-outubro-2027-trailer-teaser",
+   "summary": "Todo o elenco principal de voz retorna para a 2ª temporada",
+   "img": "https://a.storyblok.com/f/178900/960x540/9e987386c3/witch-watch-season-2-teaser-trailer.png",
+   "at": 1797778500000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Chained Soldier anuncia Yui Ishikawa no elenco da 3ª temporada",
+   "url": "https://animenew.com.br/chained-soldier-3-temporada-yui-ishikawa/",
+   "summary": "O anime Chained Soldier (Mato Seihei no Slave) confirmou Yui Ishikawa como nova integrante do elenco da terceira temporada. A atriz dará voz a Waruwala Piripenko, comandante da 8ª…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Chained-Soldier-anuncia-Yui-Ishikawa-no-elenco-da-3a-temporada.webp",
+   "at": 1797778260000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Dandadan anuncia estreia da 3ª temporada e filme para 2028",
+   "url": "https://animenew.com.br/dan-da-dan-3-temporada-filme-2028/",
+   "summary": "O anime Dandadan confirmou que sua terceira temporada estreará em julho de 2027. Além disso, a franquia ganhará um filme em 2028, que adaptará o arco Zuma do mangá. Mashle: 3ª…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Dandadan-anuncia-detalhes-da-3a-temporada-e-filme-para-2028.webp",
+   "at": 1797777308000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Próximo jogo dos criadores de Clair Obscur: Expedition 33 pode ter a Lua como cenário",
+   "url": "https://www.hardware.com.br/games/clair-obscur-expedition-33-proximo-jogo/",
+   "summary": "Fãs identificaram mensagens enigmáticas e uma imagem misteriosa em trailer divulgado pela Sandfall Interactive durante o The Game Awards 2026",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Proximo-jogo-dos-criadores-de-Clair-Obscur-Expedition-33-pode-ter-a-Lua-como-cenario.jpg",
+   "at": 1797777269000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Mashle: 3ª temporada revela músicas de abertura e encerramento",
+   "url": "https://animenew.com.br/mashle-3-temporada-musicas-abertura-encerramento/",
+   "summary": "O anime Mashle: Magic and Muscles revelou os artistas responsáveis pelas músicas de abertura e encerramento da terceira temporada, além de divulgar um novo vídeo promocional.…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Mashle-3a-temporada-revela-musicas-de-abertura-e-encerramento.webp",
+   "at": 1797776523000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "2ª temporada de Dark Gathering estreia em julho de 2027 e ganha trailer teaser",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/dark-gathering-temporada-2-anime-estreia-julho-2027-trailer-teaser",
+   "summary": "Akira Ishida dará voz ao Homem do Santuário",
+   "img": "https://a.storyblok.com/f/178900/960x540/7e6d1775bb/dark-gathering-season-2-teaser-trailer.png",
+   "at": 1797776100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Chainsaw Man revela estreia do novo arco para 2027",
+   "url": "https://animenew.com.br/chainsaw-man-assassins-arc-estreia-2027/",
+   "summary": "O anime Chainsaw Man Assassins Arc ganhou um terceiro trailer durante a Jump Festa ’27. O vídeo confirmou que a nova fase da adaptação estreia no verão japonês de 2027.…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Chainsaw-Man-revela-estreia-do-novo-arco-para-2027.webp",
+   "at": 1797776093000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Haikyu!! revela estreia do segundo filme para junho de 2027",
+   "url": "https://animenew.com.br/haikyu-segundo-filme-estreia-junho-2027/",
+   "summary": "O segundo filme da franquia Haikyu!! ganhou um novo trailer e data de estreia. A produção chegará aos cinemas japoneses em 4 de junho de 2027, conforme anunciado na Jump Festa…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Haikyu-revela-estreia-do-segundo-filme-para-junho-de-2027.webp",
+   "at": 1797775621000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Katekyo Hitman Reborn ganha novo projeto de anime",
+   "url": "https://animenew.com.br/novo-anime-reborn-akira-amano/",
+   "summary": "O mangá Reborn! (Katekyo Hitman Reborn), de Akira Amano, ganhará um novo projeto de anime. O anúncio aconteceu durante o evento Jump Festa ’27, que também celebrou os 20 anos da…",
+   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Katekyo-Hitman-Reborn-ganha-novo-projeto-de-anime.webp",
+   "at": 1797775218000,
+   "cat": "geek",
+   "source": "AnimeNew"
+  },
+  {
+   "title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+   "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+   "summary": "Discounted until 2027. As you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a…",
+   "img": "https://images.nintendolife.com/c5f615cebc594/large.jpg",
+   "at": 1797775200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Chainsaw Man – 2º temporada ganha trailer e previsão de estreia",
+   "url": "https://www.intoxianime.com/2026/12/chainsaw-man-2o-temporada-ganha-trailer-e-previsao-de-estreia/",
+   "summary": "... O post Chainsaw Man – 2º temporada ganha trailer e previsão de estreia apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775101000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Dandadan – 3º temporada ganha visual, Data e Anime tem anuncio de Filme",
+   "url": "https://www.intoxianime.com/2026/12/dandadan-3o-temporada-ganha-visual-data-e-anime-tem-anuncio-de-filme/",
+   "summary": "... O post Dandadan – 3º temporada ganha visual, Data e Anime tem anuncio de Filme apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775099000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Haikyuu!! – Filme e OVA ganha trailer e Data de Estreia",
+   "url": "https://www.intoxianime.com/2026/12/haikyuu-filme-e-ova-ganha-trailer-e-data-de-estreia/",
+   "summary": "... O post Haikyuu!! – Filme e OVA ganha trailer e Data de Estreia apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775097000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Spy x Family – Novo Filme Ganha Visual e 4º Temporada Estreia em Outubro",
+   "url": "https://www.intoxianime.com/2026/12/spy-x-family-novo-filme-ganha-visual-e-4o-temporada-estreia-em-outubro/",
+   "summary": "... O post Spy x Family – Novo Filme Ganha Visual e 4º Temporada Estreia em Outubro apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775095000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Reborn! – Shounen clássico da JUMP tem anuncio de Novo Anime",
+   "url": "https://www.intoxianime.com/2026/12/reborn-shounen-classico-da-jump-tem-anuncio-de-novo-anime/",
+   "summary": "... O post Reborn! – Shounen clássico da JUMP tem anuncio de Novo Anime apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775093000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Witch Watch – 2º temporada ganha trailer e Previsão de Estreia",
+   "url": "https://www.intoxianime.com/2026/12/witch-watch-2o-temporada-ganha-trailer-e-previsao-de-estreia/",
+   "summary": "... O post Witch Watch – 2º temporada ganha trailer e Previsão de Estreia apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775092000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "One Piece God Valley – Filme ganha teaser e Data de Estreia",
+   "url": "https://www.intoxianime.com/2026/12/one-piece-god-valley-filme-ganha-teaser-e-data-de-estreia/",
+   "summary": "... O post One Piece God Valley – Filme ganha teaser e Data de Estreia apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775090000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Akane-Banashi – 2º temporada ganha trailer com OP e ED",
+   "url": "https://www.intoxianime.com/2026/12/akane-banashi-2o-temporada-ganha-trailer-com-op-e-ed/",
+   "summary": "... O post Akane-Banashi – 2º temporada ganha trailer com OP e ED apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775088000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Though I Am an Inept – 2º parte da 1º temporada ganha trailer com ED",
+   "url": "https://www.intoxianime.com/2026/12/though-i-am-an-inept-2o-parte-da-1o-temporada-ganha-trailer-com-ed/",
+   "summary": "... O post Though I Am an Inept – 2º parte da 1º temporada ganha trailer com ED apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775087000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Mashle – 3º temporada ganha trailer com OP e ED",
+   "url": "https://www.intoxianime.com/2026/12/mashle-3o-temporada-ganha-trailer-com-op-e-ed/",
+   "summary": "... O post Mashle – 3º temporada ganha trailer com OP e ED apareceu primeiro em IntoxiAnime .",
+   "img": "",
+   "at": 1797775085000,
+   "cat": "geek",
+   "source": "IntoxiAnime"
+  },
+  {
+   "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+   "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+   "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's…",
+   "img": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797774970000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "3ª temporada de MASHLE: MAGIA E MÚSCULOS divulga novo trailer e mais detalhes",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/mashle-magic-and-muscles-temporada-3-anime-trailer-previa-abertura-encerramento",
+   "summary": "A nova temporada estreia em 9 de janeiro de 2027",
+   "img": "https://a.storyblok.com/f/178900/1920x1080/aff2321f1c/mashle-season-3-trailer-hero.png",
+   "at": 1797774300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "REBORN! anuncia novo projeto de anime",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/reborn-novo-projeto-anime",
+   "summary": "O anúncio foi feito durante o Jump Festa 2027",
+   "img": "https://a.storyblok.com/f/178900/960x540/ce28e80a0e/reborn.jpg",
+   "at": 1797773760000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Ator de Saros cogita abandonar os games devido à toxicidade dos jogadores: “Não gosto da comunidade”",
+   "url": "https://www.hardware.com.br/games/ator-saros-abandonar-os-games-toxicidade/",
+   "summary": "Rahul Kohli afirma que a hostilidade contra mulheres e minorias na comunidade gamer prejudicou seu interesse em trabalhar em novos jogos",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Ator-de-Saros-cogita-abandonar-os-games-devido-a-toxicidade-dos-jogadores-Nao-gosto-da-comunidade.jpg",
+   "at": 1797773549000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "3ª temporada de Chained Soldier confirma quem dará voz a Waruwala Piripenko",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/chained-soldier-temporada-3-anime-yui-ishikawa-waruwala-piripenko",
+   "summary": "Masafumi Tamura continua na direção da série",
+   "img": "https://a.storyblok.com/f/178900/960x540/78f8953a5f/chained-soldier-yui-ishikawa-walwala-pilipenko.jpg",
+   "at": 1797773160000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Chainsaw Man Assassins Arc estreia no terceiro trimestre de 2027",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/chainsaw-man-assassins-arc-anime-previsao-temporada-teaser-trailer",
+   "summary": "Um novo teaser trailer também foi divulgado durante o Jump Festa 2027",
+   "img": "https://a.storyblok.com/f/178900/1507x796/b38312dc0d/chainsaw-man-assassins-arc.png",
+   "at": 1797772440000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Tem 92% no Rotten Tomatoes e acabou de chegar à Netflix: este é um dos melhores filmes de terror dos últimos anos",
+   "url": "https://br.ign.com/netflix/158655/tem-92-no-rotten-tomatoes-e-acabou-de-chegar-a-netflix-este-e-um-dos-melhores-filmes-de-terror-dos-u",
+   "summary": "Lançada em 2022 e estrelada por Bill Skarsgård, a produção entrega uma trama imprevisível e de tirar o fôlego",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/blob_b25u.png",
+   "at": 1797771626000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "“DON’T BLEACH MY FIST”, novel spin-off de Bleach, ganhará adaptação em mangá no 2º trimestre de 2027",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-adaptacao-manga-2-trimestre-2027",
+   "summary": "Kento Matsuura (arte de Phantom Seer) irá adaptar para mangá a novel de Ryohgo Narita",
+   "img": "https://a.storyblok.com/f/178900/960x540/e1c138d5e1/dont-bleach-my-fist.png",
+   "at": 1797771300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "ONE PIECE FILM GOD VALLEY revela data de lançamento no Japão",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/one-piece-film-god-valley-anime-filme-data-lancamento-teaser-trailer",
+   "summary": "Um teaser trailer do filme também foi divulgado",
+   "img": "https://a.storyblok.com/f/178900/1948x1096/dc30f8d623/one-piece-film-god-valley-anime-film-teaser.png",
+   "at": 1797770100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+   "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+   "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
+   "img": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797769860000,
+   "source": "Eurogamer"
+  },
   {
    "title": "Valve vem preparando Project Fex há 7 anos: uma ferramenta que poderá rodar jogos do Steam em qualquer lugar",
    "url": "https://br.ign.com/steam/158633/valve-vem-preparando-project-fex-ha-7-anos-uma-ferramenta-que-podera-rodar-jogos-do-steam-em-qualque",
@@ -176,15 +601,6 @@
    "source": "AnimeNew"
   },
   {
-   "title": "Naruto Shadow Rising estreia em 2027 na Shonen Jump",
-   "url": "https://animenew.com.br/naruto-shadow-rising-manga-2027/",
-   "summary": "O universo de Naruto ganhará um novo mangá em 2027. Intitulado Naruto Shadow Rising, o projeto de Masashi Kishimoto terá publicação semanal na revista Weekly Shonen Jump. Mangá…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Naruto-Shadow-Rising-estreia-em-2027-na-Shonen-Jump.webp",
-   "at": 1797723484000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
    "title": "Pokemon’s Promise Of Lifelong Companions Faces A New Test",
    "url": "https://www.gamespot.com/articles/pokemons-promise-of-lifelong-companions-faces-a-new-test/",
    "summary": "Josh Vasquez left a GameStop midnight launch in Pacifica, California on November 18, 2016, with a new Pokemon game in hand and one very specific pocket monster on his mind. After…",
@@ -208,15 +624,6 @@
    "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/lossless2.webp",
    "at": 1797708338000,
    "source": "Hardware.com.br"
-  },
-  {
-   "title": "2ª temporada de Black Clover ganha arte de Yami e Nacht partindo para a batalha",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/anime-black-clover-temporada-2-arte-yami-nacht",
-   "summary": "Você pode conferir os destaques das lutas da temporada atual em um novo vídeo",
-   "img": "https://a.storyblok.com/f/178900/960x540/3fd3118ce4/black-clover-s2-pv.jpg",
-   "at": 1797708300000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "GeForce NOW será o primeiro serviço de cloud gaming a ter suporte ao HDR10+",
@@ -299,57 +706,12 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Anime Phantom Busters revela novo trailer e artes de personagens",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/phantom-busters-anime-trailer-artes-personagens",
-   "summary": "O anime estreia no Japão em 2027",
-   "img": "https://a.storyblok.com/f/178900/1920x1080/34fc212a74/phantom-busters-character-reveal-trailer.png",
-   "at": 1797693480000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "fds - O que esperar de GTA 6 em 2027",
    "url": "https://br.ign.com/grand-theft-auto-vi/158593/fds-o-que-esperar-de-gta-6-em-2027",
    "summary": "DLC? Online? PC? Sucesso em vendas e prêmios , muitos de nós ainda estamos explorando o vasto e denso mundo aberto de GTA 6 , acompanhando a história de Jason e Lucia que se…",
    "img": "https://sm.ign.com/ign_br/feature/w/what-to-ex/what-to-expect-from-gta-6-in-2027_juw6.jpg",
    "at": 1797692601000,
    "source": "IGN Brasil"
-  },
-  {
-   "title": "Anime de Gokigenyo, Ikkyoku Ikaga? estreia em 2027 e ganha teaser e ilustração promocional",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-lancamento-trailer-arte",
-   "summary": "O elenco principal do anime sobre o cotidiano de duas jogadoras de mahjong também foi revelado",
-   "img": "https://a.storyblok.com/f/178900/1460x821/efdd86b583/gokigenyo-ikkyoku-ikaga.jpg",
-   "at": 1797691500000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Anime de Girl meets Rock! ganha primeiro teaser trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/girl-meets-rock-anime-primeiro-teaser-trailer",
-   "summary": "A adaptação do mangá de Kuwahali tem estreia prevista para julho de 2027",
-   "img": "https://a.storyblok.com/f/178900/960x540/0cc6a275c0/girl-meets-rock-teaser-trailer.png",
-   "at": 1797690900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "2ª temporada de Sakamoto Days ganha novo trailer com tema de encerramento de WurtS",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/sakamoto-days-2-temporada-novo-trailer-encerramento-wurts",
-   "summary": "A nova temporada estreia em 18 de janeiro de 2027",
-   "img": "https://a.storyblok.com/f/178900/960x540/1e6f5cd5c8/sakamoto-days-saeason-2-main-trailer-2.png",
-   "at": 1797689100000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "2ª temporada de Oblivion Battery revela ilustração promocional e novos dubladores",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/oblivion-battery-temporada-2-anime-ilustracao-novos-dubladores",
-   "summary": "A nova temporada estreia em abril de 2027",
-   "img": "https://a.storyblok.com/f/178900/960x540/d0452c19a1/oblivion-battery-season2-header.png",
-   "at": 1797689100000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
@@ -368,129 +730,12 @@
    "source": "GameSpot"
   },
   {
-   "title": "Anime de Seven Sleeping Beauties estreia em abril de 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/seven-sleeping-beauties-anime-estreia-abril-2027-teaser-ilustracao-promocional",
-   "summary": "Mankyu dirige o anime de romance nos estúdios Gokumi e AXsiZ SMASH",
-   "img": "https://a.storyblok.com/f/178900/960x540/b9a6df34e2/seven-sleeping-beauties.jpg",
-   "at": 1797688500000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Anime de Magical Sisters Lulutto Lilly divulga clipe da abertura “Swingin’ Magic”",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/magical-sisters-lulutto-lilly-clipe-abertura-swingin-magic",
-   "summary": "O anime sobre idols com poderes mágicos chega ao fim neste fim de semana",
-   "img": "https://a.storyblok.com/f/178900/1920x1080/eb09cf73fe/magical-sisters-lulutto-lilly-swingin-magic.png",
-   "at": 1797686700000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Welcome to Demon School! – Spin-off da Máfia ganha Trailer com OP",
-   "url": "https://www.intoxianime.com/2026/12/welcome-to-demon-school-spin-off-da-mafia-ganha-trailer-com-op/",
-   "summary": "... O post Welcome to Demon School! – Spin-off da Máfia ganha Trailer com OP apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686320000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Nue’s Exorcist – Anime de Ação Sobrenatural ganha Trailer",
-   "url": "https://www.intoxianime.com/2026/12/nues-exorcist-anime-de-acao-sobrenatural-ganha-trailer/",
-   "summary": "... O post Nue’s Exorcist – Anime de Ação Sobrenatural ganha Trailer apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686318000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Kagurabachi – Anime de ação da JUMP ganha trailer e Data de estreia",
-   "url": "https://www.intoxianime.com/2026/12/kagurabachi-anime-de-acao-da-jump-ganha-trailer-e-data-de-estreia/",
-   "summary": "... O post Kagurabachi – Anime de ação da JUMP ganha trailer e Data de estreia apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686267000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
    "title": "Alundra ressurge de forma suspeita no Steam e pode desaparecer em breve",
    "url": "https://www.adrenaline.com.br/games/alundra-ressurge-de-forma-suspeita-no-steam-e-pode-desaparecer-em-breve/",
    "summary": "A versão de Alundra da loja chama a atenção pela baixa qualidade e pela maneira suspeita como é divulgada",
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Alundra-Steam-Port-IA-02-640x400.jpeg",
    "at": 1797686266000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "World Trigger – Reboot ganha teaser e previsão de estreia",
-   "url": "https://www.intoxianime.com/2026/12/world-trigger-reboot-ganha-teaser-e-previsao-de-estreia/",
-   "summary": "... O post World Trigger – Reboot ganha teaser e previsão de estreia apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686266000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Jujutsu Kaisen – 4º temporada ganha Trailer, Data e troca de Diretor",
-   "url": "https://www.intoxianime.com/2026/12/jujutsu-kaisen-4o-temporada-ganha-trailer-data-e-troca-de-diretor/",
-   "summary": "... O post Jujutsu Kaisen – 4º temporada ganha Trailer, Data e troca de Diretor apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686264000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Sakamoto Days – 2º temporada ganha trailer com ED",
-   "url": "https://www.intoxianime.com/2026/12/sakamoto-days-2o-temporada-ganha-trailer-com-ed/",
-   "summary": "... O post Sakamoto Days – 2º temporada ganha trailer com ED apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686263000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Naruto – Novo Mangá novos detalhes e previsão de lançamento",
-   "url": "https://www.intoxianime.com/2026/12/naruto-novo-manga-novos-detalhes-e-previsao-de-lancamento/",
-   "summary": "... O post Naruto – Novo Mangá novos detalhes e previsão de lançamento apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686261000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Akari The Final Boss – Mangá de Ação sobre “Final Boss” no corpo de garota tem anuncio de anime",
-   "url": "https://www.intoxianime.com/2026/12/akari-the-final-boss-manga-de-acao-sobre-final-boss-no-corpo-de-garota-tem-anuncio-de-anime/",
-   "summary": "... O post Akari The Final Boss – Mangá de Ação sobre “Final Boss” no corpo de garota tem anuncio de anime apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686259000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "My Hero Academia tem anuncio de novo Filme Original",
-   "url": "https://www.intoxianime.com/2026/12/my-hero-academia-tem-anuncio-de-novo-filme-original-2/",
-   "summary": "... O post My Hero Academia tem anuncio de novo Filme Original apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686258000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "The Apothecary Diaries – 2º parte da 3º Temporada ganha Teaser e Estreia em Abril",
-   "url": "https://www.intoxianime.com/2026/12/the-apothecary-diaries-2o-parte-da-3o-temporada-ganha-teaser-e-estreia-em-abril/",
-   "summary": "... O post The Apothecary Diaries – 2º parte da 3º Temporada ganha Teaser e Estreia em Abril apareceu primeiro em IntoxiAnime .",
-   "img": "",
-   "at": 1797686256000,
-   "cat": "geek",
-   "source": "IntoxiAnime"
-  },
-  {
-   "title": "Anime de Kagurabachi estreia em 3 de abril de 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/kagurabachi-anime-estreia-3-abril-2027-trailer-ilustracao-promocional",
-   "summary": "O primeiro trailer oficial e uma nova ilustração promocional foram revelados no Jump Festa 2027",
-   "img": "https://a.storyblok.com/f/178900/1920x1080/819cdee7c2/kagurabachi_header.jpg",
-   "at": 1797686100000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
@@ -517,48 +762,12 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "Reboot do anime de World Trigger estreia em outubro de 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/world-trigger-anime-reboot-estreia-outubro-2027",
-   "summary": "A Toei Animation continua responsável pela produção do novo anime",
-   "img": "https://a.storyblok.com/f/178900/1492x839/afe79ba0f0/world-trigger-reboot.png",
-   "at": 1797684300000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "Xbox e Skydance preparam filme de Halo e nova série de Warcraft",
    "url": "https://www.adrenaline.com.br/games/xbox-e-skydance-preparam-filme-de-halo-e-nova-serie-de-warcraft/",
    "summary": "A Xbox não brincou quando afirmou que pretendia expandir suas principais franquias para além do mundo dos games",
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Xbox-Skydance-Halo-Warcraft-02-640x400.jpg",
    "at": 1797684215000,
    "source": "Adrenaline"
-  },
-  {
-   "title": "My Hero Academia tem novo filme anunciado",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/my-hero-academia-anime-filme-anunciado-jump-festa-2027",
-   "summary": "O autor do mangá, Kohei Horikoshi, assume o cargo de “produtor executivo-chefe”",
-   "img": "https://a.storyblok.com/f/178900/1492x841/eb131d50bf/my-hero-academia-5th-movie-teaser.png",
-   "at": 1797683880000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Sakamoto Days revela encerramento da 2ª temporada",
-   "url": "https://animenew.com.br/sakamoto-days-temporada-2-musica-encerramento/",
-   "summary": "A segunda temporada de Sakamoto Days ganhou um novo trailer e uma ilustração promocional durante a Jump Festa ’27. O vídeo também revelou a música de encerramento, intitulada…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Sakamoto-Days-revela-encerramento-da-2a-temporada.webp",
-   "at": 1797683619000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "My Hero Academia anuncia novo filme com história inédita",
-   "url": "https://animenew.com.br/novo-filme-my-hero-academia-historia-original/",
-   "summary": "My Hero Academia (Boku no Hero Academia) terá um novo filme de anime com história original criada por Kōhei Horikoshi, que também assumirá pela primeira vez o cargo de produtor…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/My-Hero-Academia-anuncia-novo-filme-com-historia-inedita.webp",
-   "at": 1797682974000,
-   "cat": "geek",
-   "source": "AnimeNew"
   },
   {
    "title": "Pragmata era tão ruim nos primeiros testes que até funcionários da Capcom criticaram o jogo",
@@ -569,39 +778,12 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Filme em anime Kaiju No. 8: The Final Mission revela ilustração dos personagens",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/filme-anime-kaiju-no-8-the-final-mission-ilustracao-personagens",
-   "summary": "O longa-metragem tem estreia prevista para 2027 no Japão",
-   "img": "https://a.storyblok.com/f/178900/960x540/47d2260403/kaiju-no-8-season-2.jpg",
-   "at": 1797682500000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Mangá Naruto Shadow Rising confirma publicação em 2027 na Shonen Jump",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-trailer-lancamento",
-   "summary": "Um trailer para o mangá também foi divulgado",
-   "img": "https://a.storyblok.com/f/178900/1491x836/4ace8164e2/naruto-shadow-rising-manga-teaser.png",
-   "at": 1797682200000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
    "title": "An Outlast movie is once again in the works",
    "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
    "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more",
    "img": "https://assetsio.gnwcdn.com/digitalfoundry-2014-outlast-face-off-1403876048959.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1797681900000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "2ª temporada de Everyday HOST CLUB estreia em janeiro de 2027 e ganha novo trailer",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/everyday-host-club-segunda-temporada-estreia-janeiro-2027-trailer-ilustracao-promocional",
-   "summary": "O anime também ganhou uma ilustração promocional e revelou novidades sobre o elenco e o tema musical",
-   "img": "https://a.storyblok.com/f/178900/960x540/ba6c0c844e/everyday-host-club-season-2.jpg",
-   "at": 1797681900000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
   },
   {
    "title": "\"Tivemos que reduzir nossas ambições naquela época\": remake de BioShock estava com dificuldades, mas a tecnologia atual é perfeita",
@@ -620,24 +802,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Jujutsu Kaisen 4ª temporada ganha trailer com lançamento para 2027",
-   "url": "https://animenew.com.br/jujutsu-kaisen-4-temporada-outubro-2027/",
-   "summary": "A quarta temporada de Jujutsu Kaisen, intitulada The Culling Game Part 2, ganhou um novo vídeo promocional durante a Jump Festa ’27. A prévia também confirmou dois novos…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Jujutsu-Kaisen-4a-temporada-ganha-trailer-com-lancamento-para-2027.webp",
-   "at": 1797681339000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Kagurabachi revela novo trailer, elenco com estreia para 2027",
-   "url": "https://animenew.com.br/anime-kagurabachi-estreia-abril-2027/",
-   "summary": "O anime Kagurabachi ganhou um novo trailer durante a Jump Festa ’27 além de novidades. O vídeo confirmou a estreia para 3 de abril de 2027, além de apresentar um novo integrante…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Kagurabachi-revela-novo-trailer-elenco-e-estreia-para-2027.webp",
-   "at": 1797680535000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
    "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
    "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
    "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left.…",
@@ -646,48 +810,12 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Last Boss Shōjo Akari ganha anime",
-   "url": "https://animenew.com.br/last-boss-shojo-akari-anime/",
-   "summary": "O mangá Akari The Final Boss Girl (Last Boss Shōjo Akari), escrito por Kiraku Kishima e ilustrado por Aru Sakamune, terá uma adaptação em anime. O anúncio revelou trailer, visual…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Last-Boss-Shojo-Akari-ganha-anime.webp",
-   "at": 1797679829000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
    "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
    "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
    "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
    "at": 1797679695000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Ultimate Exorcist Kiyoshi ganha anime pelo estudio Madhouse",
-   "url": "https://animenew.com.br/ultimate-exorcist-kiyoshi-anime-2028/",
-   "summary": "O mangá Ultimate Exorcist Kiyoshi (Exorcist no Kiyoshi-kun) ganhará uma adaptação em anime com estreia prevista para 2028. O primeiro trailer também confirmou o estúdio Madhouse e…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Ultimate-Exorcist-Kiyoshi-ganha-anime-pelo-estudio-Madhouse.webp",
-   "at": 1797679149000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Phantom Busters ganha novo teaser com visual dos personagens",
-   "url": "https://animenew.com.br/phantom-busters-anime-trailer-personagens/",
-   "summary": "O anime Phantom Busters revelou um novo trailer focado nos personagens durante a Jump Festa 2027. A adaptação do mangá de Neoshoco tem estreia prevista para 2027. Anime de Nue’s…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Phantom-Busters-ganha-novo-teaser-com-visual-dos-personagens.webp",
-   "at": 1797678562000,
-   "cat": "geek",
-   "source": "AnimeNew"
-  },
-  {
-   "title": "Naruto Mobile ganha título e chega em 2027",
-   "url": "https://animenew.com.br/naruto-ninja-duel-lancamento-global-2027/",
-   "summary": "A Bandai Namco revelou o título oficial da versão global de Naruto Mobile. Chamado Naruto: Ninja Duel, o jogo para dispositivos móveis será lançado mundialmente em 2027 e ganhou…",
-   "img": "https://animenew.com.br/wp-content/uploads/2026/12/Naruto-Mobile-ganha-titulo-e-chega-em-2027.webp",
-   "at": 1797678134000,
-   "cat": "geek",
-   "source": "AnimeNew"
   },
   {
    "title": "Jogador de GTA 6 descobriu que Jason está sendo perseguido no Capítulo 1, e os fãs têm uma ideia de quem poderia ser",
@@ -768,14 +896,6 @@
    "img": "https://images.nintendolife.com/553aa57813f09/large.jpg",
    "at": 1797642300000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
-   "summary": "Garanta os principais jogos distribuídos pela Electronic Arts com desconto na Steam nesta oferta por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/EA-Sports-FC-27-Comentarista-IA-640x400.jpeg",
-   "at": 1797635160000,
-   "source": "Adrenaline"
   },
   {
    "title": "Crítica | I Sold My Life For Ten Thousand Yen Per Year | Editora JBC",
@@ -933,132 +1053,12 @@
    "source": "Adrenaline"
   },
   {
-   "title": "Duna: Parte Três: Final explicado",
-   "url": "https://br.ign.com/duna-parte-3/158662/duna-parte-tres-final-explicado",
-   "summary": "O fim da trilogia de Muad'dib Esta matéria contém SPOILERS COMPLETOS de Duna: Parte Três. Duna: Parte Três finalmente chega aos cinemas, concluindo a ambiciosa adaptação,…",
-   "img": "https://sm.ign.com/ign_br/feature/d/dune-part-/dune-part-3-ending-explained_6t5z.jpg",
-   "at": 1797614937000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Moon Studios libera teste de classes para No Rest for the Wicked",
-   "url": "https://www.adrenaline.com.br/games/moon-studios-libera-teste-de-classes-para-no-rest-for-the-wicked/",
-   "summary": "Beta traz uma versão prévia do que virá no lançamento do jogo, sendo o útlimo teste antes da versão 1.0 prevista para março.",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/48-beta-no-rest-for-the-wicked-640x400.jpg",
-   "at": 1797614860000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
    "url": "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/",
    "summary": "Jason, our nonchalant king, has plenty of outfits available to compile in Grand Theft Auto 6 , but there's one staple piece that belongs in every player's wardrobe. While there…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-jason-sweatpants.png?w=300",
    "at": 1797614231000,
    "source": "GameSpot"
-  },
-  {
-   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-   "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-   "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
-   "at": 1797613897000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "The Best Co-Op Games Of 2026 According To Metacritic",
-   "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
-   "summary": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever.…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=300",
-   "at": 1797613230000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
-   "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
-   "summary": "The best of the best. Nintendo is celebrating the holidays in the most festive way it knows how: with a big old eShop sale. The ' Holiday Deals ' sale is now live, bringing…",
-   "img": "https://images.nintendolife.com/ca53cb0d6b530/large.jpg",
-   "at": 1797613200000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-   "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-   "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for…",
-   "img": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797612740000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "007 First Light ganha descontão na Amazon após anúncio de sequência",
-   "url": "https://www.hardware.com.br/artigos/007-first-light-descontao-na-amazon/",
-   "summary": "Edição exclusiva da Amazon para PlayStation 5 inclui embalagem especial e traje clássico de James Bond",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/007-First-Light-ganha-descontao-na-Amazon-apos-anuncio-de-sequencia.jpg",
-   "at": 1797612302000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-   "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-   "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300",
-   "at": 1797612002000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
-   "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
-   "summary": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson . IO boss Hakan…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/007-1.png?w=300",
-   "at": 1797610726000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "All Main Story Deaths In GTA 6",
-   "url": "https://www.gamespot.com/articles/all-main-story-deaths-in-gta-6/",
-   "summary": "Throughout the entire main story in Grand Theft Auto 6 , hundreds of NPCs will meet their doom in one way or another. A majority of these NPCs are unnamed characters who don't…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_16.090yj-lyddyrr.jpg?w=300",
-   "at": 1797610222000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-   "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-   "summary": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth…",
-   "img": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797610190000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-   "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-   "summary": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT,…",
-   "img": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797609410000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
-   "summary": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride.…",
-   "img": "https://images.nintendolife.com/916d26fb06108/large.jpg",
-   "at": 1797606900000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-   "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
-   "summary": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more",
-   "img": "https://assetsio.gnwcdn.com/007-secuela.webp?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797606190000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Próxima semana em XBOX: novos jogos de 21 a 25 de dezembro",
-   "url": "https://news.xbox.com/pt-br/2026/12/18/proxima-semana-em-xbox-novos-jogos-de-21-a-25-de-dezembro/",
-   "summary": "The post Próxima semana em XBOX: novos jogos de 21 a 25 de dezembro appeared first on Xbox Wire em Português .",
-   "img": "",
-   "at": 1797606026000,
-   "source": "Xbox Wire Brasil"
   },
   {
    "title": "LiSA é confirmada para o Anime Friends de 2027",
