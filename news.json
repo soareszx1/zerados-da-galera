@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797907245866,
+ "atualizadoEm": 1797934490819,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -79,6 +79,80 @@
  ],
  "itens": [
   {
+   "title": "Fallout da vida real? Especialista em energia nuclear explica quanto tempo ficar em um bunker em caso de desastre",
+   "url": "https://br.ign.com/fallout-serie/158714/fallout-da-vida-real-especialista-em-energia-nuclear-explica-quanto-tempo-ficar-em-um-bunker-em-caso",
+   "summary": "A realidade científica é radicalmente diferente do que vemos nos jogos e na série Embora o imaginário coletivo muitas vezes visualize comunidades inteiras sobrevivendo sob a…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_ta5s.jpg",
+   "at": 1797933800000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+   "url": "https://www.eurogamer.net/marathon-best-of-2026",
+   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, an…",
+   "img": "https://assetsio.gnwcdn.com/best-of-2026-header-marathon.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797933600000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+   "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted…",
+   "img": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "at": 1797933340000,
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
+   "summary": "Angel Next Door Spoils Me Rotten season 2's Chihiro Kumano helms anime at 100studio × NAMU Animation",
+   "img": "",
+   "at": 1797933258000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "A LEGO tinha dois insetos na impressora; agora as pessoas estão encontrando contornos de moscas nos manuais de instrução",
+   "url": "https://br.ign.com/lego/158713/a-lego-tinha-dois-insetos-na-impressora-agora-as-pessoas-estao-encontrando-contornos-de-moscas-nos-m",
+   "summary": "Deu bug, literalmente Quando a LEGO imprimiu as instruções para o conjunto atual do Bob Esponja, duas moscas causaram problemas e os fãs estão sentindo os efeitos.",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_wtm2.jpg",
+   "at": 1797930201000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
+   "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+   "summary": "Did you play any of these games? It's that time of year when everyone announces their favourite games, and as usual, the review aggregate website Metacritic is back at it with…",
+   "img": "https://images.nintendolife.com/f4a8efe8681d7/large.jpg",
+   "at": 1797921000000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
+   "summary": "Akihiko Kondo donated 5,000,039 yen (about US$31,000) to Sapporo",
+   "img": "",
+   "at": 1797915540000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+   "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+   "summary": "Here are the best-selling games of November in the US. November was a huge month in video game history ( and also on the Switch 2 ), and we've now got a look at the US chart data.…",
+   "img": "https://images.nintendolife.com/e579e5955660a/large.jpg",
+   "at": 1797910200000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Seu jogo está engasgando? Ferramenta gratuita ajuda a descobrir o motivo",
+   "url": "https://www.adrenaline.com.br/softwares/seu-jogo-esta-engasgando-ferramenta-gratuita-ajuda-a-descobrir-o-motivo/",
+   "summary": "Stuttometer diagnostica stutter e frame pacing no Windows 10 e 11, grava relatórios JSON e usa 24 MB de RAM no modo CLI!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/08/nova-radeon-rx-9060-e-oficial-mas-so-estara-disponivel-em-sistemas-selecionados-cover-Copia-640x400.jpg",
+   "at": 1797908340000,
+   "source": "Adrenaline"
+  },
+  {
    "title": "Linux finalmente libera HDMI 2.1 para GPUs AMD e supera antiga limitação para jogos",
    "url": "https://www.adrenaline.com.br/softwares/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos/",
    "summary": "Kernel Linux 7.4 habilita HDMI 2.1 por padrão em GPUs AMD e amplia suporte a chips Apple M4, Snapdragon X2 e controles do Switch 2!",
@@ -103,8 +177,8 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
-   "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+   "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+   "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
    "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .…",
    "img": "https://images.nintendolife.com/4732d7102754c/large.jpg",
    "at": 1797903000000,
@@ -490,30 +564,12 @@
    "source": "Anime News Network"
   },
   {
-   "title": "Mushoku Tensei: Jobless Reincarnation Volumes 7-9 Light Novel Review",
-   "url": "https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824",
-   "summary": "I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of non-functional genitalia.",
-   "img": "",
-   "at": 1797872400000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
    "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
    "summary": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no,…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300",
    "at": 1797870737000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Devils' Crest ‒ Episode 8",
-   "url": "https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071",
-   "summary": "From the moment our heroes were unable to log out, what was going on was pretty obvious.",
-   "img": "",
-   "at": 1797870600000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Papel misterioso de Noah Jupe em Vingadores: Guerras Secretas pode ter sido confirmado",
@@ -803,22 +859,6 @@
    "source": "Adrenaline"
   },
   {
-   "title": "One Piece Film God Valley tem teaser e data de estreia revelados",
-   "url": "https://br.ign.com/one-piece-2/158696/one-piece-film-god-valley-tem-teaser-e-data-de-estreia-revelados",
-   "summary": "Mais detalhes do longa foram divulgados na Jump Festa 27 O filme One Piece God Valley ganhou mais detalhes durante a Jump Festa 27, incluindo uma data de lançamento nos cinemas e…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-091313-0000_eres.jpg",
-   "at": 1797855649000,
-   "source": "IGN Brasil"
-  },
-  {
-   "title": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
-   "url": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la",
-   "summary": "Mais detalhes de Shadow Rising foram revelados Masashi Kishimoto revelou os primeiros detalhes da trama do novo mangá de Naruto , ao mesmo tempo em que prometeu um plano de…",
-   "img": "https://sm.ign.com/ign_br/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_cmef.jpg",
-   "at": 1797855082000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Jogos da PlayStation em oferta na Nuuvem; até 80% de desconto",
    "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-playstation-em-oferta-na-nuuvem-ate-80-de-desconto-3/",
    "summary": "Os interessados podem aproveitar as ofertas da Nuuvem e adquirir seus jogos preferidos da lista por tempo limitado",
@@ -849,14 +889,6 @@
    "img": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1797853500000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Epic vai proibir que Fortnite seja usado para treinar inteligência artificial",
-   "url": "https://www.adrenaline.com.br/games/epic-vai-proibir-que-fortnite-seja-usado-para-treinar-inteligencia-artificial/",
-   "summary": "Em um momento no qual Fortnite usa cada vez mais IA, a Epic Games quer protegê-lo de ser copiado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Epic-Fortnite-Treinamento-IA-01-640x400.jpeg",
-   "at": 1797851813000,
-   "source": "Adrenaline"
   },
   {
    "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
@@ -1065,14 +1097,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Nintendo patenteia compressão de jogos com IA que reduz arquivos sem perder nenhum dado",
-   "url": "https://www.hardware.com.br/games/compressao-neural-nintendo-transforma-cartuchos-switch-2/",
-   "summary": "Tecnologia usa pequenas redes neurais para prever dados e promete funcionar em hardware de baixo consumo, podendo reduzir o espaço ocupado por jogos em cartuchos e consoles…",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Jogos-de-Nintendo-Switch-2-comecam-a-funcionar-no-Mac-com-Donkey-Kong-Bananza-a-60-FPS.jpg",
-   "at": 1797786999000,
-   "source": "Hardware.com.br"
-  },
-  {
    "title": "2ª temporada de Akane-banashi ganha trailer, revelando seus temas de abertura e encerramento",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/anime-akane-banashi-temporada-2-trailer-temas-abertura-encerramento-natsuki-hanae-elenco",
    "summary": "Natsuki Hanae entra para o elenco como a voz de Rokuro Kashiwaya",
@@ -1091,14 +1115,6 @@
    "source": "Crunchyroll Notícias"
   },
   {
-   "title": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
-   "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
-   "summary": "Timey whiney. In an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if…",
-   "img": "https://images.nintendolife.com/9e4416066b58b/large.jpg",
-   "at": 1797782400000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "3ª temporada de DAN DA DAN estreia em julho de 2027 e filme é anunciado para 2028",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/dan-da-dan-temporada-3-anime-estreia-julho-2027-filme-2028",
    "summary": "Ilustrações promocionais da nova temporada e do filme foram divulgadas na Jump Festa",
@@ -1106,22 +1122,6 @@
    "at": 1797780900000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Pack Resident Evil para Switch 2 em promoção: leve RE 7, Village e Requiem com 16% OFF",
-   "url": "https://www.hardware.com.br/hardware-indica/pack-resident-evil-para-switch-2-em-promocao-leve-re-7-village-e-requiem-com-24-off/",
-   "summary": "Resident Evil Generation Pack para Switch 2 com 16% OFF: leve RE 7, Village e Requiem em um só pacote.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/repack.jpg",
-   "at": 1797780659000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "Headset Xbox Edição Limitada Forza Horizon 6 com desconto! Pintura automotiva, resina translúcida e áudio espacial na sua cabeça",
-   "url": "https://www.hardware.com.br/hardware-indica/headset-xbox-edicao-limitada-forza-horizon-6-com-desconto-pintura-automotiva-resina-translucida-e-audio-espacial-na-sua-cabeca/",
-   "summary": "Headset sem fio Xbox Edição Limitada Forza Horizon 6 com 26% OFF na Amazon: áudio espacial, Bluetooth e design automotivo.",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/headsetxbox.jpg",
-   "at": 1797780605000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Chainsaw Man – 2º temporada ganha trailer e previsão de estreia",
