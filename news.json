@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1797887048390,
+ "atualizadoEm": 1797907245866,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,207 @@
   }
  ],
  "itens": [
+  {
+   "title": "Linux finalmente libera HDMI 2.1 para GPUs AMD e supera antiga limitação para jogos",
+   "url": "https://www.adrenaline.com.br/softwares/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos/",
+   "summary": "Kernel Linux 7.4 habilita HDMI 2.1 por padrão em GPUs AMD e amplia suporte a chips Apple M4, Snapdragon X2 e controles do Switch 2!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/linux-finalmente-libera-hdmi-2-1-para-gpus-amd-e-supera-antiga-limitacao-para-jogos-cover-640x400.jpg",
+   "at": 1797906816000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Nova IA da OpenAI cria dois jogos em duas semanas e projeta processador do zero",
+   "url": "https://www.adrenaline.com.br/ia/nova-ia-da-openai-cria-dois-jogos-em-duas-semanas-e-projeta-processador-do-zero/",
+   "summary": "Voyager dá a parceiros acesso ao GPT-Ada, que projeta chips, jogos 3D e robôs. Entre os parceiros estão AMD, Epic Games e Shopify!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/nova-ia-da-openai-cria-dois-jogos-em-duas-semanas-e-projeta-processador-do-zero-cover-640x400.jpg",
+   "at": 1797905300000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
+   "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+   "summary": "\"Stylish outfits are now being added\". If you like Cup Noodles and also happen to be a fan of Capcom's new game Pragmata , this latest collab might be of interest. It was actually…",
+   "img": "https://images.nintendolife.com/c7dc9562f731b/large.jpg",
+   "at": 1797904800000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+   "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+   "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 .…",
+   "img": "https://images.nintendolife.com/4732d7102754c/large.jpg",
+   "at": 1797903000000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Jogos de PC por menos de R$ 15 em oferta de fim de ano; até 95% de desconto",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-por-menos-de-15-reais-fim-de-ano/",
+   "summary": "Os interessados podem aproveitar as ofertas para grandes jogos na Promoção de Fim de Ano da Epic Games por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition-640x400.webp",
+   "at": 1797902698000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Coleção 30 anos disponível! Blister Triplo Pokémon TCG surge em estoque em loja oficial na Amazon",
+   "url": "https://br.ign.com/descontos/158721/colecao-30-anos-disponivel-blister-triplo-pokemon-tcg-surge-em-estoque-em-loja-oficial-na-amazon",
+   "summary": "Três boosters, carta promocional laminada e adesivos temáticos: escolha entre Lucario e Exeggutor de Alola, conheça as novidades da edição comemorativa e leve o seu pela loja…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/ign-13_d187.jpg",
+   "at": 1797901941000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+   "summary": "Final volume ships on February 18",
+   "img": "",
+   "at": 1797901200000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+   "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+   "summary": "Switch 1 & 2 players can now adventure together. Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive…",
+   "img": "https://images.nintendolife.com/5127b1ca03df0/large.jpg",
+   "at": 1797900900000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
+   "summary": "Both manga planned to resume in February",
+   "img": "",
+   "at": 1797897600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+   "summary": "Horror manga debuted in November 2025",
+   "img": "",
+   "at": 1797894000000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Anime de The Fledgling Demon Lord's Starter Shop revela quatro novos nomes no elenco de voz",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-anime-quatro-novos-dubladores",
+   "summary": "A Crunchyroll transmitirá o anime simultaneamente na temporada de janeiro de 2027",
+   "img": "https://a.storyblok.com/f/178900/1460x821/cb38f25fb5/the_fledgling_demon_lords_starter_shop_header.jpg",
+   "at": 1797893100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "PlayStation inicia Promoção de Férias; grandes jogos em oferta",
+   "url": "https://www.adrenaline.com.br/games/playstation/playstation-inicia-promocao-de-ferias-grandes-jogos-em-oferta/",
+   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/08/resident-evil-requiem-5-640x400.webp",
+   "at": 1797891426000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Um dos exclusivos de PS5 mais comentados do ano, Marvel’s Wolverine está por menos de R$ 200",
+   "url": "https://br.ign.com/descontos/158720/um-dos-exclusivos-de-ps5-mais-comentados-do-ano-marvels-wolverine-esta-por-menos-de-r-200",
+   "summary": "Edição física está em oferta no Mercado Livre",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_evrx.jpg",
+   "at": 1797891235000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "GTA 6 Has The Best Wheelchair Action Sequence Since Wolfenstein 2",
+   "url": "https://www.gamespot.com/articles/gta-6-has-the-best-wheelchair-action-sequence-since-wolfenstein-2/",
+   "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Released nearly a decade apart, Grand Theft…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-wheelchair-scene.jpg?w=300",
+   "at": 1797890400000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "BookWalker Expands Catalog with HERO'S INC. Titles",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
+   "summary": "Idol Liberty , Bitter & Sweet , SWORDGAI , SOUL ReVIVER added",
+   "img": "",
+   "at": 1797890400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "GTA 6 Players May Have Discovered Leonida’s Own Version Of Atlantis",
+   "url": "https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/",
+   "summary": "There are secrets within secrets and mysteries that lead to new mysteries in Grand Theft Auto 6 . One recent discovery involves underwater ruins off the coast of Leonida, with…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-atlantis-underwater-ruins-.jpg?w=300",
+   "at": 1797889660000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Pokemon Go January 2027 Events: Raid Schedule, Spotlight Hours, Pokemon Debuts, And More",
+   "url": "https://www.gamespot.com/articles/pokemon-go-january-2027-events-raid-schedule-spotlight-hours-pokemon-debuts-and-more/",
+   "summary": "Pokemon Go 's Daydream Destinations season rolls on in January with a new lineup of events to look forward to. The mobile game has a slew of big activities lined up over the…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/PoGo-2027.jpg?w=300",
+   "at": 1797889441000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+   "summary": "Beta version of service launched on December 9",
+   "img": "",
+   "at": 1797888600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Power bank i2GO de 10.000 mAh por menos de R$ 70 no Mercado Livre",
+   "url": "https://br.ign.com/descontos/158719/power-bank-i2go-de-10000-mah-por-menos-de-r-70-no-mercado-livre",
+   "summary": "Carregador portátil tem duas portas USB-A e uma USB-C e pode recarregar até três aparelhos ao mesmo tempo",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/i2go-plus-10000mah-capa-1280x720_6k5m.jpg",
+   "at": 1797888563000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Qual é o pior jogo de 2026? Metacritic revela top 10 das piores pontuações do ano",
+   "url": "https://www.adrenaline.com.br/games/qual-e-o-pior-jogo-de-2026-metacritic-revela-top-10-das-piores-pontuacoes-do-ano/",
+   "summary": "Em meio às listas de melhores de 2026, o Metacritic revela quais jogos é melhor esquecer do ano que passou",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Metacritic-Pior-Jogo-2026-640x400.jpeg",
+   "at": 1797888420000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Segundo cour de From Far Away estreia em 3 de janeiro",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/21/from-far-away-anime-segundo-cour-estreia-3-janeiro",
+   "summary": "A adaptação do shojo de fantasia está disponível na Crunchyroll",
+   "img": "https://a.storyblok.com/f/178900/1460x821/90a501acd5/from-far-away-second-cour.png",
+   "at": 1797888300000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "Qual raid de WoW Forever combina mais com o seu grupo?",
+   "url": "https://br.ign.com/descontos/158690/qual-raid-de-wow-forever-combina-mais-com-o-seu-grupo",
+   "summary": "Compare as novas raids de WoW Forever e descubra qual combina mais com a experiência, disponibilidade e objetivos do seu grupo",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-21-080749_17zy.png",
+   "at": 1797887199000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Anime de Magical Buffs: The Support Caster is Stronger Than He Realized! revela três novos nomes no elenco",
+   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/21/magical-buffs-anime-tres-nomes-elenco-de-voz",
+   "summary": "A adaptação em anime das light novels de fantasia chega à Crunchyroll em janeiro",
+   "img": "https://a.storyblok.com/f/178900/1460x821/30519c335b/magical_buffs_heidemarie_header.jpg",
+   "at": 1797887100000,
+   "cat": "geek",
+   "source": "Crunchyroll Notícias"
+  },
+  {
+   "title": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
+   "summary": "Companies aim to release 1st titles internationally in 2027",
+   "img": "",
+   "at": 1797886800000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
   {
    "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12",
    "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
@@ -323,15 +524,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "Voice Actor Keiichi Noda Dies at 83",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
-   "summary": "Noda died on December 4 due to aortic dissection",
-   "img": "",
-   "at": 1797870386000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "‘Reborn!’ tem novo animê oficialmente anunciado",
    "url": "https://www.jbox.com.br/2026/12/21/reborn-tem-novo-anime-oficialmente-anunciado/",
    "summary": "Ainda não foram divulgados detalhes sobre a nova produção, nem mesmo se será uma continuação.",
@@ -339,15 +531,6 @@
    "at": 1797870107000,
    "cat": "geek",
    "source": "JBox"
-  },
-  {
-   "title": "Japanese Animation TV Ranking, December 7-13",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
-   "summary": "The Apothecary Diaries anime's Itsuwari no Hime to Saigo no Butai special earns 7.3%, ranks 2nd",
-   "img": "",
-   "at": 1797869700000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Demo de Stranger Than Heaven é criticado por ritmo e áudio",
@@ -389,15 +572,6 @@
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/BOTY_OnimushaSound_V1.jpg?w=300",
    "at": 1797868800000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
-   "summary": "1st new anime song for Yuki Kajiura, Yuuka Nanri under FictionJunction YUUKA name in almost 20 years",
-   "img": "",
-   "at": 1797868735000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "‘Tekka Superchef Mesiaga-Lade’ estreia em fevereiro",
@@ -449,30 +623,12 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Blue Box Season 2 ‒ Episode 11",
-   "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-   "summary": "Hina had to confront what is going on between Taiki and Chinatsu sooner or later, though, if for no other reason than to provide a narrative justification for Hina to keep showing…",
-   "img": "",
-   "at": 1797867000000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That “The Legend Will Never Die”",
    "url": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
    "summary": "December 21 marks the 30th anniversary of SoulCalibur--first released in Japan as Soul Edge--Bandai Namco's beloved fighting game franchise, which has been missing in action for…",
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Soul-Calibur-6.jpg?w=300",
    "at": 1797866489000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Korean Webtoon Industry Revenue Rises 8.3% in 2025",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/korean-webtoon-industry-revenue-rises-8.3-percent-in-2025/.245075",
-   "summary": "2026 Webtoon Industry Survey also reports on AI usage, most common genres, creator workhours & salaries",
-   "img": "",
-   "at": 1797866100000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Xbox anuncia filme de Halo e série de Warcraft com produtores de Fallout e Westworld",
@@ -540,15 +696,6 @@
    "source": "GameSpot"
   },
   {
-   "title": "Black Clover Season 2 ‒ Episode 182",
-   "url": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-182/.245033",
-   "summary": "The big and epic battle against Lucifero is, well, big. And epic. And about what you expect it to be.",
-   "img": "",
-   "at": 1797863400000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Mod faz GTA 6 atingir até 120FPS no PS5 Pro com geração de quadros",
    "url": "https://www.adrenaline.com.br/games/playstation/mod-faz-gta-6-atingir-ate-120fps-no-ps5-pro-com-geracao-de-quadros/",
    "summary": "Modders levam geração de frames para GTA 6 no PS5 com FGNG, usando AMD FSR 3.1 ou até Lossless Scaling",
@@ -565,14 +712,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
-   "url": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/",
-   "summary": "One of PlayStation's social media channels deleted a post about physical games recently after getting heavily ratioed due to the very real reality that Sony is set to kill off…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/PS.png?w=300",
-   "at": 1797861802000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Oportunidade! Marvel’s Wolverine fica por menos de R$180 com desconto e cupom",
    "url": "https://www.hardware.com.br/hardware-indica/oportunidade-marvels-wolverine-fica-por-menos-de-r180-com-desconto-e-cupom/",
    "summary": "Marvel’s Wolverine por R$179 pode ser o preço certo para o jogo. Combate brutal no PS5 para os fãs do herói.",
@@ -581,28 +720,12 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Highguard Is The Most 2026 Game Of The Year",
-   "url": "https://www.gamespot.com/articles/highguard-is-the-most-2026-game-of-the-year/",
-   "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Remember Highguard? I do. Despite coming…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Highguard.jpg?w=300",
-   "at": 1797861600000,
-   "source": "GameSpot"
-  },
-  {
    "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
    "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
    "summary": "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was…",
    "img": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1797861550000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
-   "url": "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/",
-   "summary": "Dunesday hit the box office this weekend, as the combined pull of Avengers: Doomsday and Dune: Part Three broke new records. In the US, Doomsday opened to an eye-watering $365…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Doomsday.jpg?w=300",
-   "at": 1797859984000,
-   "source": "GameSpot"
   },
   {
    "title": "Amazon traz GameSir Nova Lite por menos de R$148: o controle sem drift que funciona em tudo",
@@ -728,14 +851,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "iPhone 16e de 128 GB despenca de preço em oferta de Natal na Amazon",
-   "url": "https://br.ign.com/descontos/158691/iphone-16e-de-128-gb-despenca-de-preco-em-oferta-de-natal-na-amazon",
-   "summary": "Smartphone da Apple tem tela OLED de 6,1 polegadas, chip A18 e câmera Fusion de 48 MP",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_8gmv.jpg",
-   "at": 1797853407000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Epic vai proibir que Fortnite seja usado para treinar inteligência artificial",
    "url": "https://www.adrenaline.com.br/games/epic-vai-proibir-que-fortnite-seja-usado-para-treinar-inteligencia-artificial/",
    "summary": "Em um momento no qual Fortnite usa cada vez mais IA, a Epic Games quer protegê-lo de ser copiado",
@@ -744,28 +859,12 @@
    "source": "Adrenaline"
   },
   {
-   "title": "Bex & Bogg: como enfrentar o novo herói de Dota 2 sem cair nas próprias armadilhas",
-   "url": "https://br.ign.com/descontos/158689/bex-bogg-como-enfrentar-o-novo-heroi-de-dota-2-sem-cair-nas-proprias-armadilhas",
-   "summary": "Aprenda a enfrentar Bex & Bogg em Dota 2, evitar o acúmulo de Madness e reduzir o impacto do novo herói nas teamfights.",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/wallpaper-bex-campfire-large_ma9t.png",
-   "at": 1797850862000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
    "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
    "summary": "A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed calls for a new entry in the series.…",
    "img": "https://assetsio.gnwcdn.com/soul-calibur-6-mitsurigi.jpg?width=690&quality=85&format=jpg&auto=webp",
    "at": 1797848310000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Quanto tempo leva para zerar a história de GTA 6 e alcançar 100% de conclusão?",
-   "url": "https://br.ign.com/grand-theft-auto-vi/158649/quanto-tempo-leva-para-zerar-a-historia-de-gta-6-e-alcancar-100-de-conclusao",
-   "summary": "Várias e várias horas muito bem aproveitadas Descubra a estimativa da duração de GTA VI, seja para uma jogatina direta ou para alcançar 100% de conclusão.",
-   "img": "https://sm.ign.com/ign_br/photo/default/grand-theft-auto-vi-20261115231444-1794995516103_rk77.jpg",
-   "at": 1797847230000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
@@ -782,14 +881,6 @@
    "img": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
    "at": 1797845350000,
    "source": "Eurogamer"
-  },
-  {
-   "title": "Os japoneses coletaram mais de 6 milhões de celulares e toneladas de lixo eletrônico para fazer as medalhas dos Jogos Olímpicos",
-   "url": "https://br.ign.com/tech/158648/os-japoneses-coletaram-mais-de-6-milhoes-de-celulares-e-toneladas-de-lixo-eletronico-para-fazer-as-m",
-   "summary": "Preparação para as Olimpíadas também pode ser ecologicamente correta Milhões de peças de equipamento foram recicladas, recuperando os metais necessários para produzir medalhas…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_5m62.jpg",
-   "at": 1797843627000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
@@ -904,14 +995,6 @@
    "source": "AnimeNew"
   },
   {
-   "title": "Persona 4 Revival vai exigir bem mais do que seus antecessores no PC",
-   "url": "https://www.adrenaline.com.br/games/persona-4-revival-vai-exigir-bem-mais-do-que-seus-antecessores-no-pc/",
-   "summary": "Os requisitos de Persona 4 Revival foram revelados pela descrição do game no Steam",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Persona-4-Revival-Requisitos-PC-640x400.jpg",
-   "at": 1797800968000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Jump Festa 2027: Todas as grandes novidades anunciadas no evento!",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/jump-festa-2027-resumo",
    "summary": "4ª temporada de JUJUTSU KAISEN, filme de DAN DA DAN e muito, mas muito mais!",
@@ -972,22 +1055,6 @@
    "at": 1797788564000,
    "cat": "geek",
    "source": "AnimeNew"
-  },
-  {
-   "title": "Jogo de gerenciamento de cemitérios para PC de graça hoje – resgate agora!",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-gerenciamento-de-cemiterios-para-pc-de-graca-hoje-resgate-agora/",
-   "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-os até o dia 21 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/04/Graveyard-Keeper-Gratuito-Tinybuild-Receitas-DLCs-640x400.jpeg",
-   "at": 1797788459000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Jogos da Electronic Arts em oferta na Steam com EA FC 27 por R$ 119 e mais",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-electronic-arts-em-oferta-na-steam-com-ea-fc-27-por-r-119-e-mais/",
-   "summary": "Garanta os principais jogos distribuídos pela Electronic Arts com desconto na Steam nesta oferta por tempo limitado",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/11/EA-Sports-FC-27-Comentarista-IA-640x400.jpeg",
-   "at": 1797788402000,
-   "source": "Adrenaline"
   },
   {
    "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
@@ -1057,57 +1124,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-   "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-   "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
-   "img": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797780160000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "4ª temporada de SPY x FAMILY estreia em outubro de 2027, com novo filme estreando no inverno japonês de 2027",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/anime-spy-x-family-temporada-4-outubro-2027-segundo-filme-inverno-japones-2027",
-   "summary": "Uma ilustração e uma arte super teaser também foram mostradas na Jump Festa 2027",
-   "img": "https://a.storyblok.com/f/178900/960x540/1424d8f7f2/spy-x-family-season-3.jpg",
-   "at": 1797779700000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "2ª temporada de WITCH WATCH estreia em outubro de 2027 e ganha trailer teaser",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/witch-watch-temporada-2-anime-estreia-outubro-2027-trailer-teaser",
-   "summary": "Todo o elenco principal de voz retorna para a 2ª temporada",
-   "img": "https://a.storyblok.com/f/178900/960x540/9e987386c3/witch-watch-season-2-teaser-trailer.png",
-   "at": 1797778500000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Próximo jogo dos criadores de Clair Obscur: Expedition 33 pode ter a Lua como cenário",
-   "url": "https://www.hardware.com.br/games/clair-obscur-expedition-33-proximo-jogo/",
-   "summary": "Fãs identificaram mensagens enigmáticas e uma imagem misteriosa em trailer divulgado pela Sandfall Interactive durante o The Game Awards 2026",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Proximo-jogo-dos-criadores-de-Clair-Obscur-Expedition-33-pode-ter-a-Lua-como-cenario.jpg",
-   "at": 1797777269000,
-   "source": "Hardware.com.br"
-  },
-  {
-   "title": "2ª temporada de Dark Gathering estreia em julho de 2027 e ganha trailer teaser",
-   "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/20/dark-gathering-temporada-2-anime-estreia-julho-2027-trailer-teaser",
-   "summary": "Akira Ishida dará voz ao Homem do Santuário",
-   "img": "https://a.storyblok.com/f/178900/960x540/7e6d1775bb/dark-gathering-season-2-teaser-trailer.png",
-   "at": 1797776100000,
-   "cat": "geek",
-   "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
-   "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
-   "summary": "Discounted until 2027. As you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a…",
-   "img": "https://images.nintendolife.com/c5f615cebc594/large.jpg",
-   "at": 1797775200000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Chainsaw Man – 2º temporada ganha trailer e previsão de estreia",
    "url": "https://www.intoxianime.com/2026/12/chainsaw-man-2o-temporada-ganha-trailer-e-previsao-de-estreia/",
    "summary": "... O post Chainsaw Man – 2º temporada ganha trailer e previsão de estreia apareceu primeiro em IntoxiAnime .",
@@ -1169,22 +1185,6 @@
    "at": 1797775090000,
    "cat": "geek",
    "source": "IntoxiAnime"
-  },
-  {
-   "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-   "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-   "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's…",
-   "img": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1797774970000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Ator de Saros cogita abandonar os games devido à toxicidade dos jogadores: “Não gosto da comunidade”",
-   "url": "https://www.hardware.com.br/games/ator-saros-abandonar-os-games-toxicidade/",
-   "summary": "Rahul Kohli afirma que a hostilidade contra mulheres e minorias na comunidade gamer prejudicou seu interesse em trabalhar em novos jogos",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Ator-de-Saros-cogita-abandonar-os-games-devido-a-toxicidade-dos-jogadores-Nao-gosto-da-comunidade.jpg",
-   "at": 1797773549000,
-   "source": "Hardware.com.br"
   },
   {
    "title": "Crítica | I Sold My Life For Ten Thousand Yen Per Year | Editora JBC",
