@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1798564596317,
+ "atualizadoEm": 1798587560097,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -48,8 +48,8 @@
   },
   {
    "nome": "JBox",
-   "ok": true,
-   "itens": 10
+   "ok": false,
+   "itens": 0
   },
   {
    "nome": "AnimeNew",
@@ -79,12 +79,155 @@
  ],
  "itens": [
   {
+   "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+   "summary": "Kuroba Jin ni wa Koishinai? debuts on February 3",
+   "img": "",
+   "at": 1798585200000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+   "summary": "Manga gets epilogue chapter in February",
+   "img": "",
+   "at": 1798581600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Jogos de PlayStation em oferta por menos de R$ 40 na Promoção de Férias",
+   "url": "https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-40-reais/",
+   "summary": "Veja a lista com os principais jogos para PS5 e PS4 na Promoção de Férias na PS Store, válida até 9 de janeiro",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/resident-evil-2-1-640x400.jpg",
+   "at": 1798578300000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+   "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+   "summary": "Gotta sell fast. Sonic the Hedgehog ’s fourth live-action movie outing isn’t out until next March, but fans are already spotting themed merchandise in stores. As seen in Walmart,…",
+   "img": "https://images.nintendolife.com/a6a2755aa55d7/large.jpg",
+   "at": 1798578000000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Fields Of Mistria Bravely Asks “What If Everyone In Town Were Hot?”",
+   "url": "https://www.gamespot.com/articles/fields-of-mistria-bravely-asks-what-if-everyone-in-town-were-hot/",
+   "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. There are countless things to love about…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Fields-of-Mistria.jpg?w=300",
+   "at": 1798578000000,
+   "source": "GameSpot"
+  },
+  {
+   "title": "Toaru Anbu no Item Manga Ends",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+   "summary": "Manga launched in October 2023",
+   "img": "",
+   "at": 1798578000000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Novas figuras Funko Pop oficializam vilão de Godzilla x Kong: Supernova",
+   "url": "https://br.ign.com/godzilla-x-kong-supernova/158888/novas-figuras-funko-pop-oficializam-vilao-de-godzilla-x-kong-supernova",
+   "summary": "Um vislumbre fofo do design de SpaceGodzilla A nova coleção Funko Pop de Godzilla x Kong: Supernova revelou o design do temido vilão da novo filme da franquia Legendary e, para a…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/re-20261229-170932-0000_9njr.jpg",
+   "at": 1798575756000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+   "summary": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
+   "img": "",
+   "at": 1798574400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Marvel Studios está trabalhando em um \"Mapa do Cânone\" para que roteiristas utilizem durante a criação de novas histórias",
+   "url": "https://br.ign.com/avengers-doomsday/158886/marvel-studios-esta-trabalhando-em-um-mapa-do-canone-para-que-roteiristas-utilizem-durante-a-criacao",
+   "summary": "Tecnologia poderá ser utilizada para consultar todos os mínimos detalhes dos filmes da Marvel O Marvel Studios está trabalhando em uma nova ferramenta tecnológica chamada \"Mapa do…",
+   "img": "https://sm.ign.com/ign_br/news/k/kevin-feig/kevin-feige-says-marvel-studios-is-working-on-new-tech-calle_ts46.jpg",
+   "at": 1798574260000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Psyren ‒ Episode 10",
+   "url": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
+   "summary": "The Psyren anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.",
+   "img": "",
+   "at": 1798572600000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Logitech tem três mouses com até 30% de desconto na Amazon, incluindo modelos gamer e ergonômicos",
+   "url": "https://www.hardware.com.br/hardware-indica/logitech-tem-tres-mouses-com-ate-30-de-desconto-na-amazon-incluindo-modelos-gamer-e-ergonomicos/",
+   "summary": "G PRO X SUPERLIGHT 2, MX Master 3S e MX Vertical estão em oferta, com opções para quem busca desempenho nos jogos, produtividade ou mais conforto no trabalho.",
+   "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-29-155733-1600x900.jpg",
+   "at": 1798571984000,
+   "source": "Hardware.com.br"
+  },
+  {
+   "title": "Jogos da SEGA em oferta na Steam com até 90% de desconto",
+   "url": "https://www.adrenaline.com.br/games/pc-games/jogos-da-sega-em-oferta-na-steam-com-ate-90-de-desconto-3/",
+   "summary": "Garanta hoje mesmo os principais jogos distribuídos pela SEGA com desconto na Steam nesta oferta por tempo limitado",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Diretor-de-Metaphor-ReFantazio-ja-prepara-um-novo-projeto-640x400.jpg",
+   "at": 1798570800000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+   "summary": "Otherworld fantasy BL story debuts on February 25",
+   "img": "",
+   "at": 1798570800000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Segunda tela por menos de R$ 400: monitor portátil Full HD de 15,6 polegadas entra em oferta na Amazon",
+   "url": "https://br.ign.com/descontos/158884/segunda-tela-por-menos-de-r-400-monitor-portatil-full-hd-de-156-polegadas-entra-em-oferta-na-amazon",
+   "summary": "Modelo da Bettdow tem suporte ajustável e se conecta ao notebook ou PC por USB-C ou HDMI",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/bettdow-capa_b45e.jpg",
+   "at": 1798569186000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Ayaneo Pocket Play ressurge com novo trailer depois de um ano desaparecido",
+   "url": "https://www.adrenaline.com.br/mobile/ayaneo-pocket-play-ressurge-com-novo-trailer-depois-de-um-ano-desaparecido/",
+   "summary": "Primeiro celular da Ayaneo é quase um \"sucessor espiritual\" do Xperia Play",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/ayaneo-pocket-play-celular-jogos-640x400.jpg",
+   "at": 1798567357000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+   "summary": "Legal rom-com manga debuts on January 28",
+   "img": "",
+   "at": 1798567200000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
    "title": "ASRock trabalha na própria Steam Machine: mini PC com RX 9060 XT e SteamOS",
    "url": "https://www.adrenaline.com.br/hardware/asrock-trabalha-na-propria-steam-machine-mini-pc-com-rx-9060-xt-e-steamos/",
    "summary": "ASRock vai mostrar seu mini PC baseado em SteamOS na CES 2027, e não esconde influência da máquina da Valve",
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/asrock-mini-pc-steamos-radeon-rx-9060-xt-640x400.jpg",
    "at": 1798564066000,
    "source": "Adrenaline"
+  },
+  {
+   "title": "Nothing In 2026 Compared To Getting Lost In Control Resonant’s Sinkhole",
+   "url": "https://www.gamespot.com/articles/nothing-in-2026-compared-to-getting-lost-in-control-resonants-sinkhole/",
+   "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. The television is somewhere ahead of me. I…",
+   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-2.jpg?w=300",
+   "at": 1798563600000,
+   "source": "GameSpot"
   },
   {
    "title": "Witch and Mercenary Volumes 5-6 Light Novel Review",
@@ -408,14 +551,6 @@
    "source": "IGN Brasil"
   },
   {
-   "title": "God of War Laufey, Final Fantasy 7 Revelation e mais: o que esperar do PlayStation em 2027",
-   "url": "https://br.ign.com/final-fantasy-vii-revelation/158845/o-que-esperar-do-playstation-em-2027",
-   "summary": "Vejamos o que 2027 reserva Para a PlayStation, 2027 não pode chegar rápido o suficiente; afinal, é justo dizer que 2026 não foi o seu melhor ano. Os títulos exclusivos não foram…",
-   "img": "https://sm.ign.com/ign_br/feature/w/what-to-ex/what-to-expect-from-playstation-in-2027_bhym.jpg",
-   "at": 1798543823000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
    "url": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
    "summary": "Hoshikuzu Cross launches on January 10",
@@ -443,14 +578,6 @@
    "source": "Anime News Network"
   },
   {
-   "title": "\"Acho que as pessoas se esquecem de que são filmes para crianças\": Joe Russo responde às críticas a Vingadores: Doutor Destino",
-   "url": "https://br.ign.com/avengers-doomsday/158854/acho-que-as-pessoas-se-esquecem-de-que-sao-filmes-para-criancas-joe-russo-responde-as-criticas-a-vin",
-   "summary": "Justificativa contradiz algo que o próprio Russo tinha citado logo antes da estreia do filme Apesar das críticas recebidas, os irmãos Russo têm um objetivo claro para Guerras…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_9u4p.jpg",
-   "at": 1798538427000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "My favourite moment of the year was the worst part of GTA 6",
    "url": "https://www.eurogamer.net/gta-6-best-of-2026",
    "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris…",
@@ -466,14 +593,6 @@
    "at": 1798537133000,
    "cat": "geek",
    "source": "Anime News Network"
-  },
-  {
-   "title": "\"Criei seu jogo no improviso e ficou melhor\": um dos maiores streamers do mundo não vai se desculpar por clonar game usando IA",
-   "url": "https://br.ign.com/basement-to-the-sky/158847/criei-seu-jogo-no-improviso-e-ficou-melhor-um-dos-maiores-streamers-do-mundo-nao-vai-se-desculpar-po",
-   "summary": "xQc ainda falou que o desenvolvedor tem que se esforçar mais Jogo sobre construir foguete no porão de casa e lançá-lo do jardim acabou se tornando um foco de conflitos, com a…",
-   "img": "https://sm.ign.com/ign_br/photo/default/basement-to-the-sky-header-image-1770998588899_g1th.jpg",
-   "at": 1798535001000,
-   "source": "IGN Brasil"
   },
   {
    "title": "Here Are The Games We’re Looking Forward To In 2027",
@@ -509,42 +628,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "The Happiest In The World! Manga Ends in Next Chapter",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-   "summary": "Series debuted on January 26",
-   "img": "",
-   "at": 1798516800000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Heavenly Delusion Manga Enters Final Arc",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-   "summary": "Manga skips 1 issue, returns in February 2027",
-   "img": "",
-   "at": 1798513200000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
-   "summary": "News outlet: Video adapting manga's final arc taken down for copyright infringement",
-   "img": "",
-   "at": 1798511390000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "fhána Band to Go on Hiatus After April 2027",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-   "summary": "Group to hold final performance on April 7",
-   "img": "",
-   "at": 1798509992000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
    "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
    "summary": "\"Coming soon\". Towards the end of 2025, Bandai Namco shocked fighting game fans when it announced Dragon Ball FighterZ would be adding another character to the roster. Goku (SS4,…",
@@ -553,30 +636,12 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
-   "summary": "Series debuted on March 26",
-   "img": "",
-   "at": 1798509600000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
    "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
    "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
    "summary": "Here's a closer look. Ahead of the Metroid Ravenous Direct next week, a first look at the game's Switch 2 eShop download card has surfaced online. While a download card isn't…",
    "img": "https://images.nintendolife.com/fc378fc3e9eb7/large.jpg",
    "at": 1798506000000,
    "source": "Nintendo Life"
-  },
-  {
-   "title": "6 MechaComic Original Manga Gets Live-Action Shorts on TikTok",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
-   "summary": "\"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki\", \"Ore de Amaeru Renshū shite Miru?\" started streaming on Friday",
-   "img": "",
-   "at": 1798506000000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Ghost of Yotei ganha versão não oficial para PC com DLSS, Ray Tracing e Frame Generation",
@@ -609,15 +674,6 @@
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Mina-the-Hollower.jpg?w=300",
    "at": 1798502400000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Hollywood Actor Lance Henriksen Dies at 86",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-   "summary": "Aliens , The Terminator films actor, Immortal Grand Prix voice actor died on December 17",
-   "img": "",
-   "at": 1798502400000,
-   "cat": "geek",
-   "source": "Anime News Network"
   },
   {
    "title": "Sony derruba filme de Demon Slayer feito com IA",
@@ -728,22 +784,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Jogos para XBOX em oferta por menos de R$ 20; até 90% de desconto",
-   "url": "https://www.adrenaline.com.br/games/xbox/jogos-para-xbox-em-oferta-por-menos-de-r-20-ate-90-de-desconto/",
-   "summary": "Os interessados já podem aproveitar as ofertas na loja do Xbox por tempo limitado e adquirir os jogos da lista de desejos",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2025/09/control-ultimate-edition-640x400.webp",
-   "at": 1798474860000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "JOGÃO! Alien: Isolation de graça hoje – resgate agora!",
-   "url": "https://www.adrenaline.com.br/games/pc-games/jogao-alien-isolation-de-graca-hoje-resgate-agora/",
-   "summary": "Confira os detalhes do novo jogo de graça por tempo limitado na Epic Games Store e resgate-o até o dia 29 de dezembro",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/04/alien-isolation-640x400.jpg",
-   "at": 1798474516000,
-   "source": "Adrenaline"
-  },
-  {
    "title": "Ator de GTA 6 diz que considera jogar videogame na vida adulta como “perda de tempo”",
    "url": "https://www.hardware.com.br/games/ator-de-gta-6-diz-que-considera-jogar-videogame-na-vida-adulta-como-perda-de-tempo/",
    "summary": "Michael Jai White, que interpreta Kordell Grant no novo jogo da Rockstar, afirma não ter interesse em videogames e acredita que esse hobby não vale seu tempo.",
@@ -792,14 +832,6 @@
    "at": 1798473481000,
    "cat": "geek",
    "source": "AnimeNew"
-  },
-  {
-   "title": "OLED 4K a 240 Hz ou IPS a 520 Hz? ASRock amplia linha de monitores gamer",
-   "url": "https://www.adrenaline.com.br/noticias/oled-4k-a-240-hz-ou-ips-a-520-hz-asrock-amplia-linha-de-monitores-gamer/",
-   "summary": "Não se trata exatamente de um novo patamar de qualidade, mas mostra como a popularidade está aumentando.",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/63-novo-taichi-640x400.jpg",
-   "at": 1798472384000,
-   "source": "Adrenaline"
   },
   {
    "title": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
@@ -927,14 +959,6 @@
    "source": "AnimeNew"
   },
   {
-   "title": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
-   "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
-   "summary": "\"We hope to make 2027 a year of celebration\". More anniversary celebrations are on the way in 2027, and next year in October, the developer Atlus will celebrate the 35th…",
-   "img": "https://images.nintendolife.com/5afe5256dec87/large.jpg",
-   "at": 1798419600000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "Blue Box anuncia 3ª temporada do anime",
    "url": "https://animenew.com.br/blue-box-3-temporada-anime/",
    "summary": "Blue Box terá uma terceira temporada. A continuação do anime aconteceu neste domingo (27), no Japão, mesmo dia da exibição do episódio final da segunda fase. A data de estreia…",
@@ -1041,15 +1065,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "‘Dragon Ball Super’ chega dublado em serviço da Claro e com créditos traduzidos",
-   "url": "https://www.jbox.com.br/2026/12/27/dragon-ball-super-chega-dublado-em-servico-da-claro-e-com-creditos-traduzidos/",
-   "summary": "Áudio possui algumas redublagens pontuais de piadas do Torneio do Poder, como no Disney+.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/11/dragonballsuper-destacada.jpg?ssl=1",
-   "at": 1798392355000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
    "title": "2026 Was The Year Of The Montage",
    "url": "https://www.gamespot.com/articles/2026-was-the-year-of-the-montage/",
    "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. From the early days of 3D gaming and the…",
@@ -1082,14 +1097,6 @@
    "source": "Hardware.com.br"
   },
   {
-   "title": "Intergalactic está em fase final de produção e pode ser um dos grandes lançamentos de 2027",
-   "url": "https://www.hardware.com.br/games/intergalactic-grandes-lancamentos-de-2027/",
-   "summary": "Novo jogo da Naughty Dog está em fase final de produção e deve encerrar um intervalo de sete anos sem uma aventura inédita do estúdio",
-   "img": "https://www.hardware.com.br/wp-content/uploads/2026/11/Intergalactic-esta-nos-estagios-finais-de-producao-e-combina-Uncharted-The-Last-of-Us-e-Jak-and-Daxter.jpg",
-   "at": 1798378206000,
-   "source": "Hardware.com.br"
-  },
-  {
    "title": "Black Clover – Anime tem anuncio de 3º e Última Temporada",
    "url": "https://www.intoxianime.com/2026/12/black-clover-anime-tem-anuncio-de-3o-e-ultima-temporada/",
    "summary": "... O post Black Clover – Anime tem anuncio de 3º e Última Temporada apareceu primeiro em IntoxiAnime .",
@@ -1108,40 +1115,6 @@
    "source": "IntoxiAnime"
   },
   {
-   "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-   "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif…",
-   "img": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "at": 1798365600000,
-   "source": "Eurogamer"
-  },
-  {
-   "title": "007 First Light Reaffirms IO Interactive Is The Best In The Business At One Very Particular Thing",
-   "url": "https://www.gamespot.com/articles/007-first-light-reaffirms-io-interactive-is-the-best-in-the-business-at-one-very-particular-thing/",
-   "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Over the last 60 years, James Bond…",
-   "img": "https://www.gamespot.com/wp-content/uploads/2026/12/007-First-Light.jpg?w=300",
-   "at": 1798362000000,
-   "source": "GameSpot"
-  },
-  {
-   "title": "Brasil volta a ser medalhista no Prêmio Internacional de Mangá com ‘adeus adeus’, de Lucas Paixão",
-   "url": "https://www.jbox.com.br/2026/12/26/brasil-volta-a-ser-medalhista-no-premio-internacional-de-manga-com-adeus-adeus-de-lucas-paixao/",
-   "summary": "É o terceiro ano consecutivo em que um autor do nosso país recebe uma medalha.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/adeusadeus-destacada.jpg?ssl=1",
-   "at": 1798327611000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Mili leva turnê mundial de 15 anos ao Brasil em 2027",
-   "url": "https://www.jbox.com.br/2026/12/26/mili-leva-turne-mundial-de-15-anos-ao-brasil-em-2027/",
-   "summary": "Banda japonesa dos temas de 'Goblin Slayer', dentre outros vários games e animês, tem data confirmada em São Paulo no mês de junho.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/mili-banda-destacada.jpg?ssl=1",
-   "at": 1798318382000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
    "title": "Temporada final de Black Clover está em produção",
    "url": "https://crunchyroll.com/pt-br/news/latest/2026/12/26/anime-black-clover-temporada-final-em-producao",
    "summary": "O anúncio veio após a exibição do episódio 13 da sua 2ª temporada",
@@ -1158,15 +1131,6 @@
    "at": 1798297200000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "Mangá de ‘Yu-Gi-Oh!’ ganha nova publicação pela JBC em 2027",
-   "url": "https://www.jbox.com.br/2026/12/25/manga-de-yu-gi-oh-ganha-nova-publicacao-pela-jbc-em-2027/",
-   "summary": "Prevista para o 1º semestre, coleção terá como base a edição bunkoban japonesa, que reduz número total de volumes.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/YUGIOH-MANGA-DESTACADA.jpg?ssl=1",
-   "at": 1798231776000,
-   "cat": "geek",
-   "source": "JBox"
   },
   {
    "title": "Anime ARCANADEA ganha novo trailer com músicas de abertura e encerramento",
@@ -1203,60 +1167,6 @@
    "at": 1798139100000,
    "cat": "geek",
    "source": "Crunchyroll Notícias"
-  },
-  {
-   "title": "‘Bocchi the Rock!’ vai ganhar novo mangá spin-off em janeiro de 2027",
-   "url": "https://www.jbox.com.br/2026/12/24/bocchi-the-rock-vai-ganhar-novo-manga-spin-off-em-janeiro-de-2027/",
-   "summary": "Subintitulado 'Another Story SIDEROS RISING', derivado será escrito e ilustrado por Ryuichi Sadamatsu.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/bicchitherockmanga-destacada.jpg?ssl=1",
-   "at": 1798135807000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Animê ‘The Demons Are Planning Something Good’ ganha vídeo promocional",
-   "url": "https://www.jbox.com.br/2026/12/24/anime-the-demons-are-planning-something-good-ganha-video-promocional/",
-   "summary": "Estreia está marcada para a temporada de abril de 2027.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/the-demons-are-planning-something-good-destacada.jpg?ssl=1",
-   "at": 1798133755000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Filme de ‘Medalist’ tem trailer divulgado com prévia da música de Tatsuya Kitani",
-   "url": "https://www.jbox.com.br/2026/12/24/filme-de-medalist-tem-trailer-divulgado-com-previa-da-musica-de-tatsuya-kitani/",
-   "summary": "Animação que dá sequência para a história da série de TV estreia em fevereiro no Japão.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/medalist-filme-destacada.jpg?ssl=1",
-   "at": 1798132525000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Homem que se “casou” com Hatsune Miku recebe condecoração do imperador do Japão",
-   "url": "https://www.jbox.com.br/2026/12/24/homem-que-se-casou-com-hatsune-miku-recebe-condecoracao-do-imperador-do-japao/",
-   "summary": "Akihiko Kondo doou cerca de R$ 175 mil para iniciativas de turismo em Sapporo, cidade onde fica a sede da empresa responsável pela personagem.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/akihiko-kondo-2026-destacada.jpg?ssl=1",
-   "at": 1798130834000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "‘Minha Amiga Nokotan é um Cervo’ chega ao fim no próximo capítulo",
-   "url": "https://www.jbox.com.br/2026/12/24/minha-amiga-nokotan-e-um-cervo-chega-ao-fim-no-proximo-capitulo/",
-   "summary": "Publicado desde 2024, o mangá ainda é inédito no Brasil, mesmo que o animê tenha tido uma ampla exibição em streamings e TV.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/Minha-Amiga-Nokotan-e-um-Cervo-manga-destacada.jpg?ssl=1",
-   "at": 1798130030000,
-   "cat": "geek",
-   "source": "JBox"
-  },
-  {
-   "title": "Animê de ‘That Time I Got Reincarnated as a Slime: Clayman’s Revenge’ estreia em abril de 2027",
-   "url": "https://www.jbox.com.br/2026/12/24/anime-de-that-time-i-got-reincarnated-as-a-slime-claymans-revenge-estreia-em-abril-de-2027/",
-   "summary": "Spin-off com o vilão teve seu 1º vídeo promocional divulgado, além de que as próximas partes da 4ª temporada já têm data.",
-   "img": "https://i0.wp.com/www.jbox.com.br/wp/wp-content/uploads/2026/12/clayman-spin-off-destacada.jpg?ssl=1",
-   "at": 1798128093000,
-   "cat": "geek",
-   "source": "JBox"
   }
  ]
 }
