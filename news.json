@@ -1,5 +1,5 @@
 {
- "atualizadoEm": 1798673919748,
+ "atualizadoEm": 1798698186948,
  "fontes": [
   {
    "nome": "PlayStation Blog BR",
@@ -78,6 +78,71 @@
   }
  ],
  "itens": [
+  {
+   "title": "Edição de colecionador! Box de Death Stranding traz artbooks da criação do jogo e a mente criativa de Hideo Kojima",
+   "url": "https://br.ign.com/descontos/158928/edicao-de-colecionador-box-de-death-stranding-traz-artbooks-da-criacao-do-jogo-e-a-mente-criativa-de",
+   "summary": "Centenas de artes conceituais mostram como personagens, cenários e criaturas ganharam forma, com o traço de Yoji Shinkawa. São dois volumes em português, em capa dura, para…",
+   "img": "https://sm.ign.com/ign_br/screenshot/default/ign-31_b9fj.jpg",
+   "at": 1798687556000,
+   "source": "IGN Brasil"
+  },
+  {
+   "title": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+   "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+   "summary": "\"We received a wide range of feedback from players\". Sonic Racing: CrossWorlds has been a fun ride so far, but on the competitive front recently there has been some feedback from…",
+   "img": "https://images.nintendolife.com/258067e321b4c/large.jpg",
+   "at": 1798686000000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+   "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+   "summary": "Experience non-stop thrills with Kung-Fu Taikun. Hamster Corporation had another amazing year reviving retro releases, and to end the year, it's released Arcade Archives Kung-Fu…",
+   "img": "https://images.nintendolife.com/89028a0e0d06e/large.jpg",
+   "at": 1798682400000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Yaiba: Samurai Legend Makes International Space Station Debut",
+   "url": "https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350",
+   "summary": "Series creator Gosho Aoyama sends congratulatory message… from space",
+   "img": "",
+   "at": 1798682400000,
+   "cat": "geek",
+   "source": "Anime News Network"
+  },
+  {
+   "title": "Gigabyte apresenta 7 monitores gamer para a CES 2027, incluindo modelos QD-OLED de 750 Hz",
+   "url": "https://www.adrenaline.com.br/perifericos/gigabyte-apresenta-7-monitores-gamer-para-a-ces-2027-incluindo-modelos-qd-oled-de-750-hz/",
+   "summary": "A GIGABYTE traz telas QD-OLED, WOLED e IPS com modo triplo, brilho de até 1.800 nits, DisplayPort 2.1b e estreia prevista para 2027!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/gigabyte-apresenta-7-monitores-gamer-para-a-ces-2027-incluindo-modelos-qd-oled-de-750-hz-cover-640x400.jpg",
+   "at": 1798679460000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+   "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+   "summary": "\"We kindly ask that you refrain from watching\". Danganronpa 2x2 is set to launch on the Switch 1 & 2 early next year, but it seems footage of the title is already circulating…",
+   "img": "https://images.nintendolife.com/0d837cf977423/large.jpg",
+   "at": 1798678800000,
+   "source": "Nintendo Life"
+  },
+  {
+   "title": "Samsung apresenta monitores gamer gigantes de até 57 polegadas e taxas de até 720 Hz",
+   "url": "https://www.adrenaline.com.br/perifericos/samsung-apresenta-monitores-gamer-gigantes-de-ate-57-polegadas-e-taxas-de-ate-720-hz/",
+   "summary": "A Samsung apresentou 6 monitores Odyssey 2027 para a CES 2027, incluindo o OLED G8 com 3 modos até 680 Hz e o OLED G9 de 49 polegadas!",
+   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/samsung-apresenta-monitores-gamer-gigantes-de-ate-57-polegadas-e-taxas-de-ate-720-hz-cover-640x400.jpg",
+   "at": 1798678560000,
+   "source": "Adrenaline"
+  },
+  {
+   "title": "Here Are Japan's Best-Selling Physical Games Of 2026",
+   "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+   "summary": "Tomodachi Life takes out the top spot. As 2026 comes to a close, Japanese outlet Famitsu has now shared a list of this year's \"best-selling\" physical games in Japan. Nintendo…",
+   "img": "https://images.nintendolife.com/35ccb93751eda/large.jpg",
+   "at": 1798675200000,
+   "source": "Nintendo Life"
+  },
   {
    "title": "Os 10 melhores animês de 2026 | J-Lista",
    "url": "https://www.jbox.com.br/2026/12/30/os-10-melhores-animes-de-2026-j-lista/",
@@ -515,14 +580,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "Mesmo que você consiga escapar com seis estrelas em GTA 6, não se atreva a sair de casa depois disso",
-   "url": "https://br.ign.com/grand-theft-auto-vi/158856/mesmo-que-voce-consiga-escapar-com-seis-estrelas-em-gta-6-nao-se-atreva-a-sair-de-casa-depois-disso",
-   "summary": "Uma alternativa que parece não funcionar mais como antes Eliminar seis estrelas de procurado no GTA 6 é considerado quase impossível. Se você conseguir, será procurado por todo o…",
-   "img": "https://sm.ign.com/ign_br/screenshot/default/imagem_wemr.jpg",
-   "at": 1798624831000,
-   "source": "IGN Brasil"
-  },
-  {
    "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
    "url": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
    "summary": "The Assassin Hero's Astra Path manga launched on December 21",
@@ -580,15 +637,6 @@
    "summary": "Manga about editor, aspiring manga creator launched in April 2025",
    "img": "",
    "at": 1798606800000,
-   "cat": "geek",
-   "source": "Anime News Network"
-  },
-  {
-   "title": "Voice-Acting Couple Yūki Kaji, Ayana Taketatsu Appear in Wedding Ad",
-   "url": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
-   "summary": "It's the 1st time they have co-starred in a live-action commercial",
-   "img": "",
-   "at": 1798606740000,
    "cat": "geek",
    "source": "Anime News Network"
   },
@@ -671,22 +719,6 @@
    "summary": "Garanta hoje mesmo os principais jogos distribuídos pela SEGA com desconto na Steam nesta oferta por tempo limitado",
    "img": "https://www.adrenaline.com.br/wp-content/uploads/2024/10/Diretor-de-Metaphor-ReFantazio-ja-prepara-um-novo-projeto-640x400.jpg",
    "at": 1798570800000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "Ayaneo Pocket Play ressurge com novo trailer depois de um ano desaparecido",
-   "url": "https://www.adrenaline.com.br/mobile/ayaneo-pocket-play-ressurge-com-novo-trailer-depois-de-um-ano-desaparecido/",
-   "summary": "Primeiro celular da Ayaneo é quase um \"sucessor espiritual\" do Xperia Play",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/ayaneo-pocket-play-celular-jogos-640x400.jpg",
-   "at": 1798567357000,
-   "source": "Adrenaline"
-  },
-  {
-   "title": "ASRock trabalha na própria Steam Machine: mini PC com RX 9060 XT e SteamOS",
-   "url": "https://www.adrenaline.com.br/hardware/asrock-trabalha-na-propria-steam-machine-mini-pc-com-rx-9060-xt-e-steamos/",
-   "summary": "ASRock vai mostrar seu mini PC baseado em SteamOS na CES 2027, e não esconde influência da máquina da Valve",
-   "img": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/asrock-mini-pc-steamos-radeon-rx-9060-xt-640x400.jpg",
-   "at": 1798564066000,
    "source": "Adrenaline"
   },
   {
@@ -849,14 +881,6 @@
    "source": "Nintendo Life"
   },
   {
-   "title": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
-   "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
-   "summary": "Remappy days. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published…",
-   "img": "https://images.nintendolife.com/d62809ea0d92c/large.jpg",
-   "at": 1798545600000,
-   "source": "Nintendo Life"
-  },
-  {
    "title": "My favourite moment of the year was the worst part of GTA 6",
    "url": "https://www.eurogamer.net/gta-6-best-of-2026",
    "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris…",
@@ -871,30 +895,6 @@
    "img": "https://www.gamespot.com/wp-content/uploads/2026/12/2027-Games-1.jpg?w=300",
    "at": 1798534800000,
    "source": "GameSpot"
-  },
-  {
-   "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
-   "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
-   "summary": "\"Please look forward to it!\". We heard earlier this year how the Final Fantasy Tactics: The Ivalice Chronicles team was considering future game updates for the tactical RPG, and…",
-   "img": "https://images.nintendolife.com/af18023b04130/large.jpg",
-   "at": 1798520400000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
-   "summary": "Pokémon Pokopia takes out the top spot! As we approach the end of 2026, Nintendo has officially revealed the most-downloaded Switch 2 games of the year in Japan. At the top of the…",
-   "img": "https://images.nintendolife.com/4e25f426968e1/large.jpg",
-   "at": 1798516800000,
-   "source": "Nintendo Life"
-  },
-  {
-   "title": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
-   "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-   "summary": "\"Coming soon\". Towards the end of 2025, Bandai Namco shocked fighting game fans when it announced Dragon Ball FighterZ would be adding another character to the roster. Goku (SS4,…",
-   "img": "https://images.nintendolife.com/0a37dc1e72fde/large.jpg",
-   "at": 1798509600000,
-   "source": "Nintendo Life"
   },
   {
    "title": "One Of The Year’s Best Scares Comes From A Game You Would Never Expect",
